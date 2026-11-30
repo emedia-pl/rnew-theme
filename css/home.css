@@ -1,0 +1,2407 @@
+/*
+ * Strona główna (#container.main_page)
+ * Wygenerowane automatycznie z css/style.css (podział per typ strony).
+ */
+#main_banner1[data-full-width="true"] {
+    --banner-mt: 30px;
+    --banner-mb: 96px;
+    /* fallback wysokości treści; JS nadpisuje --banner-h po pomiarze */
+    --banner-h: min(473px, 36vw);
+    --banner-ratio: 1300 / 473;
+    max-width: calc(100% - 296px);
+    width: 100%;
+    /* static — relative + 100vw centrowało tło względem przesuniętego banera i ucinało layout */
+    position: static !important;
+    margin: var(--banner-mt) 0 var(--banner-mb) auto;
+}
+/* Tło = mt + wysokość banera + połowa mb (skalowane przez --banner-h z JS) */
+#main_banner1[data-full-width="true"]:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 100vw;
+    height: calc(var(--banner-mt, 30px) + var(--banner-h, min(473px, 36vw)) + (var(--banner-mb, 96px) / 2));
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    background: #fff;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/*
+ * Stabilny box banera: aspect-ratio NA IMG (height:auto), nie height:100%.
+ * height:100% + slot aspect-ratio dawały flash „ogromne → shrink”.
+ */
+#main_banner1[data-full-width="true"] .main_slider {
+    position: relative;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #ececec;
+}
+/* Pulse daje .swiper-wrapper 100vw — przed initem Swipera slajd = szerokość okna (flash „za duży”) */
+#main_banner1[data-full-width="true"] .main_slider__wrapper:not(.swiper-initialized) > .swiper-wrapper {
+    width: 100%;
+}
+/* Uwagi 26.11.2026: przed startem Swipera kontener slidera (dziecko flexa .main_slider) brał szerokość treści,
+   czyli atrybut width="1170" źródła desktop, a Swiper rozciągał go potem do pełnej szerokości (np. 1170→1304 px przy 1920).
+   Baner pokazywał się mniejszy i skakał. Od razu 100%; na mobile szerokość nadpisuje reguła niżej (--slide-inset). */
+#main_banner1[data-full-width="true"] .main_slider__wrapper {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 100%;
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+}
+#main_banner1[data-full-width="true"] .main_slider__item > a {
+    display: block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+}
+#main_banner1[data-full-width="true"] .main_slider:not(.--ready)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    border-radius: 8px;
+    background: linear-gradient(
+        90deg,
+        #ececec 0%,
+        #f7f7f7 45%,
+        #ececec 90%
+    );
+    background-size: 200% 100%;
+    -webkit-animation: rnewBannerShimmer 1.1s ease-in-out infinite;
+    animation: rnewBannerShimmer 1.1s ease-in-out infinite;
+}
+#main_banner1[data-full-width="true"] .main_slider:not(.--ready)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 3;
+    width: 28px;
+    height: 28px;
+    margin: -14px 0 0 -14px;
+    border: 2px solid rgba(22, 21, 21, 0.12);
+    border-top-color: #f65d2d;
+    border-radius: 50%;
+    pointer-events: none;
+    -webkit-animation: rnewBannerSpin 0.7s linear infinite;
+    animation: rnewBannerSpin 0.7s linear infinite;
+}
+
+#main_banner1[data-full-width="true"] picture,
+#main_banner1[data-full-width="true"] img {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: var(--banner-ratio, 1300 / 473);
+    max-height: 473px;
+    border-radius: 8px;
+    overflow: hidden;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -o-object-position: left;
+    object-position: left;
+}
+#main_banner1[data-full-width="true"] picture {
+    display: block;
+}
+#main_banner1[data-full-width="true"] img {
+    opacity: 0;
+    -webkit-transition: opacity 0.25s ease;
+    transition: opacity 0.25s ease;
+}
+#main_banner1[data-full-width="true"] .main_slider.--ready img,
+#main_banner1[data-full-width="true"] img.--loaded {
+    opacity: 1;
+}
+#main_banner1[data-full-width="true"] .swiper-button-next,
+#main_banner1[data-full-width="true"] .swiper-button-prev {
+    top: unset;
+    margin-top: unset;
+    bottom: 1rem;
+    background: transparent !important;
+    -webkit-box-shadow: unset !important;
+    box-shadow: unset !important;
+}
+#main_banner1[data-full-width="true"] .swiper-button-prev {
+    left: 1rem;
+}
+#main_banner1[data-full-width="true"] .swiper-button-next {
+    right: 1rem;
+}
+#main_banner1[data-full-width="true"] .swiper-pagination {
+    top: unset;
+    bottom: 1rem;
+}
+@media (min-width: 979px) {
+    #main_banner1 .sliderPagination {
+        display: block;
+    }
+}
+@media (min-width: 1220px) {
+    #main_banner1 .sliderNavigation .swiper-button-next {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+}
+@media (min-width: 1220px) {
+    #main_banner1 .sliderNavigation .swiper-button-prev {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+}
+.datasquare {
+    color: #161515;
+    text-align: center;
+    display: inline-block;
+    font-size: 26px;
+    line-height: 33px;
+    padding-right: 0;
+    margin-right: 0;
+    border-right: 0;
+    width: 65px;
+    height: 65px;
+    background-color: #f65d2d;
+    position: absolute;
+    left: 16px;
+    top: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+.datasquare .month {
+    display: block;
+    font-size: 14px;
+    line-height: 21px;
+}
+.main_page #content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+#main_producers {
+    background: #fff;
+    margin-left: auto;
+    border-radius: 8px;
+    max-width: 100%;
+    margin: 0 0 48px 0;
+}
+#main_producers .headline__wrapper {
+    display: none;
+}
+#main_producers .main_producers__list {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+#main_producers .main_producers__link img {
+    -webkit-filter: grayscale(1);
+    filter: grayscale(1);
+    max-height: 100px;
+    -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+}
+#main_producers .main_producers__link:hover img {
+    -webkit-filter: unset;
+    filter: unset;
+}
+#menu_banners3 {
+    width: 100%;
+}
+#menu_banners3 div.menu_button_wrapper {
+    width: 100%;
+    margin-left: 0;
+    left: 0;
+    position: static;
+}
+
+@media screen and (max-width: 978px) {
+	#menu_banners3 {
+		margin-top: 0 !important;
+		margin-bottom: 20px !important;
+	}
+	
+	#menu_banners3 div.menu_button_wrapper a {
+		display: block;
+		border-radius: 6px;
+		overflow: hidden;
+		border: 1px solid #CECECE;
+	}
+}
+
+#menu_banners3 img {
+    width: 100%;
+    height: auto;
+}
+#main_blog {
+    background: #fff;
+    padding: 40px;
+    margin-left: auto;
+    border-radius: 8px;
+    max-width: 100%;
+    margin: 48px 0;
+}
+#main_blog .headline__wrapper .headline {
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    font-weight: 600;
+    text-transform: none;
+}
+#main_blog .headline__wrapper .headline__after {
+    color: #f65d2d;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+#main_blog .headline__wrapper .headline__after:after {
+    content: "\203A";
+    text-decoration: none !important;
+    margin-left: 8px;
+    font-size: 21px;
+    -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+    -webkit-transform: translateY(-1px);
+    transform: translateY(-1px);
+}
+#main_blog .headline__wrapper .headline__after:hover:after {
+    -webkit-transform: translate(3px, -1px);
+    transform: translate(3px, -1px);
+}
+#main_blog .article__block {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+section#main_hotspot_zone1 {
+    background: #fff;
+    padding: 40px;
+    width: calc(100% - 544px);
+    max-width: 100%;
+    margin-left: auto;
+    border-radius: 8px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+section#main_hotspot_zone1 .hotspot__name .headline {
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    font-weight: 600;
+    text-transform: none;
+}
+section#main_hotspot_zone1 .hotspot__name .headline__after {
+    color: #f65d2d;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 1000px) {
+	section#main_hotspot_zone1 .hotspot__name .headline__after {
+		text-transform: unset;
+	}
+}
+
+section#main_hotspot_zone1 .hotspot__name .headline__after:after {
+    content: "\203A";
+    text-decoration: none !important;
+    margin-left: 8px;
+    font-size: 21px;
+    -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+    -webkit-transform: translateY(-1px);
+    transform: translateY(-1px);
+}
+section#main_hotspot_zone1 .hotspot__name .headline__after:hover:after {
+    -webkit-transform: translate(3px, -1px);
+    transform: translate(3px, -1px);
+}
+section#main_hotspot_zone1 .hotspot__products {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+section#main_hotspot_zone4 {
+    width: 512px;
+    max-width: 100%;
+    background: #fff;
+    padding: 40px;
+    border: 1px solid #f65d2d;
+    border-radius: 8px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+section#main_hotspot_zone4 .hotspot__name .headline {
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    font-weight: 600;
+    text-transform: none;
+}
+section#main_hotspot_zone4 .hotspot__name .headline__after {
+    display: none;
+}
+section#main_hotspot_zone4 .hotspot__products {
+    grid-template-columns: 1fr;
+}
+#menu_buttons2 {
+    margin: 0;
+    width: 100%;
+}
+#menu_buttons2 img {
+    display: block;
+    width: 100%;
+}
+#main_producers {
+    max-width: 100%;
+}
+
+/*
+ * Pulse pokazuje .scrollbarWrapper tylko <979px (desktop: display:none).
+ * Mamy strzałki — pasek jest zbędny i potrafi rozepchać layout w poziomie.
+ */
+#main_producers .scrollbarWrapper {
+    display: none !important;
+}
+
+@media (max-width: 978px) {
+  #main_producers,
+  #main_producers .main_producers__slider_wrapper,
+  #main_producers .main_producers__wrapper.swiper,
+  #main_producers .swiper-initialized.swiper-horizontal {
+    overflow-x: hidden !important;
+    max-width: 100%;
+  }
+
+  /* Pulse ma ~4rem paddingu — za duże na mobile */
+  #main_producers a.main_producers__link,
+  #main_producers .main_producers__link {
+    padding: 3rem 1.5rem !important;
+  }
+
+  /* Centered slides: równy peek L/R, bez rozjazdu layoutu */
+  #main_producers .main_producers__wrapper.swiper,
+  #main_producers .swiper-initialized.swiper-horizontal {
+    overflow: hidden !important;
+  }
+}
+
+/* 979–1499: strzałki wysunięte poza krawędź (YouTube bez zmian) */
+@media (max-width: 1499px) and (min-width: 979px) {
+
+    /* producenci — tylko ±50% (bez +16px), pion = środek pasa logo */
+    #main_producers .main_producers__slider_wrapper {
+        position: relative;
+        overflow: visible !important;
+    }
+
+    #main_producers .main_producers__slider_wrapper > .swiper-button-prev,
+    #main_producers .main_producers__slider_wrapper > .swiper-button-prev.--edge,
+    #main_producers .swiper-button-prev,
+    #main_producers .swiper-button-prev.--edge {
+        top: var(--producers-nav-top, 50px) !important;
+        bottom: auto !important;
+        left: 0 !important;
+        right: auto !important;
+        margin: 0 !important;
+        -webkit-transform: translate(-50%, -50%) !important;
+        transform: translate(-50%, -50%) !important;
+    }
+
+    #main_producers .main_producers__slider_wrapper > .swiper-button-next,
+    #main_producers .main_producers__slider_wrapper > .swiper-button-next.--edge,
+    #main_producers .swiper-button-next,
+    #main_producers .swiper-button-next.--edge {
+        top: var(--producers-nav-top, 50px) !important;
+        bottom: auto !important;
+        right: 0 !important;
+        left: auto !important;
+        margin: 0 !important;
+        -webkit-transform: translate(50%, -50%) !important;
+        transform: translate(50%, -50%) !important;
+    }
+}
+
+/*
+ * ≤978: strzałki do środka o ±12px.
+ * Widoczność tylko przy .swiper-initialized i bez .swiper-button-lock
+ * (1 produkt / brak przewijania — strzałki ukryte).
+ */
+@media (max-width: 978px) {
+
+  #main_producers .swiper-button-next:not(.swiper-button-lock) {
+    right: 0 !important;
+    left: auto !important;
+    top: var(--producers-nav-top, 50px) !important;
+    bottom: auto !important;
+	-webkit-transform: translate(-8px, -50%) !important;
+	transform: translate(-8px, -50%) !important;
+  }
+  
+  #main_producers .swiper-button-prev:not(.swiper-button-lock) {
+    left: 0 !important;
+    right: auto !important;
+    top: var(--producers-nav-top, 50px) !important;
+    bottom: auto !important;
+    -webkit-transform: translate(8px, -50%) !important;
+    transform: translate(8px, -50%) !important;
+  }
+}
+
+#YouTubeFeed {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    position: relative;
+}
+#YouTubeFeed .yt-feed {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    gap: 32px;
+}
+#YouTubeFeed .yt-feed .yt-feed__header {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+}
+#YouTubeFeed .yt-feed .yt-feed__header .yt-feed__title {
+    font-size: 22px;
+    line-height: initial;
+    color: #333;
+}
+#YouTubeFeed .yt-feed .yt-feed__header .yt-feed__show-all {
+    color: #f65d2d;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+#YouTubeFeed .yt-feed .yt-feed__header .yt-feed__show-all:after {
+    content: "\203A";
+    text-decoration: none !important;
+    margin-left: 8px;
+    font-size: 21px;
+    -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+    -webkit-transform: translateY(-1px);
+    transform: translateY(-1px);
+}
+#YouTubeFeed .yt-feed .yt-feed__header .yt-feed__show-all:hover:after {
+    -webkit-transform: translate(3px, -1px);
+    transform: translate(3px, -1px);
+}
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card {
+    text-decoration: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__thumb-wrap {
+    position: relative;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__thumb-wrap
+    .yt-feed__thumb {
+    height: 212px;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    display: block;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__thumb-wrap:before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__thumb-wrap:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 24px;
+    height: 24px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5l12 7-12 7z' fill='%23fff' stroke='%23fff' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E")
+        center / contain no-repeat;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__title-text {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #161515;
+    margin-top: 16px;
+    display: block;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card
+    .yt-feed__description {
+    display: none;
+}
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card .yt-feed__meta {
+    display: block;
+    color: #767676;
+    margin-top: 4px;
+}
+#YouTubeFeed
+    .yt-feed
+    .yt-feed__viewport
+    .yt-feed__swiper
+    .swiper-wrapper
+    .swiper-slide
+    .yt-feed__card:hover
+    .yt-feed__title-text {
+    text-decoration: underline;
+}
+#YouTubeFeed .yt-feed .yt-feed__viewport {
+    position: relative;
+    overflow: hidden;
+}
+
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__swiper {
+    overflow: hidden;
+}
+
+/* Strzałki wewnątrz kontenera (nie ±50% poza krawędź) */
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__nav--prev {
+    left: 0;
+    right: auto;
+    -webkit-transform: translate(12px, -50%);
+    transform: translate(12px, -50%);
+}
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__nav--next {
+    right: 0;
+    left: auto;
+    -webkit-transform: translate(-12px, -50%);
+    transform: translate(-12px, -50%);
+}
+
+@media (max-width: 978px) {
+  #YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__nav--prev {
+    -webkit-transform: translate(-12px, -50%);
+    transform: translate(-12px, -50%);
+  }
+  #YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__nav--next {
+    -webkit-transform: translate(12px, -50%);
+    transform: translate(12px, -50%);
+  }
+  
+  #YouTubeFeed .yt-feed .yt-feed__header .yt-feed__show-all {
+	  text-transform: unset;
+  }
+}
+#main_cms2 > .opinions-links,
+#main_cms2 > .cms__opinions,
+#main_cms2 > h2:has(.headline__name) {
+    display: none !important;
+}
+#main_cms2 > .cms__text:has(h1) {
+    max-width: 1056px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#main_cms2 > .cms__text:has(h1) h1 {
+    font-size: 26px;
+    line-height: 33px;
+    font-weight: 600 !important;
+}
+#main_cms2 > .cms__img:has([src="/data/gfx/mask/pol/logo_1_big.png"]) {
+    display: none;
+}
+#main_cms2 > .cms__text {
+    max-width: 1056px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#menu_banners3 {
+    margin-top: 40px;
+}
+
+.product .product__status_wrapper {
+	display: flex;
+	flex-direction: column-reverse;
+}
+#main_hotspot_zone4 .product .product__icon {
+    max-height: 150px;
+    height: 150px;
+}
+#main_hotspot_zone4 .product .product__icon img {
+    max-height: 150px;
+    height: 150px;
+}
+#main_hotspot_zone4 .product .add_to_basket .btn {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+}
+.hot-item-timer {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: minmax(120px, 200px) minmax(0, 1fr);
+    gap: 4px;
+}
+.hot-item-timer .hot-item-timer__title {
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    height: 100%;
+    width: 100%;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 600;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    text-align: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+.hot-item-timer .hot-item-timer__timer {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    gap: 4px;
+}
+.hot-item-timer .hot-item-timer__timer .hot-item-timer__time {
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+}
+.hot-item-timer .hot-item-timer__timer .hot-item-timer__time:first-child {
+    display: none;
+}
+.hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__value {
+    font-size: 26px;
+    line-height: 33px;
+    font-weight: 600;
+    color: #161515;
+}
+.hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__label {
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 400;
+    color: #767676;
+}
+.main-faq .container .section-body .faq-item:open .faq-question:after {
+    content: none;
+}
+
+#container.main_page #menu_categories:before {
+    background: #f65d2d;
+    border-left: 0;
+    border-right: 0;
+}
+
+#container.main_page #menu_categories #menu_navbar {
+	display: block !important;
+}
+
+/*
+ * Homepage — domyślnie wysokość = baner + scroll.
+ * Przy hoverze nadpisujemy max-height (wyższa specyficzność niż reguła bazowa).
+ */
+#container.main_page #menu_categories #menu_navbar > ul {
+    --menu-col-h: var(--banner-h, 473px);
+    height: var(--menu-col-h);
+    max-height: var(--menu-col-h);
+}
+#container.main_page #menu_categories #menu_navbar > ul:has(> li:hover .navbar-subnav) {
+    height: var(--menu-mega-h, auto);
+    min-height: var(--menu-col-h);
+    max-height: none;
+    overflow: visible;
+}
+#container.main_page #menu_categories #menu_navbar > ul > li:hover:has(.navbar-subnav):before {
+    height: var(--menu-mega-h, 100%);
+    min-height: var(--menu-col-h);
+    max-height: none;
+}
+
+/* ==========================================================================
+   Homepage / desktop mid-range RWD (Pulse custom)
+   Naprawa nachodzenia elementów poniżej ~1600px
+   ========================================================================== */
+
+@media (max-width: 1599px) {
+
+  /* Hotspoty: zone4 + zone1 w jednym rzędzie — mniej produktów w swiperze (JS) */
+  section#main_hotspot_zone4 {
+    width: 460px;
+    flex: 0 0 460px;
+    padding: 28px;
+  }
+
+  section#main_hotspot_zone1 {
+    width: calc(100% - 492px);
+    padding: 28px;
+  }
+
+  .hot-item-timer {
+    grid-template-columns: 1fr;
+  }
+
+  .hot-item-timer .hot-item-timer__timer .hot-item-timer__time {
+    width: 58px;
+    height: 58px;
+  }
+
+  .hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__value {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  #main_blog .article__block {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 1399px) {
+  #main_banner1[data-full-width="true"] {
+    --banner-mb: 64px;
+    max-width: calc(100% - 292px);
+    margin-bottom: var(--banner-mb);
+  }
+
+  /* Hotspoty nadal obok siebie — zone1 pokazuje 1 produkt (JS < 1550) */
+  section#main_hotspot_zone4 {
+    width: 400px;
+    flex: 0 0 400px;
+    padding: 24px;
+  }
+
+  section#main_hotspot_zone1 {
+    width: calc(100% - 424px);
+    padding: 24px;
+  }
+}
+
+@media (max-width: 1199px) {
+
+  #main_banner1[data-full-width="true"] {
+    --banner-mt: 20px;
+    --banner-mb: 48px;
+    max-width: calc(100% - 260px);
+    margin: var(--banner-mt) 0 var(--banner-mb) auto;
+  }
+
+  section#main_hotspot_zone4 {
+    width: 360px;
+    flex: 0 0 360px;
+    padding: 24px;
+  }
+
+  section#main_hotspot_zone1 {
+    width: calc(100% - 384px);
+    padding: 24px;
+  }
+}
+
+@media (max-width: 978px) {
+
+  #main_banner1[data-full-width="true"] {
+    --banner-mt: 16px;
+    --banner-mb: 32px;
+    max-width: 100%;
+    margin: var(--banner-mt) 0 var(--banner-mb);
+  }
+
+  #main_banner1[data-full-width="true"] {
+    --banner-ratio: 740 / 269;
+  }
+
+  #main_banner1[data-full-width="true"] .main_slider,
+  #main_banner1[data-full-width="true"] .main_slider__item > a,
+  #main_banner1[data-full-width="true"] picture,
+  #main_banner1[data-full-width="true"] img {
+    border-radius: 6px;
+  }
+
+  #main_banner1[data-full-width="true"] picture,
+  #main_banner1[data-full-width="true"] img {
+    max-height: none;
+  }
+
+  #main_banner1[data-full-width="true"]:after {
+    display: none;
+  }
+}
+	
+	
+/* Mobile RWD banera: dopiero ≤600px (Pulse domyślnie 756) — proporcje 360∶300 */
+@media (max-width: 600px) {
+  #main_banner1[data-full-width="true"] {
+    --banner-ratio: 360 / 300;
+  }
+
+  #main_banner1[data-full-width="true"] picture,
+  #main_banner1[data-full-width="true"] img {
+    max-height: none;
+  }
+}
+
+/*
+ * Slider mobile: kontener od krawędzi do krawędzi, aktywny slajd z 15px marginesem,
+ * obok 6px podglądu poprzedniego/następnego (pomniejszone). Nawigacja pod sliderem.
+ * Geometria: szerokość .swiper = 100% - 2*inset + gap, slajd (a) = 100% - gap.
+ */
+@media (max-width: 978px) {
+  #main_banner1[data-full-width="true"] {
+    --slide-inset: 15px;
+    --slide-gap: 9px;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+
+  #main_banner1[data-full-width="true"] .main_slider {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    row-gap: 12px;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  #main_banner1[data-full-width="true"] .main_slider__wrapper {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: calc(100% - 2 * var(--slide-inset) + var(--slide-gap));
+    margin: 0 auto;
+    overflow: visible !important;
+  }
+
+  #main_banner1[data-full-width="true"] .main_slider__item > a {
+    width: calc(100% - var(--slide-gap));
+    margin: 0 auto;
+    -webkit-transition: -webkit-transform 0.3s ease;
+    transition: transform 0.3s ease;
+  }
+
+  /* Sąsiednie slajdy: niższe, skalowane od krawędzi zwróconej do aktywnego */
+  /* Uwagi 26.11.2026: tylko po starcie Swipera. Wcześniej żaden slajd nie ma .swiper-slide-active, więc pierwszy też był
+     pomniejszony do 0,9 i po starcie „rozszerzał się” (311→345 px przy 390). */
+  #main_banner1[data-full-width="true"] .main_slider__wrapper.swiper-initialized .main_slider__item:not(.swiper-slide-active) > a {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+  #main_banner1[data-full-width="true"] .main_slider__item.swiper-slide-prev > a {
+    -webkit-transform-origin: right center;
+    transform-origin: right center;
+  }
+  #main_banner1[data-full-width="true"] .main_slider__item.swiper-slide-next > a {
+    -webkit-transform-origin: left center;
+    transform-origin: left center;
+  }
+
+  /* Strzałki po bokach, paginacja na środku — rząd pod sliderem */
+  #main_banner1[data-full-width="true"] .sliderNavigation {
+    display: contents !important;
+  }
+
+  #main_banner1[data-full-width="true"] .swiper-button-prev,
+  #main_banner1[data-full-width="true"] .swiper-button-next {
+    position: static !important;
+    grid-row: 2;
+    display: -webkit-box !important;
+    display: -ms-flexbox !important;
+    display: flex !important;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    -webkit-transform: none !important;
+    transform: none !important;
+    border: 0 !important;
+    background: transparent !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    color: #f65d2d;
+  }
+
+  #main_banner1[data-full-width="true"] .swiper-button-prev i,
+  #main_banner1[data-full-width="true"] .swiper-button-next i {
+    color: #f65d2d;
+  }
+
+  #main_banner1[data-full-width="true"] .swiper-button-prev {
+    grid-column: 1;
+    margin-left: var(--slide-inset);
+  }
+
+  #main_banner1[data-full-width="true"] .swiper-button-next {
+    grid-column: 3;
+    margin-right: var(--slide-inset);
+  }
+
+  #main_banner1[data-full-width="true"] .sliderPagination {
+    display: block !important;
+    grid-column: 2;
+    grid-row: 2;
+    min-width: 0;
+  }
+
+  #main_banner1[data-full-width="true"] .swiper-pagination {
+    position: static !important;
+    -webkit-transform: none !important;
+    transform: none !important;
+    width: auto !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+}
+
+@media (max-width: 978px) {
+
+  /* Homepage: nie trzymaj rozwiniętego megamenu w flow (idzie do aside) */
+  #container.main_page #menu_categories #menu_navbar {
+    display: none !important;
+  }
+
+  #container.main_page #menu_categories #menu_navbar > ul {
+    height: auto;
+    max-height: none;
+  }
+
+  #main_blog .article__block {
+    grid-template-columns: 1fr;
+  }
+
+  /* Mobile: zone4 w osobnej linii */
+  section#main_hotspot_zone4,
+  section#main_hotspot_zone1 {
+    width: 100%;
+    max-width: 100%;
+    flex: none;
+    float: none;
+    margin-left: 0;
+    margin-right: 0;
+	margin-bottom: 20px;
+  }
+
+  section#main_hotspot_zone4 {
+    margin-bottom: 24px;
+  }
+
+  /* Gorąca sztuka: odstęp od krawędzi daje sam padding sekcji */
+  section#main_hotspot_zone4 .hotspot__name,
+  section#main_hotspot_zone4 .hotspot__name .headline {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+	margin-bottom: 15px;
+  }
+
+  section#main_hotspot_zone4 .product .label_icons {
+    left: 0;
+  }
+
+  section#main_hotspot_zone4 .product .product__name {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+  }
+
+  /* [GM-01] pkt 62: ocena pod nazwą produktu (jak w makiecie; wcześniej order: -1 = nad nazwą) */
+  section#main_hotspot_zone4 .product .product-rating {
+    margin: 0 0 8px;
+  }
+
+  /* Pasek „Pozostało X z Y” — 8px */
+  section#main_hotspot_zone4 .status-indicator__wrapper .status-indicator__full {
+    height: 8px;
+    background: #cecece;
+  }
+
+  section#main_hotspot_zone4 .status-indicator__wrapper .status-indicator__percent {
+    height: 8px;
+    top: -8px;
+  }
+
+  /* Timer: tytuł na szerokość odliczania, większe paddingi i cyfry */
+  section#main_hotspot_zone4 .hot-item-timer {
+    grid-template-columns: max-content;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__title {
+    padding: 12px;
+  }
+
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer {
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time {
+    width: auto;
+    min-width: 64px;
+    height: auto;
+    padding: 10px 12px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__value {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  
+  #main_blog .headline__wrapper {
+	  flex-direction: row;
+	  justify-content: space-between;
+  }
+}
+
+/* Desktop: zone4 + zone1 w jednym rzędzie */
+@media (min-width: 979px) {	
+  section#main_hotspot_zone4 {
+    float: left;
+  }
+
+  section#main_hotspot_zone1 {
+    float: none;
+  }
+}
+
+@media (max-width: 978px) {
+	
+	  
+  #menu_buttons2  {
+	margin-bottom: 20px;
+	overflow: hidden;
+  }
+  
+  #menu_buttons2 a {
+	  border: 1px solid #CECECE;
+	  border-radius: 6px;
+		overflow: hidden;
+  }
+}
+
+@media (max-width: 978px) {
+	#YouTubeFeed {
+		padding: 20px;
+		margin-bottom: 20px;
+	}
+
+  .hot-item-timer .hot-item-timer__timer {
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+
+}
+
+
+/*
+ * Kompaktowe slidery na głównej — klasa .rnew-compact-slider ustawiana przez JS
+ * (helpers__responsiveSwiper) wg progu danego slidera, przełączana w locie przy resize:
+ *   Nowości (#main_hotspot_zone1) ≤699, Bestsellery (#main_hotspot_zone3) ≤978,
+ *   Kategorie ze zdjęciem ≤1000. Gorąca sztuka nigdy.
+ * Kafelki produktów max 240px, peek kolejnego (slidesPerView 'auto'), bez „Do koszyka”.
+ */
+.main_page section.rnew-compact-slider .hotspot .swiper-slide {
+  width: 240px !important;
+  max-width: 240px;
+}
+
+.main_page section.rnew-compact-slider .product .product__name {
+  font-size: 12px;
+  line-height: 18px;
+  height: 36px;
+  min-height: 36px;
+  max-height: 36px;
+  margin-bottom: 4px;
+}
+
+.main_page section.rnew-compact-slider .product .product__prices .price.--main .price__sub {
+  font-size: 16px;
+  line-height: 22px;
+}
+
+/* Cena nowego + najniższa cena: 12px, kółko 35px na wysokości obu wierszy (2×18px) */
+.main_page section.rnew-compact-slider .product .product__prices .price.--max,
+.main_page section.rnew-compact-slider .product .product__prices .price.--max.--hidden,
+.main_page section.rnew-compact-slider .product .product__prices .price.--omnibus,
+.main_page section.rnew-compact-slider .product .product__prices .price.--omnibus.--hidden {
+  font-size: 12px;
+  line-height: 18px;
+  min-height: 18px;
+  height: 18px;
+  padding-right: 40px !important;
+}
+
+.main_page section.rnew-compact-slider .product .product__prices .price.--max {
+  gap: 4px;
+}
+
+.main_page section.rnew-compact-slider .product .product__prices .price.--max .tooltip svg {
+  width: 12px;
+  height: 12px;
+}
+
+.main_page section.rnew-compact-slider .product .product__prices .price.--max .price_percent {
+  width: 35px;
+  height: 35px;
+  font-size: 12px;
+  line-height: 1;
+  bottom: 0 !important;
+}
+
+.main_page section.rnew-compact-slider .product .product__prices .price.--max .price_percent::after {
+  inset: 2px;
+}
+
+/* Ocena: gwiazdki, liczby 12px */
+.main_page section.rnew-compact-slider .product .product-rating {
+  min-height: 18px;
+  height: 18px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.main_page section.rnew-compact-slider .product .product-rating svg {
+  width: 12px;
+  height: 12px;
+}
+
+.main_page section.rnew-compact-slider .product .product-rating .rating,
+.main_page section.rnew-compact-slider .product .product-rating .rating-count {
+  font-size: 12px;
+  line-height: 18px;
+}
+
+/* Bez „Do koszyka” */
+.main_page section.rnew-compact-slider .product .add_to_basket,
+.main_page section.rnew-compact-slider .product .add_to_basket__link {
+  display: none !important;
+}
+
+/* Mniejsze badge na zdjęciu (12px, o połowę mniejsze paddingi) */
+.main_page section.rnew-compact-slider .product .label_icons .label,
+.main_page section.rnew-compact-slider .product .product_condition {
+  font-size: 12px;
+  line-height: 18px;
+  padding: 1px 4px;
+}
+
+/*
+ * Tor od krawędzi do krawędzi boksu (bez 20px paddingu sekcji), ucięte produkty dochodzą
+ * do obu krawędzi. Padding swipera = 20px odstępu na starcie i końcu toru.
+ * Swiper ma margin auto — szerokość i marginesy ustawione jawnie.
+ */
+.main_page section.rnew-compact-slider .hotspot .products__wrapper.swiper {
+  width: calc(100% + 40px) !important;
+  max-width: none;
+  margin-left: -20px !important;
+  margin-right: -20px !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Slidery produktów na głównej ≤978: strzałki 34×34, ukryte gdy nie da się przewinąć w danym kierunku */
+@media (max-width: 978px) {
+  .main_page .hotspot > .swiper-button-prev,
+  .main_page .hotspot > .swiper-button-next {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+  }
+
+  .main_page .hotspot > .swiper-button-prev i,
+  .main_page .hotspot > .swiper-button-next i {
+    font-size: 14px;
+    line-height: 1;
+  }
+
+  .main_page .hotspot > .swiper-button-prev.swiper-button-disabled,
+  .main_page .hotspot > .swiper-button-next.swiper-button-disabled {
+    display: none !important;
+  }
+
+  /*
+   * Jednolite odsunięcie strzałek od krawędzi boksu — 10px
+   * (.hotspot siedzi w 20px paddingu sekcji → -10px). Transform tylko do centrowania w pionie.
+   */
+  .main_page section[id^="main_hotspot_zone"] .hotspot > .swiper-button-prev {
+    left: -10px !important;
+    right: auto !important;
+    margin: 0 !important;
+    -webkit-transform: translateY(-50%) !important;
+    transform: translateY(-50%) !important;
+  }
+
+  .main_page section[id^="main_hotspot_zone"] .hotspot > .swiper-button-next {
+    right: -10px !important;
+    left: auto !important;
+    margin: 0 !important;
+    -webkit-transform: translateY(-50%) !important;
+    transform: translateY(-50%) !important;
+  }
+}
+
+/*
+ * 700–978: Gorąca sztuka + Nowości nadal obok siebie (jak desktop ≤1199),
+ * Nowości pokazują 1 pełny slajd. Jedno pod drugim dopiero ≤699.
+ */
+@media (min-width: 700px) and (max-width: 978px) {
+  section#main_hotspot_zone4 {
+    float: left;
+    width: 360px;
+    max-width: 360px;
+    margin: 0 0 20px 0;
+  }
+
+  section#main_hotspot_zone1 {
+    float: none;
+    width: calc(100% - 384px);
+    max-width: calc(100% - 384px);
+    margin: 0 0 20px auto;
+  }
+}
+
+/*
+ * Filmy YT i blog na głównej — kompakt ≤978 (klasa .rnew-compact-slider z JS, jak slidery produktów):
+ * kafelki 240px + peek kolejnego, tor od krawędzi do krawędzi boksu (20px padding sekcji),
+ * strzałki 34×34 10px od krawędzi boksu, ukryte gdy nie da się przewinąć.
+ */
+
+/* --- YT --- */
+#YouTubeFeed.rnew-compact-slider .yt-feed__viewport {
+  margin-left: -20px;
+  margin-right: -20px;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed__viewport .yt-feed__swiper {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed__viewport .yt-feed__swiper .swiper-slide {
+  width: 240px !important;
+  max-width: 240px;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card .yt-feed__thumb-wrap .yt-feed__thumb {
+  width: 100%;
+  height: 135px;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card .yt-feed__title-text {
+  font-size: 14px;
+  line-height: 20px;
+  margin-top: 10px;
+}
+
+/* Strzałki: na środku miniatury (135px / 2) */
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__nav--prev,
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__nav--next {
+  top: 67px !important;
+  bottom: auto !important;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
+  margin: 0 !important;
+  -webkit-transform: translateY(-50%) !important;
+  transform: translateY(-50%) !important;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__nav--prev {
+  left: 10px !important;
+  right: auto !important;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed .yt-feed__viewport .yt-feed__nav--next {
+  right: 10px !important;
+  left: auto !important;
+}
+
+/* --- Blog --- */
+#main_blog .rnew-blog-swiper__nav {
+  display: none !important;
+}
+
+#main_blog.rnew-compact-slider .rnew-blog-swiper {
+  width: calc(100% + 40px) !important;
+  max-width: none;
+  margin-left: -20px !important;
+  margin-right: -20px !important;
+  padding: 0 20px !important;
+  overflow: hidden;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+#main_blog.rnew-compact-slider .article__block.swiper-wrapper {
+  display: -webkit-box !important;
+  display: -ms-flexbox !important;
+  display: flex !important;
+  grid-template-columns: none;
+  gap: 0 !important;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+}
+
+/* Jednakowa wysokość, „Czytaj więcej” zawsze na dole */
+#main_blog.rnew-compact-slider .article__item.swiper-slide {
+  width: 240px !important;
+  max-width: 240px;
+  height: auto !important;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__image_wrapper {
+  display: block;
+  width: 100%;
+  height: 185px;
+  max-height: 185px;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__image {
+  width: 100%;
+  height: 185px;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__name_wrapper {
+  margin: 12px 0 6px;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__name {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* Zajawka 14px, max 3 linie */
+#main_blog.rnew-compact-slider .article__item .article__text {
+  font-size: 14px;
+  line-height: 20px;
+  height: auto;
+  max-height: 60px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* „Czytaj więcej ›” — pomarańczowe, do lewej, zawsze widoczne (desktop: wysuwa się na hover) */
+#main_blog.rnew-compact-slider .article__item .article__more_link {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-item-align: start;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 10px;
+  color: #d14512; /* [G-05] pkt 18 (uwaga 26.11.2026): kolor pod WCAG jak na PC i w „Zobacz więcej” (było #f65d2d) */
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  text-transform: none;
+  -webkit-transform: none;
+  transform: none;
+}
+
+#main_blog.rnew-compact-slider .article__item .article__more_link .icon {
+  display: none;
+}
+
+/* Strzałki: na środku zdjęcia (185px / 2) */
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav {
+  display: -webkit-box !important;
+  display: -ms-flexbox !important;
+  display: flex !important;
+  top: 92px !important;
+  bottom: auto !important;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
+  margin: 0 !important;
+  -webkit-transform: translateY(-50%) !important;
+  transform: translateY(-50%) !important;
+}
+
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav.swiper-button-prev {
+  left: 10px !important;
+  right: auto !important;
+}
+
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav.swiper-button-next {
+  right: 10px !important;
+  left: auto !important;
+}
+
+/* Wspólne: ikonka 14px, ukrycie gdy nie da się przewinąć */
+#YouTubeFeed.rnew-compact-slider .yt-feed__nav i,
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav i {
+  font-size: 14px;
+  line-height: 1;
+}
+
+#YouTubeFeed.rnew-compact-slider .yt-feed__nav.swiper-button-disabled,
+#YouTubeFeed.rnew-compact-slider .yt-feed__nav.swiper-button-lock,
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav.swiper-button-disabled,
+#main_blog.rnew-compact-slider .rnew-blog-swiper__nav.swiper-button-lock {
+  display: none !important;
+}
+
+/* YT: kafelki równej wysokości, meta (data • wyświetlenia) zawsze na dole */
+#YouTubeFeed .yt-feed__swiper .swiper-wrapper {
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+}
+
+#YouTubeFeed .yt-feed__swiper .swiper-wrapper .swiper-slide {
+  height: auto !important;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  width: 100%;
+}
+
+#YouTubeFeed .yt-feed .yt-feed__viewport .yt-feed__swiper .swiper-wrapper .swiper-slide .yt-feed__card .yt-feed__meta {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* Blog: link „Zobacz wszystkie” w nagłówku bez wersalików na mobile */
+@media (max-width: 978px) {
+  #main_blog .headline__wrapper .headline__after {
+    text-transform: none;
+  }
+}
+
+/* =====================================================================
+   Poprawki Composer: uwagi klienta, docs/poprawki-composer/README.md
+   ===================================================================== */
+
+/* [G-14] pkt 26: tekst SEO na stronie głównej na pełną szerokość kontenera, jak sekcje wokół
+   (świadome odstępstwo od makiety na prośbę klienta). Nadpisuje max-width: 1056px z reguł #main_cms2. */
+#main_cms2 > .cms__text,
+#main_cms2 > .cms__text:has(h1) {
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* [G-02] pkt 14: baner główny, wyraźniejsze strzałki i kropki.
+   Strzałki: większy, pogrubiony znak w pełnym pomarańczu (pojawianie się po najechaniu bez zmian).
+   Kropki: grubszy pomarańczowy obrys, aktywna wypełniona. */
+#main_banner1 .swiper-button-prev,
+#main_banner1 .swiper-button-next {
+  color: #f65d2d;
+}
+#main_banner1 .swiper-button-prev i,
+#main_banner1 .swiper-button-next i {
+  font-size: 26px;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+#main_banner1 .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  opacity: 1;
+}
+#main_banner1 .swiper-pagination-bullet:after {
+  border-width: 2px !important;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* [G-05] pkt 17: linki „Zobacz więcej” w nagłówkach sekcji zwykłymi literami, w kolorze z makiety (#d14512, kontrast WCAG AA).
+   Tekst „Zobacz wszystko / wszystkie” → „Zobacz więcej” podmienia theme.js (global__seeMoreLabels__init). */
+section#main_hotspot_zone1 .hotspot__name .headline__after,
+section#main_hotspot_zone3 .hotspot__name .headline__after,
+#main_blog .headline__wrapper .headline__after,
+#YouTubeFeed .yt-feed .yt-feed__header .yt-feed__show-all {
+  text-transform: none;
+  color: #d14512;
+}
+/* [G-05] Blog: „Czytaj więcej” po najechaniu na wpis zwykłymi literami */
+#main_blog .article__item .article__more_link {
+  text-transform: none;
+}
+
+/* [G-06] pkt 18: kafelki kategorii jednakowej szerokości (wcześniej szerokość zależała od długości napisu).
+   Nie dotyczy wersji slidera na mobile (.rnew-compact-slider ma własną stałą szerokość). */
+.main-categories-with-image:not(.rnew-compact-slider) .container .section-body .category-item {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 0px;
+  flex: 1 1 0px;
+}
+
+/* [G-08] pkt 20: blog, opis ucinany na 3 liniach z „…”, tytuł max 2 linie z „…”.
+   Tytuł zawsze zajmuje miejsce na 2 linie, więc opisy i „Czytaj więcej” zaczynają się na tej samej wysokości. */
+#main_blog:not(.rnew-compact-slider) .article__item .article__name_wrapper {
+  min-height: 42px;
+}
+#main_blog:not(.rnew-compact-slider) .article__item .article__name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+#main_blog:not(.rnew-compact-slider) .article__item .article__text {
+  height: 66px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* [GM-03] pkt 64: strona główna na mobile, nagłówek „Często zadawane pytania” wyśrodkowany jak „Opinie naszych klientów” */
+@media (max-width: 978px) {
+  #main_faq .section-header .section-title {
+    text-align: center;
+  }
+}
+
+/* [G-03] pkt 15: Gorąca sztuka na PC w układzie z mobile (poprawionym wcześniej wg projektu od Kasi).
+   Tylko #main_hotspot_zone4, od 979 px (poniżej działa układ mobile).
+   Cena: cena → cena nowego → najniższa cena, kółko rabatu po prawej na wysokości dwóch dolnych wierszy.
+   Pasek „Pozostało X z Y” 8 px. Licznik: tytuł w kafelku o szerokości odliczania, większe cyfry, wyśrodkowany. */
+@media (min-width: 979px) {
+  body section#main_hotspot_zone4 .product .product__prices {
+    position: relative;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+  }
+  body section#main_hotspot_zone4 .product .product__prices > * {
+    -webkit-box-ordinal-group: 6;
+    -ms-flex-order: 5;
+    order: 5;
+  }
+  body section#main_hotspot_zone4 .product .product__prices .price.--main {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 1;
+  }
+  body section#main_hotspot_zone4 .product .product__prices .price.--points {
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+  }
+  body section#main_hotspot_zone4 .product .product__prices .price.--max,
+  body section#main_hotspot_zone4 .product .product__prices .price.--max.--hidden {
+    -webkit-box-ordinal-group: 4;
+    -ms-flex-order: 3;
+    order: 3;
+    position: relative !important;
+    margin: 4px 0 0 !important;
+    padding-right: 0 !important;
+  }
+  body section#main_hotspot_zone4 .product .product__prices .price.--omnibus {
+    -webkit-box-ordinal-group: 5;
+    -ms-flex-order: 4;
+    order: 4;
+    padding-right: 0;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  /* Uwagi 26.11.2026: ceny (główna, cena nowego, najniższa) jako jedna kolumna o szerokości najszerszego wiersza,
+     kółko rabatu 20 px za nią, wyśrodkowane w pionie na wierszu „Cena nowego” (było przy prawej krawędzi, przy dolnych wierszach). */
+  body section#main_hotspot_zone4 .product .product__prices {
+    -ms-flex-item-align: start;
+    align-self: flex-start;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    max-width: calc(100% - 70px);
+  }
+  body section#main_hotspot_zone4 .product .product__prices .price.--max .price_percent {
+    position: absolute !important;
+    left: calc(100% + 20px) !important;
+    right: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+    -webkit-transform: translateY(-50%) !important;
+    transform: translateY(-50%) !important;
+  }
+
+  section#main_hotspot_zone4 .status-indicator__wrapper .status-indicator__full {
+    height: 8px;
+    background: #cecece;
+  }
+  section#main_hotspot_zone4 .status-indicator__wrapper .status-indicator__percent {
+    height: 8px;
+    top: -8px;
+  }
+
+  /* Licznik na PC: kafelek „Kolejna gorąca sztuka” i kafelki odliczania w jednym wierszu, tej samej wysokości */
+  section#main_hotspot_zone4 .hot-item-timer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__title {
+    height: auto;
+    padding: 12px;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer {
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time {
+    width: auto;
+    min-width: 64px;
+    height: auto;
+    padding: 10px 12px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__value {
+    font-size: 24px;
+    line-height: 30px;
+  }
+}
+
+/* [G-03] pkt 15: licznik Gorącej sztuki na mobile jak licznik promocji na karcie produktu (K-09):
+   jedno szare pole na pełną szerokość, tytuł na środku, cyfry z podpisem pod spodem, pionowe kreski między grupami. */
+@media (max-width: 978px) {
+  section#main_hotspot_zone4 .hot-item-timer {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    gap: 6px;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 6px;
+    background: #f5f5f5;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__title {
+    height: auto;
+    padding: 0;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #333333;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer {
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    gap: 0;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time {
+    width: auto;
+    min-width: 56px;
+    height: auto;
+    padding: 0 12px;
+    border-radius: 0;
+    background: transparent;
+  }
+  /* kreska przed każdą widoczną grupą poza pierwszą (pierwsza, „dni”, jest ukryta) */
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time:not(:first-child):not(:nth-child(2)) {
+    border-left: 1px solid #d6d6d6;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__value {
+    font-size: 26px;
+    line-height: 33px;
+  }
+  section#main_hotspot_zone4 .hot-item-timer .hot-item-timer__timer .hot-item-timer__time .hot-item-timer__label {
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+/* [G-03] pkt 15: tag „Taniej o X zł” po prawej przy nagłówku „Gorąca sztuka” (wstawia theme.js, frontpage__hotItemSaving__init) */
+section#main_hotspot_zone4 .hotspot__name {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  gap: 12px;
+}
+section#main_hotspot_zone4 .hotspot__name .rnew-hot-saving {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  padding: 2px 6px;
+  border-radius: 4px; /* jak plakietki */
+  background: #252474;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* [G-03] pkt 15: przycisk „Do koszyka” w Gorącej sztuce z niższymi paddingami (górny i dolny 7 px zamiast 15,5 px; przycisk 40 px zamiast 48 px) */
+section#main_hotspot_zone4 .product .add_to_basket .btn {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+}
+/* Uwagi 26.11.2026: pasek „Pozostało X z Y” i napis nad nim na całą szerokość (styl w treści Gorącej sztuki z panelu daje 90%) */
+section#main_hotspot_zone4 .status-indicator__wrapper,
+section#main_hotspot_zone4 .status-texts__wrapper {
+  width: 100%;
+}
+/* Uwagi 30.11.2026: na PC ta sama kolejność co na mobile: „Pozostało X szt. z Y” nad paskiem
+   (ogólna reguła .product__status_wrapper ma column-reverse), licznik „Kolejna gorąca sztuka” nad „Do koszyka”.
+   Na mobile odstępy nadpisuje blok niżej. */
+section#main_hotspot_zone4 .product__status_wrapper {
+  flex-direction: column;
+  gap: 6px;
+}
+section#main_hotspot_zone4 .product__content_wrapper > .hot-item-timer {
+  order: 1;
+  margin: 16px 0 0;
+}
+section#main_hotspot_zone4 .product__content_wrapper > .add_to_basket {
+  order: 2;
+}
+/* Uwagi 30.11.2026: bez dolnego paddingu pod „Do koszyka” (Pulse: padding: var(--product-content-padding), 12 px), PC i mobile */
+section#main_hotspot_zone4 .product .product__content_wrapper {
+  padding-bottom: 0;
+}
+/* Na mobile margines pod nagłówkiem na całym h3 (był na linku), żeby tag „Taniej o” był wyśrodkowany w pionie względem napisu */
+@media (max-width: 978px) {
+  section#main_hotspot_zone4 .hotspot__name .headline {
+    margin-bottom: 0 !important;
+  }
+  section#main_hotspot_zone4 .hotspot__name {
+    margin-bottom: 15px !important;
+  }
+}
+
+/* [G-03] pkt 15: Gorąca sztuka na mobile.
+   Kolejność: „Pozostało X szt. z Y” nad paskiem, licznik nad „Do koszyka”.
+   Rozmiary nazwy, plakietek, cen i kółka jak na kafelkach innych sliderów na mobile (.rnew-compact-slider). */
+@media (max-width: 978px) {
+  section#main_hotspot_zone4 .hotspot__name .rnew-hot-saving {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  section#main_hotspot_zone4 .product__status_wrapper {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    gap: 6px;
+  }
+  section#main_hotspot_zone4 .status-indicator__wrapper .status-indicator__percent {
+    top: -8px;
+  }
+  section#main_hotspot_zone4 .status-texts__wrapper {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  section#main_hotspot_zone4 .product__content_wrapper > .hot-item-timer {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 1;
+    margin: 12px 0 0;
+  }
+  section#main_hotspot_zone4 .product__content_wrapper > .add_to_basket {
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+  }
+
+  section#main_hotspot_zone4 .product .product__name {
+    font-size: 12px;
+    line-height: 18px;
+    margin-bottom: 4px;
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--main .price__sub {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--max,
+  section#main_hotspot_zone4 .product .product__prices .price.--max.--hidden,
+  section#main_hotspot_zone4 .product .product__prices .price.--omnibus,
+  section#main_hotspot_zone4 .product .product__prices .price.--omnibus.--hidden {
+    font-size: 12px;
+    line-height: 18px;
+    min-height: 18px;
+    height: 18px;
+    padding-right: 0 !important;
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--max {
+    gap: 4px;
+    position: relative !important;
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--max .tooltip svg {
+    width: 12px;
+    height: 12px;
+  }
+  /* Uwagi 26.11.2026: na mobile jak na PC: ceny jedną kolumną, kółko 20 px za nią, na wysokości „Ceny nowego” */
+  body section#main_hotspot_zone4 .product .product__prices {
+    -ms-flex-item-align: start;
+    align-self: flex-start;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    max-width: calc(100% - 55px);
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--max .price_percent {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+    line-height: 1;
+    left: calc(100% + 20px) !important;
+    right: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+    -webkit-transform: translateY(-50%) !important;
+    transform: translateY(-50%) !important;
+  }
+  section#main_hotspot_zone4 .product .product__prices .price.--max .price_percent::after {
+    inset: 2px;
+  }
+  section#main_hotspot_zone4 .product .label_icons .label,
+  section#main_hotspot_zone4 .product .product_condition {
+    font-size: 12px;
+    line-height: 18px;
+    padding: 1px 4px;
+  }
+}
+
+/* [G-07] pkt 19: Filmy, miniatura wypełnia całe pole (bez czarnych pasów) i ma zaokrąglone rogi.
+   Miniatury YouTube „hqdefault” to 4:3 z wpalonymi czarnymi pasami; ramka 16:9 + object-fit: cover ucina dokładnie pasy. */
+#YouTubeFeed .yt-feed__card .yt-feed__thumb-wrap {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 6px;
+}
+#YouTubeFeed .yt-feed__card .yt-feed__thumb-wrap .yt-feed__thumb {
+  width: 100% !important;
+  height: 100% !important;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+/* [G-10] pkt 22: opinia bez oceny (rateValue 0 w danych z panelu) nie pokazuje gwiazdek; wiersz zachowuje wysokość */
+.main-reviews-our-customers .review-item .review-rating.--none {
+  min-height: 14px;
+}
+
+/* Filmy (PC): strzałki częściowo poza ramką sekcji, jak w pozostałych sliderach (Marki, Opinie): środek strzałki na krawędzi sekcji.
+   Viewport miał overflow: hidden, a strzałki były przesunięte do środka (na miniatury). Slider (.yt-feed__swiper) dalej ucina miniatury.
+   Sekcja ma padding 40 px, strzałka 44 px → 40 + 22 = 62 px poza viewportem. */
+@media (min-width: 979px) {
+  #YouTubeFeed .yt-feed .yt-feed__viewport {
+    overflow: visible;
+  }
+  #YouTubeFeed:not(.rnew-compact-slider) .yt-feed .yt-feed__viewport .yt-feed__nav--prev {
+    left: -62px;
+    right: auto;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+  #YouTubeFeed:not(.rnew-compact-slider) .yt-feed .yt-feed__viewport .yt-feed__nav--next {
+    right: -62px;
+    left: auto;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+}
+
+/* [G-09] pkt 21: opinie, pod opinią „Opinia zweryfikowana” z zielonym znaczkiem i „więcej” (link do profilu źródła). Wstawia theme.js. */
+.main-reviews-our-customers .review-item .review-verified {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 18px;
+  color: #767676;
+}
+.main-reviews-our-customers .review-item .review-verified svg {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+.main-reviews-our-customers .review-item .review-verified__more {
+  color: #252474;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+/* [G-18] pkt 31: „więcej” to przycisk otwierający okno — wygląd jak link */
+.main-reviews-our-customers .review-item button.review-verified__more {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  line-height: inherit;
+  cursor: pointer;
+}
+.main-reviews-our-customers .review-item button.review-verified__more:hover,
+.main-reviews-our-customers .review-item button.review-verified__more:focus-visible {
+  color: #f65d2d;
+}
+/* Okno „Jak działają opinie klientów?” (.rnew-benefit-modal.--reviews-info) */
+.rnew-benefit-modal.--reviews-info .rnew-reviews-info__icon {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+}
+.rnew-benefit-modal.--reviews-info .rnew-benefit-modal__dialog {
+  max-width: 640px;
+}
+.rnew-benefit-modal.--reviews-info .rnew-reviews-info__h {
+  margin: 4px 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #161515;
+}
+.rnew-benefit-modal.--reviews-info .rnew-reviews-info__sub {
+  margin: 14px 0 4px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #161515;
+}
+/* [G-11] pkt 23: logo źródeł opinii jako linki */
+.main-reviews-our-customers .container .section-header .right-side a {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  line-height: 0;
+  -webkit-transition: opacity 0.15s ease;
+  transition: opacity 0.15s ease;
+}
+.main-reviews-our-customers .container .section-header .right-side a:hover {
+  opacity: 0.8;
+}
+
+/* [GM-04] pkt 65: strona główna na mobile, tekst SEO zwinięty do kilku linii z zanikaniem i „Zobacz więcej” (JS: frontpage__seoCollapse__init).
+   Przycisk i zanikanie jak przy opisie kategorii na listingu. */
+@media (max-width: 978px) {
+  #main_cms2 .rnew-seo-collapse.--collapsible {
+    position: relative;
+  }
+  #main_cms2 .rnew-seo-collapse.--collapsible:not(.--expanded) .rnew-listing-desc__clip {
+    max-height: 240px;
+    overflow: hidden;
+  }
+  #main_cms2 .rnew-seo-collapse.--collapsible .rnew-listing-desc__fade {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+  #main_cms2 .rnew-seo-collapse.--collapsible:not(.--expanded) .rnew-listing-desc__fade {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    height: 120px;
+    -webkit-box-align: end;
+    -ms-flex-align: end;
+    align-items: flex-end;
+    padding-bottom: 4px;
+    background: linear-gradient(180deg, rgba(245, 245, 245, 0) 0%, rgba(245, 245, 245, 0.85) 45%, #f5f5f5 78%);
+    pointer-events: none;
+  }
+  #main_cms2 .rnew-seo-collapse.--collapsible.--expanded .rnew-listing-desc__fade {
+    padding-top: 16px;
+  }
+  /* Przycisk jak na listingu (po podziale CSS strona główna nie ładuje listing.css) */
+  #main_cms2 .rnew-seo-collapse .rnew-listing-desc__toggle {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 1px solid #767676;
+    border-radius: 4px;
+    background: #fff;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    pointer-events: auto;
+  }
+  #main_cms2 .rnew-seo-collapse .rnew-listing-desc__toggle svg {
+    display: block;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+  }
+  #main_cms2 .rnew-seo-collapse .rnew-listing-desc__toggle svg.--up {
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+  }
+}
+#main_cms2 .rnew-seo-collapse:not(.--collapsible) .rnew-listing-desc__fade {
+  display: none;
+}
+
+/* [GM-04] pkt 65 (opakowanie): bloki tekstu SEO są przeniesione do .rnew-seo-collapse; na PC opakowanie nie zmienia układu */
+@media (min-width: 979px) {
+  #main_cms2 > .rnew-seo-collapse,
+  #main_cms2 > .rnew-seo-collapse > .rnew-listing-desc__clip {
+    display: contents;
+  }
+  #main_cms2 > .rnew-seo-collapse .rnew-listing-desc__fade {
+    display: none;
+  }
+}
+/* [G-14] pkt 26 dla bloków przeniesionych do opakowania: pełna szerokość kontenera */
+#main_cms2 .rnew-seo-collapse .cms__text {
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* [G-03] pkt 15: Nowości obok Gorącej sztuki, karty na całą wysokość sekcji (bez pustego pasa pod kartami).
+   Sekcja ma wysokość wiersza (jak Gorąca sztuka); slider i karty ją wypełniają, nadmiar bierze pole zdjęcia. */
+@media (min-width: 979px) {
+  section#main_hotspot_zone1 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+  section#main_hotspot_zone1 > .hotspot {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+  section#main_hotspot_zone1 > .hotspot > .products__wrapper {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  section#main_hotspot_zone1 .hotspot__products {
+    height: 100% !important; /* slider ustawia wysokość w style=, która blokowała rozciąganie kart */
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+  }
+  section#main_hotspot_zone1 .hotspot__products > .product {
+    height: auto !important;
+  }
+  section#main_hotspot_zone1 .hotspot__products > .product .product__icon {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 0px;
+    flex: 1 1 0px;
+    height: auto;
+    min-height: 200px;
+    max-height: 300px;
+  }
+  section#main_hotspot_zone1 .hotspot__products > .product .product__content_wrapper {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 auto;
+    flex: 0 0 auto;
+  }
+  section#main_hotspot_zone1 .hotspot__products > .product .product__icon img,
+  section#main_hotspot_zone1 .hotspot__products > .product .product__icon picture {
+    height: 100%;
+    max-height: 100%;
+  }
+}
+
+/* [G-01] pkt 13: krawędzie sekcji równo z nagłówkiem i stopką (PC/tablet).
+   Sekcje były węższe o 15 px z każdej strony przez padding #content (col-12); nagłówek i stopka mają krawędzie 15 px dalej. */
+@media (min-width: 979px) {
+  #container.main_page #content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* [pkt 139] Filmy na stronie głównej: okno z odtwarzaczem YouTube nad stroną (theme.js: frontpage__youTubeFeedModal__*).
+   Ciemne tło, film 16:9 na maks. 1100 px szerokości i wysokość ekranu, krzyżyk nad filmem po prawej. */
+.rnew-video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 16px 24px;
+  box-sizing: border-box;
+  background: rgba(22, 21, 21, 0.85);
+  overscroll-behavior: contain;
+}
+
+.rnew-video-modal__dialog {
+  position: relative;
+  width: min(1100px, 100%, calc((100vh - 96px) * 16 / 9));
+}
+
+.rnew-video-modal__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.rnew-video-modal__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.rnew-video-modal__close {
+  position: absolute;
+  top: -48px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.rnew-video-modal__close:hover {
+  background: #f65d2d;
+}
+
+.rnew-video-modal__close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

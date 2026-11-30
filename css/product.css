@@ -1,0 +1,6436 @@
+/*
+ * Karta produktu (#container.projector_page)
+ * Wygenerowane automatycznie z css/style.css (podział per typ strony).
+ */
+.projector-watch-video-button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 84px;
+    height: 84px;
+    margin: 0;
+    padding: 8px 6px;
+    border: 0;
+    border-radius: 4px;
+    background: #ffffff;
+    box-shadow: 0px 8px 24px 0px #00000010;
+    cursor: pointer;
+    box-sizing: border-box;
+    appearance: none;
+    -webkit-appearance: none;
+    transition: box-shadow 0.18s ease, transform 0.18s ease, color 0.18s ease;
+}
+.projector-watch-video-button svg {
+    display: block;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    transition: transform 0.18s ease;
+}
+.projector-watch-video-button svg path {
+    transition: stroke 0.18s ease;
+}
+.projector-watch-video-button__label {
+    display: block;
+    max-width: 100%;
+    color: #767676;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    text-align: center;
+    transition: color 0.18s ease;
+}
+.projector-watch-video-button:hover,
+.projector-watch-video-button:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0px 10px 28px 0px #00000018;
+    outline: none;
+}
+.projector-watch-video-button:hover .projector-watch-video-button__label,
+.projector-watch-video-button:focus-visible .projector-watch-video-button__label {
+    color: #333333;
+}
+.projector-watch-video-button:hover svg path,
+.projector-watch-video-button:focus-visible svg path {
+    stroke: #333333;
+}
+.projector-watch-video-button:active {
+    transform: translateY(0);
+    box-shadow: 0px 6px 18px 0px #00000012;
+}
+.modal-video-preview .mask {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+}
+
+/* Proces odnawiania — karta produktu (boks, layout poziomy) */
+.product-renewal-process {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 24px 0 0;
+    padding: 25px;
+    color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    background: url(https://rnew.pl/data/include/cms/emedia/theme/assets/img/proces-odnawiania-w-rnew-tlo.jpg) 50% 50% / cover no-repeat;
+}
+.product-renewal-process .section-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+.product-renewal-process .section-header .section-title {
+    margin: 0;
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 600;
+    color: #fff;
+}
+.product-renewal-process .section-header .section-description {
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+}
+.product-renewal-process .section-body {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px 20px;
+}
+.product-renewal-process .section-body .process-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+}
+.product-renewal-process .section-body .process-item img {
+    flex: 0 0 85px;
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.product-renewal-process .section-body .process-item .process-item__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 0;
+}
+.product-renewal-process .section-body .process-item .step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    margin: 0;
+    border-radius: 100%;
+    background: rgba(245, 245, 245, 0.08);
+    color: #f65d2d;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 600;
+}
+.product-renewal-process .section-body .process-item .item-title {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    text-align: left;
+    color: #fff;
+}
+
+@media (max-width: 1199px) {
+  .product-renewal-process .section-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .product-renewal-process .section-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* "Więcej opcji" — ten sam slide-up co Do koszyka */
+.product a.add_to_basket__link.btn,
+.product a.add_to_basket__link {
+    display: block;
+    position: relative;
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    height: 48px;
+    margin-top: auto;
+    padding: 15px 0 0 !important;
+    overflow: hidden;
+    border: 0 !important;
+    border-radius: 6px;
+    background: transparent !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    color: transparent !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    text-decoration: none !important;
+    text-transform: none;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    width: 100%;
+}
+.product a.add_to_basket__link::after {
+    content: attr(title);
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 48px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    background: #f65d2d;
+    border: 1px solid #f65d2d;
+    border-radius: 6px;
+    color: #161515;
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 700;
+    text-transform: none;
+    -webkit-transition: -webkit-transform 0.3s ease-in-out, background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    transition: transform 0.3s ease-in-out, background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    -webkit-transform: translateY(100%);
+    transform: translateY(100%);
+}
+.product:hover a.add_to_basket__link::after {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+}
+.product a.add_to_basket__link:hover::after {
+    background: #252474;
+    border-color: #252474;
+    color: #fff;
+}
+.product_condition.--nowy { background-color: #C9DEF6; }
+.product_condition.--doskonaly { background-color: #9BEFD2; }
+
+/* Baner strefy 3 — oryginał ukryty na karcie produktu (pokazujemy klon na dole) */
+.rnew-projector #menu_additional2.--rnew-product-banner-zone3-host,
+.rnew-projector #main_banner3.--rnew-product-banner-zone3-host,
+.rnew-projector #menu_banners3.--rnew-product-banner-zone3-host,
+.rnew-projector #menu_buttons3.--rnew-product-banner-zone3-host,
+.rnew-projector [data-rnew-listing-banner-zone3].--rnew-product-banner-zone3-host {
+  display: none !important;
+}
+
+#content > .rnew-product-banner-zone3-panel,
+#content.rnew-projector > .rnew-product-banner-zone3-panel {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 24px;
+  padding: 0 !important;
+  background: transparent !important;
+  display: block !important;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+#content > .rnew-product-banner-zone3-panel[hidden],
+#content > .rnew-product-banner-zone3-panel.--empty {
+  display: block !important;
+}
+
+#content [data-rnew-product-banner-zone3],
+#content .rnew-product-banner-zone3 {
+  display: block !important;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #CECECE;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+#content [data-rnew-product-banner-zone3].--first,
+#content [data-rnew-product-banner-zone3].--second,
+#content .rnew-product-banner-zone3.--first,
+#content .rnew-product-banner-zone3.--second {
+  display: block !important;
+}
+
+#content [data-rnew-product-banner-zone3] a,
+#content .rnew-product-banner-zone3 a {
+  display: block !important;
+  line-height: 0;
+}
+
+#content [data-rnew-product-banner-zone3] img,
+#content [data-rnew-product-banner-zone3] picture,
+#content [data-rnew-product-banner-zone3] picture img {
+  display: block !important;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+/* Emblemat promocji ukryty na karcie produktu (natywny sownik/parametr) */
+.rnew-hide-promo-emblem-param {
+  display: none !important;
+}
+
+/* --- Dialogi (zarządzaj / udostępnij / przenieś) --- */
+.sl_dialog .sl_dialog__wrapper,
+.sl_share .sl_dialog__wrapper,
+.sl_move .sl_dialog__wrapper,
+.sl_d_manage .sl_dialog__wrapper,
+.sl_m_manage .sl_dialog__wrapper {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.sl_share__link,
+.sl_m_manage__link,
+.sl_create__link,
+.sl_d_manage__list_sub,
+.sl_m_manage__list_sub,
+.sl_move__name {
+  color: #333333;
+}
+
+.sl_share__link:hover,
+.sl_m_manage__link:hover,
+.sl_create__link:hover,
+.sl_d_manage__list_sub:hover,
+.sl_m_manage__list_sub:hover {
+  color: #f65d2d !important;
+}
+
+.sl_create__link {
+  color: #f65d2d !important;
+  font-weight: 500;
+}
+
+.sl_change_name__button.btn.--solid,
+.sl_create__button.btn.--solid,
+.sl_move__button.btn.--solid,
+.sl_share__link.--start.btn.--outline {
+  border-radius: 6px !important;
+}
+
+.sl_change_name__button.btn.--solid,
+.sl_create__button.btn.--solid,
+.sl_move__button.btn.--solid {
+  background: #f65d2d !important;
+  border-color: #f65d2d !important;
+  color: #161515 !important;
+  font-weight: 600;
+}
+
+.sl_change_name__input.f-control,
+.sl_create__input.f-control,
+.sl_share__copy_input {
+  border: 1px solid #767676 !important;
+  border-radius: 6px !important;
+  height: 44px;
+  color: #161515;
+}
+
+.sl_change_name__input.f-control:focus,
+.sl_create__input.f-control:focus {
+  border-color: #f65d2d !important;
+  box-shadow: 0 0 0 3px rgba(246, 93, 45, 0.12);
+  outline: none;
+}
+
+.sl_move__input:checked + .sl_move__group_label .sl_move__name,
+.sl_dialog_close:hover:after,
+.sl_d_manage__close:hover:after {
+  color: #f65d2d !important;
+}
+
+/* ——— Opinie na karcie produktu ——— */
+.rnew-projector__panel.rnew-opinions-panel,
+#rnew-sec-opinie.rnew-projector__panel {
+  padding-top: 30px;
+  padding-bottom: 28px;
+}
+
+#opinions_section.rnew-opinions,
+.rnew-opinions {
+  display: block;
+  margin: 0 0;
+}
+
+.rnew-opinions-panel > .rnew-desc__head.rnew-opinions__head {
+  margin-bottom: 28px;
+}
+
+.rnew-opinions-panel > .rnew-desc__head .rnew-desc__title {
+  text-transform: none;
+}
+
+.rnew-opinions > .headline,
+.rnew-opinions > h2.headline {
+  display: none !important;
+}
+
+/* Gwiazdki / żółte → pomarańcz */
+.rnew-opinions .icon-star,
+.rnew-opinions .opinions__star,
+.rnew-opinions .opinions__star.--active,
+.rnew-opinions .opinions__star.--active .icon-star,
+.rnew-opinions .opinion__notes .icon-star,
+.rnew-opinions .opinions-form__notes .opinions__star,
+.rnew-opinions .opinions-form__notes .opinions__star.--active,
+.rnew-opinions .opinions-form__notes .icon-star,
+.rnew-opinions-panel .icon-star,
+.rnew-opinions-panel .opinions__star.--active {
+  color: #f65d2d !important;
+}
+
+.rnew-opinions .opinions__star:not(.--active),
+.rnew-opinions .opinions__star:not(.--active) .icon-star {
+  color: #cecece !important;
+}
+
+.rnew-opinions .opinions__barfill {
+  background: #f65d2d !important;
+}
+
+.rnew-opinions .opinions__bar {
+  background: #ebebeb !important;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Siatka podsumowania: ocena | wykres | CTA */
+.rnew-opinions .opinions__manage {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.9fr) minmax(200px, 1.2fr) minmax(200px, 1fr);
+  gap: 28px 40px;
+  align-items: center;
+  margin: 0 0 32px;
+  padding: 0;
+  position: relative !important;
+  top: unset;
+}
+
+.rnew-opinions .opinions__summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.rnew-opinions .opinions__summary > .opinions__notes.d-none {
+  display: none !important;
+}
+
+.rnew-opinions .opinions__score {
+  margin: 0;
+  padding: 0;
+  color: #161515;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.rnew-opinions .opinions__desc,
+.rnew-opinions .rnew-opinions__count {
+  margin: 0;
+  color: #767676;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+}
+
+.rnew-opinions .opinions__add.d-none {
+  display: none !important;
+}
+
+.rnew-opinions .opinions__filter {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rnew-opinions .opinions__average {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.rnew-opinions .opinions__rating {
+  display: grid;
+  grid-template-columns: 16px 18px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+  cursor: pointer;
+}
+
+.rnew-opinions .opinions__number {
+  color: #161515;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.rnew-opinions .opinions__rating .opinions__star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.rnew-opinions .opinions__bar {
+  height: 8px;
+  width: 100%;
+}
+
+.rnew-opinions .opinions__barfill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.rnew-opinions .opinions__count {
+  color: #767676;
+  font-size: 13px;
+  min-width: 2.2em;
+}
+
+.rnew-opinions .opinions__guide.d-none {
+  display: none !important;
+}
+
+.rnew-opinions__cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.rnew-opinions__cta-title {
+  margin: 0;
+  color: #161515;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 700;
+}
+
+.rnew-opinions__cta-text {
+  margin: 0 0 8px;
+  color: #767676;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.rnew-opinions__write-btn.btn,
+.rnew-opinions a#show_opinion_form.rnew-opinions__write-btn {
+  background: transparent !important;
+  border: 1px solid #f65d2d !important;
+  color: #f65d2d !important;
+  border-radius: 6px !important;
+  font-weight: 700;
+  text-transform: none;
+  min-height: 44px;
+  padding: 10px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.rnew-opinions__write-btn.btn:hover,
+.rnew-opinions a#show_opinion_form.rnew-opinions__write-btn:hover {
+  background: transparent !important;
+  color: #252474 !important;
+  border-color: #252474 !important;
+}
+
+/* Lista opinii — pełna szerokość */
+.rnew-opinions .opinions__register {
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 0;
+  border-top: 1px solid #F6F7F8;
+}
+
+.rnew-opinions .opinions__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.rnew-opinions .opinion {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.rnew-opinions .opinion[data-hide="true"] {
+  display: none !important;
+}
+
+.rnew-opinions .opinion__wrapper {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: 16px 28px;
+  align-items: start;
+  padding: 12px 0px;
+  background: #fff;
+  border: 0 solid #cecece;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.rnew-opinion__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.rnew-opinion__meta .opinion__notes {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 2px;
+  line-height: 1;
+}
+
+.rnew-opinion__meta .opinion__notes .opinions__star,
+.rnew-opinion__meta .opinion__notes .icon-star {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.rnew-opinion__meta .opinion__notes strong {
+  margin-left: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #161515;
+  letter-spacing: 0;
+}
+
+.rnew-opinion__meta .opinion__author {
+  margin: 4px 0 0;
+  color: #161515;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.rnew-opinion__meta .opinion__date {
+  color: #767676;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.rnew-opinion__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.rnew-opinion__body .opinion__content {
+  margin: 0;
+  color: #161515;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+.rnew-opinion__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding-top: 12px;
+  border-top: 0 solid #F6F7F8;
+}
+
+.rnew-opinion__foot .opinion__confirmation {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #f5f5f5;
+  color: #767676;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.rnew-opinion__foot .opinion__confirmation strong {
+  font-weight: 600;
+  color: #767676;
+}
+
+.rnew-opinion__foot .opinion__confirmation[data-confirmed="true"] {
+  background: #eef8f1;
+  color: #008c3a;
+}
+
+.rnew-opinion__foot .opinion__confirmation[data-confirmed="true"] strong {
+  color: #008c3a;
+}
+
+.rnew-opinion__foot .opinion__rating {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-left: auto;
+  color: #767676;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.rnew-opinion__foot .opinion__rating > span {
+  margin-right: 2px;
+}
+
+.rnew-opinion__foot .opinion__rate {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid #cecece;
+  border-radius: 6px;
+  background: #fff;
+  color: #161515;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.rnew-opinion__foot .opinion__rate:hover {
+  border-color: #252474;
+  color: #252474;
+}
+
+.rnew-opinion__foot .opinion__rate i {
+  color: inherit;
+  font-size: 14px;
+}
+
+.rnew-opinion__foot .opinion__ratecount {
+  color: #767676;
+  font-weight: 500;
+}
+
+.rnew-opinion__foot .opinion__rate:hover .opinion__ratecount {
+  color: #252474;
+}
+
+/* Komunikat: brak opinii dla filtra gwiazdek */
+.rnew-opinions #no_opinions_of_type,
+.rnew-opinions .menu_messages_message#no_opinions_of_type {
+  margin: 20px 0 0;
+  padding: 18px 20px;
+  border: 1px solid #cecece;
+  border-radius: 6px;
+  background: #fafafa;
+  color: #767676;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+}
+
+.rnew-opinions #no_opinions_of_type.d-none {
+  display: none !important;
+}
+
+/* Formularz inline (gdy nie w modalu) + ukrycie uploadu zdjęć */
+.rnew-opinions .opinions-form__addphoto,
+.modal__wrapper .opinions-form__addphoto,
+.opinions-form__addphoto {
+  display: none !important;
+}
+
+/*
+ * Brak opinii — CTA (tekst | gwiazdki + przycisk), formularz w modalu.
+ */
+.rnew-opinions.rnew-opinions--empty > .opinions-form.d-none {
+  display: none !important;
+}
+
+/* Własny overlay modala opinii (nie zależymy od Pulsowego #showOpinionForm) */
+.rnew-opinions-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  background: rgba(22, 21, 21, 0.45);
+}
+
+.rnew-opinions-modal .modal__wrapper.rnew-opinions-modal__dialog,
+.rnew-opinions-modal .rnew-opinions-modal__dialog {
+  position: relative;
+  margin: 0;
+  max-width: 560px;
+  width: 100%;
+  max-height: min(90vh, 900px);
+  overflow: auto;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(22, 21, 21, 0.18);
+}
+
+.rnew-opinions-empty-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  width: 100%;
+  padding: 12px 0px;
+  box-sizing: border-box;
+}
+
+.rnew-opinions-empty-cta__text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.rnew-opinions-empty-cta__title {
+  color: #161515;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.rnew-opinions-empty-cta__sub {
+  color: #767676;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+}
+
+.rnew-opinions-empty-cta__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  flex: 0 0 auto;
+}
+
+.rnew-opinions-empty-cta__stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rnew-opinions-empty-cta__star {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  line-height: 1;
+  color: #cecece;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.rnew-opinions-empty-cta__star .icon-star {
+  font-size: 36px;
+  color: inherit !important;
+  line-height: 1;
+}
+
+.rnew-opinions-empty-cta__stars:hover .rnew-opinions-empty-cta__star {
+  color: #252474;
+}
+
+.rnew-opinions-empty-cta__stars:hover .rnew-opinions-empty-cta__star:hover ~ .rnew-opinions-empty-cta__star {
+  color: #cecece;
+}
+
+.rnew-opinions-empty-cta__star:hover {
+  transform: scale(1.06);
+}
+
+.rnew-opinions-empty-cta__btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 1px solid #f65d2d;
+  border-radius: 6px;
+  background: transparent;
+  color: #f65d2d;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.rnew-opinions-empty-cta__btn:hover,
+.rnew-opinions-empty-cta__btn:focus-visible {
+  border-color: #252474;
+  color: #252474;
+  background: transparent;
+  outline: none;
+}
+
+@media (max-width: 757px) {
+  .rnew-opinions-empty-cta {
+    padding: 22px 18px;
+    gap: 20px;
+  }
+
+  .rnew-opinions-empty-cta__actions {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .rnew-opinions-empty-cta__btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 978px) {
+  .rnew-opinions .opinions__manage {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .rnew-opinions__cta {
+    grid-column: 1 / -1;
+  }
+
+  .rnew-opinions .opinion__wrapper {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px 16px 18px;
+  }
+
+  .rnew-opinion__foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rnew-opinion__foot .opinion__rating {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .rnew-opinions .opinions__manage {
+    grid-template-columns: 1fr;
+  }
+
+  .rnew-opinions .opinions__score {
+    font-size: 32px;
+  }
+}
+
+/* Produkt: bez bocznych paddingów #content */
+body.projector_page #content,
+body.projector_page #content.col-12,
+#content.rnew-projector,
+#content.rnew-projector.col-12 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ——— Karta produktu: primary (main + panele) | sticky aside ——— */
+.rnew-projector__grid {
+  display: grid;
+  /* Aside: 300–380px, skaluje się z szerokością okna */
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 380px);
+  gap: 32px clamp(24px, 2.4vw, 35px);
+  align-items: start;
+  margin-bottom: 40px;
+}
+
+.rnew-projector__primary {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Wspólny biały kontener: main + sekcje pod spodem */
+.rnew-projector__main,
+.rnew-projector__panel {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 24px 30px;
+  background: #fff;
+  border-radius: 6px;
+  position: relative;
+  overflow: visible !important;
+}
+
+.rnew-projector__main {
+  /* Zmienne używane też przez separator (::before) */
+  --rnew-main-pad: 30px;
+  --rnew-main-gap: clamp(24px, calc(4vw - 10px), 60px);
+  --rnew-specs-min: 270px;
+  display: grid;
+  /* Specs nie węższe niż 270px; resztę oddaje zdjęcie */
+  grid-template-columns: minmax(0, 4.8fr) minmax(var(--rnew-specs-min), 2.2fr);
+  gap: 24px var(--rnew-main-gap);
+  align-items: stretch;
+}
+
+.rnew-projector__panel {
+  display: block;
+}
+
+.rnew-projector__panel[hidden],
+.rnew-projector__panel.--empty {
+  display: none !important;
+}
+
+/* Panele z ostatnio oglądanymi / marką — zawsze widoczne (inaczej Pulsar nie odpala lazy AJAX) */
+.rnew-projector__panel:has(> #products_associated_zone1),
+.rnew-projector__panel:has(> #products_associated_zone3),
+.rnew-projector__panel:has(#products_associated_zone1),
+.rnew-projector__panel:has(#products_associated_zone3) {
+  display: block !important;
+}
+
+/* Benefity CMS są przenoszone do #projector_benefits — sam komponent nie jako panel */
+#content > #component_projector_cms,
+#content > .component_projector_cms {
+  display: none !important;
+}
+
+.rnew-projector__panel > * {
+  max-width: 100%;
+  overflow: visible !important;
+}
+
+/* ——— Sticky menu sekcji (nad opisem) ——— */
+.rnew-secnav {
+  position: sticky;
+  top: 20px;
+  z-index: 45;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0px 8px 24px 0px #00000010;
+}
+
+.rnew-secnav__list {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rnew-secnav__item {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+}
+
+.rnew-secnav__item:not(:last-child) {
+  border-right: 1px solid #F6F7F8;
+}
+
+.rnew-secnav__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
+  width: 100%;
+  padding: 18px 10px;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #333333;
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.rnew-secnav__link:hover,
+.rnew-secnav__link.--active {
+  color: #F65D2D;
+}
+
+/* 768–1399: szerokość zakładek wg treści (równe kolumny ucinały „Specyfikacja techniczna”) */
+@media (min-width: 768px) and (max-width: 1399px) {
+  .rnew-secnav__item {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .rnew-secnav__list {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .rnew-secnav__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .rnew-secnav__item {
+    flex: 1 0 auto;
+  }
+
+  .rnew-secnav__link {
+    padding: 14px 12px;
+  }
+}
+
+/* ——— Opis / Specyfikacja: nagłówek + zwijanie ——— */
+.rnew-projector__panel.rnew-desc,
+.rnew-projector__panel.rnew-spec {
+  padding-top: 30px;
+  padding-bottom: 28px;
+}
+
+.rnew-desc__head {
+  width: calc(100% + 60px);
+  max-width: unset !important;
+  margin: 0 -30px 24px;
+  padding: 0 30px 26px;
+  box-sizing: border-box;
+  border-bottom: 2px solid #F6F7F8;
+}
+
+@media (max-width: 1100px) {
+  .rnew-desc__head {
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 978px) {
+  .rnew-desc__head {
+    width: calc(100% + 32px);
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.rnew-desc__title {
+  margin: 0;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.rnew-projector__panel.rnew-desc > .rnew-desc__clip,
+.rnew-projector__panel.rnew-spec > .rnew-desc__clip {
+  position: relative;
+  max-height: 400px;
+  overflow: hidden !important;
+}
+
+.rnew-projector__panel.rnew-desc.--expanded > .rnew-desc__clip,
+.rnew-projector__panel.rnew-desc:not(.--collapsible) > .rnew-desc__clip,
+.rnew-projector__panel.rnew-spec.--expanded > .rnew-desc__clip,
+.rnew-projector__panel.rnew-spec:not(.--collapsible) > .rnew-desc__clip {
+  max-height: none;
+  overflow: visible !important;
+}
+
+.rnew-desc__fade {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 140px;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.85) 45%,
+    #fff 78%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rnew-projector__panel.rnew-desc.--collapsible:not(.--expanded) > .rnew-desc__clip > .rnew-desc__fade,
+.rnew-projector__panel.rnew-spec.--collapsible:not(.--expanded) > .rnew-desc__clip > .rnew-desc__fade {
+  display: flex;
+}
+
+.rnew-desc__toggle {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.rnew-desc__toggle:hover {
+  background: #F6F7F8;
+}
+
+.rnew-desc__toggle svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.rnew-desc__toggle-icon.--up {
+  transform: rotate(180deg);
+}
+
+.rnew-projector__panel.rnew-desc.--expanded > .rnew-desc__clip > .rnew-desc__fade,
+.rnew-projector__panel.rnew-spec.--expanded > .rnew-desc__clip > .rnew-desc__fade {
+  display: flex;
+  position: static;
+  height: auto;
+  padding: 28px 0 0;
+  background: none;
+  pointer-events: auto;
+}
+
+.rnew-projector__panel.rnew-desc:not(.--collapsible) > .rnew-desc__clip > .rnew-desc__fade,
+.rnew-projector__panel.rnew-spec:not(.--collapsible) > .rnew-desc__clip > .rnew-desc__fade {
+  display: none !important;
+}
+
+.rnew-desc #projector_longdescription,
+.rnew-desc .CECHY-PRODUKTU,
+.rnew-desc .cechy-txt {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+.rnew-desc .CECHY-PRODUKTU > p:empty {
+  display: none;
+}
+
+.rnew-desc .CECHY-PRODUKTU > p {
+  margin: 0;
+}
+
+.rnew-desc .CECHY-PRODUKTU > p:has(.lite-youtube-wrapper),
+.rnew-desc .CECHY-PRODUKTU > .lite-youtube-wrapper {
+  margin-bottom: 28px;
+}
+
+.rnew-desc .lite-youtube-wrapper iframe,
+.rnew-desc .lite-youtube-wrapper lite-youtube,
+.lite-youtube-wrapper.rnew-yt iframe {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  border: 0;
+}
+
+.rnew-desc .projector_cms__wrapper {
+  display: grid;
+  grid-template-columns: minmax(100px, 182px) minmax(0, 1fr);
+  gap: 20px 32px;
+  align-items: start;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 36px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.rnew-desc .projector_cms__wrapper:last-of-type {
+  margin-bottom: 0;
+}
+
+.rnew-desc .projector_cms__wrapper .col-md-3,
+.rnew-desc .projector_cms__wrapper .col-md-9,
+.rnew-desc .projector_cms__wrapper .col-12,
+.rnew-desc .projector_cms__wrapper [class*="col-"] {
+  width: auto !important;
+  max-width: none !important;
+  flex: none !important;
+  float: none !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin: 0 !important;
+}
+
+.rnew-desc .projector_cms__icon {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+}
+
+@media (min-width: 768px) {
+  .rnew-desc .projector_cms__icon.d-none.d-md-block {
+    display: flex !important;
+    align-items: flex-start;
+    justify-content: center;
+  }
+}
+
+.rnew-desc .projector_cms__icon img,
+.rnew-desc .projector_cms__icon.b-lazy {
+  display: block;
+  width: 100%;
+  max-width: 182px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.rnew-desc .projector_cms__text {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.rnew-desc .projector_cms__text-headline {
+  display: block;
+  margin: 0 0 10px;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #1a1a1a;
+}
+
+.rnew-desc .projector_cms__text-headline strong {
+  font-weight: 700;
+}
+
+.rnew-desc .projector_cms__text p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #333;
+}
+
+.rnew-desc .projector_cms__text a {
+  color: #F65D2D;
+  text-decoration: underline;
+}
+
+.rnew-desc .projector_cms__image {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
+}
+
+.rnew-desc .projector_cms__image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.rnew-desc .projector_cms__image h5 {
+  margin: 10px 0 0;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #767676;
+}
+
+.rnew-desc .projector_cms__wrapper > .divider {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  margin: 12px 0 0;
+  padding: 0;
+  border: 0;
+  height: auto;
+}
+
+.rnew-desc .projector_cms__wrapper > .divider > div {
+  height: 2px;
+  background: #F6F7F8;
+  width: 100%;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.rnew-desc .projector_cms__wrapper:last-of-type > .divider {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .rnew-desc .projector_cms__wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .rnew-desc .projector_cms__icon {
+    display: none !important;
+  }
+
+  .rnew-desc .projector_cms__text,
+  .rnew-desc .projector_cms__image,
+  .rnew-desc .projector_cms__wrapper > .divider {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .rnew-desc .projector_cms__text-headline {
+    font-size: 18px;
+  }
+}
+
+/* Formularz „Zapytaj o produkt” — ukryty host (Pulse przenosi go do modala) */
+#product_askforproduct.rnew-askforproduct-host {
+  position: absolute !important;
+  left: -9999px !important;
+  top: 0 !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Modal „Zapytaj o produkt” */
+.modal__wrapper:has(#product_askforproduct),
+.modal__wrapper:has(.askforproduct) {
+  max-width: 560px;
+  width: calc(100% - 32px);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(22, 21, 21, 0.18);
+  overflow: hidden;
+}
+
+.modal__wrapper:has(#product_askforproduct) .modal__content,
+.modal__wrapper:has(.askforproduct) .modal__content {
+  padding: 36px 32px 32px;
+  box-sizing: border-box;
+}
+
+.modal__wrapper:has(#product_askforproduct) .modal__close,
+.modal__wrapper:has(.askforproduct) .modal__close {
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: #F6F7F8;
+  color: #555;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.modal__wrapper:has(#product_askforproduct) .modal__close:hover,
+.modal__wrapper:has(.askforproduct) .modal__close:hover,
+.modal__wrapper:has(#product_askforproduct) .modal__close:focus-visible,
+.modal__wrapper:has(.askforproduct) .modal__close:focus-visible {
+  background: #252474;
+  color: #fff;
+}
+
+.modal__wrapper #product_askforproduct,
+.modal__wrapper .askforproduct {
+  position: static !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  clip: auto !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  left: auto !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.modal__wrapper .askforproduct__label,
+.modal__wrapper .askforproduct .headline {
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  text-align: left;
+}
+
+.modal__wrapper .askforproduct__label_txt,
+.modal__wrapper .askforproduct .headline__name {
+  display: block;
+  margin: 0;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.modal__wrapper .askforproduct__form {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 0;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.modal__wrapper .askforproduct__description,
+.modal__wrapper .askforproduct__inputs,
+.modal__wrapper .askforproduct__submit {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: none !important;
+}
+
+.modal__wrapper .askforproduct__description {
+  margin-bottom: 24px !important;
+}
+
+.modal__wrapper .askforproduct__description_txt {
+  display: block;
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #333333;
+}
+
+.modal__wrapper .askforproduct__privacy {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #767676;
+}
+
+.modal__wrapper .askforproduct__privacy a {
+  color: #F65D2D;
+  text-decoration: underline;
+}
+
+.modal__wrapper .askforproduct__privacy a:hover {
+  color: #252474;
+}
+
+.modal__wrapper .askforproduct__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px !important;
+}
+
+.modal__wrapper .askforproduct .f-group {
+  margin: 0 !important;
+  width: 100%;
+}
+
+.modal__wrapper .askforproduct .f-control {
+  width: 100%;
+  border: 1px solid #CECECE;
+  border-radius: 4px;
+  background: #fff;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  color: #161515;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.modal__wrapper .askforproduct .f-control:focus,
+.modal__wrapper .askforproduct .f-control:focus-visible {
+  outline: none;
+  border-color: #F65D2D;
+  box-shadow: 0 0 0 3px rgba(246, 93, 45, 0.15);
+}
+
+.modal__wrapper .askforproduct .f-label {
+  color: #767676;
+  font-size: 13px;
+}
+
+.modal__wrapper .askforproduct__submit {
+  display: flex;
+  justify-content: stretch;
+}
+
+.modal__wrapper .askforproduct__button.btn,
+.modal__wrapper .askforproduct__button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0 !important;
+  padding: 12px 24px !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: #F65D2D !important;
+  color: #fff !important;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease;
+}
+
+.modal__wrapper .askforproduct__button.btn:hover,
+.modal__wrapper .askforproduct__button:hover,
+.modal__wrapper .askforproduct__button.btn:focus-visible,
+.modal__wrapper .askforproduct__button:focus-visible {
+  background: #252474 !important;
+  color: #fff !important;
+}
+
+@media (max-width: 575px) {
+  .modal__wrapper:has(#product_askforproduct) .modal__content,
+  .modal__wrapper:has(.askforproduct) .modal__content {
+    padding: 28px 20px 24px;
+  }
+
+  .modal__wrapper .askforproduct__label_txt,
+  .modal__wrapper .askforproduct .headline__name {
+    font-size: 20px;
+    padding-right: 36px;
+  }
+}
+
+/* Modal „Napisz swoją opinię” — jak Zapytaj o produkt */
+.modal__wrapper:has(.opinions-form),
+.modal__wrapper:has(#shop_opinion_form2) {
+  max-width: 560px;
+  width: calc(100% - 32px);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(22, 21, 21, 0.18);
+  overflow: hidden;
+}
+
+.modal__wrapper:has(.opinions-form) .modal__content,
+.modal__wrapper:has(#shop_opinion_form2) .modal__content {
+  padding: 36px 32px 32px;
+  box-sizing: border-box;
+}
+
+.modal__wrapper:has(.opinions-form) .modal__close,
+.modal__wrapper:has(#shop_opinion_form2) .modal__close {
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: #F6F7F8;
+  color: #555;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.modal__wrapper:has(.opinions-form) .modal__close:hover,
+.modal__wrapper:has(#shop_opinion_form2) .modal__close:hover,
+.modal__wrapper:has(.opinions-form) .modal__close:focus-visible,
+.modal__wrapper:has(#shop_opinion_form2) .modal__close:focus-visible {
+  background: #252474;
+  color: #fff;
+}
+
+.modal__wrapper .opinions-form {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  width: 100%;
+}
+
+.modal__wrapper .opinions-form.d-none {
+  display: block !important;
+}
+
+.modal__wrapper .opinions-form .big_label {
+  display: block;
+  margin: 0 0 20px;
+  padding: 0 0 0 0;
+  border: 0;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+  text-transform: none;
+  text-align: center;
+}
+
+.modal__wrapper .opinions-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.modal__wrapper .opinions-form__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 0 0 4px;
+}
+
+.modal__wrapper .opinions-form__name {
+  margin: 0;
+  color: #161515;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.modal__wrapper .opinions-form__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal__wrapper .opinions-form__notes {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.modal__wrapper .opinions-form__notes .opinions__star,
+.modal__wrapper .opinions-form__notes .opinions__star.--active,
+.modal__wrapper .opinions-form__notes .icon-star {
+  color: #f65d2d !important;
+  font-size: 32px;
+  line-height: 1;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.modal__wrapper .opinions-form__notes .opinions__star:not(.--active),
+.modal__wrapper .opinions-form__notes .opinions__star:not(.--active) .icon-star {
+  color: #cecece !important;
+}
+
+/* Hover: podświetlenie do wskazanej gwiazdki na #252474 */
+.modal__wrapper .opinions-form__notes:hover .opinions__star,
+.modal__wrapper .opinions-form__notes:hover .opinions__star .icon-star {
+  color: #252474 !important;
+}
+
+.modal__wrapper .opinions-form__notes:hover .opinions__star:hover ~ .opinions__star,
+.modal__wrapper .opinions-form__notes:hover .opinions__star:hover ~ .opinions__star .icon-star {
+  color: #cecece !important;
+}
+
+.modal__wrapper .opinions-form__rate {
+  color: #161515;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.modal__wrapper .opinions-form .form-group {
+  margin: 0 !important;
+  width: 100%;
+}
+
+.modal__wrapper .opinions-form .form-control,
+.modal__wrapper .opinions-form textarea.form-control,
+.modal__wrapper .opinions-form input.form-control {
+  width: 100%;
+  border: 1px solid #CECECE;
+  border-radius: 4px;
+  background: #fff;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  color: #161515;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.modal__wrapper .opinions-form textarea.form-control {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.modal__wrapper .opinions-form .form-control:focus,
+.modal__wrapper .opinions-form .form-control:focus-visible {
+  outline: none;
+  border-color: #F65D2D;
+  box-shadow: 0 0 0 3px rgba(246, 93, 45, 0.15);
+}
+
+.modal__wrapper .opinions-form .control-label,
+.modal__wrapper .opinions-form .form-control:focus + .control-label {
+  color: #767676;
+  font-size: 13px;
+}
+
+
+.modal__wrapper .opinions-form__button {
+  display: flex;
+  margin-top: 8px;
+}
+
+.modal__wrapper .opinions-form__button .btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0 !important;
+  padding: 12px 24px !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: #F65D2D !important;
+  color: #fff !important;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.2;
+  text-transform: none;
+  cursor: pointer;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease;
+}
+
+.modal__wrapper .opinions-form__button .btn:hover,
+.modal__wrapper .opinions-form__button .btn:focus-visible {
+  background: #252474 !important;
+  color: #fff !important;
+  border-color: transparent !important;
+}
+
+@media (max-width: 575px) {
+  .modal__wrapper:has(.opinions-form) .modal__content,
+  .modal__wrapper:has(#shop_opinion_form2) .modal__content {
+    padding: 28px 20px 24px;
+  }
+
+  .modal__wrapper .opinions-form .big_label {
+    font-size: 20px;
+  }
+}
+
+/* ——— Rekomendowane akcesoria (#projector-hotspots) ——— */
+.rnew-projector__panel.rnew-accessories-panel,
+.rnew-projector__panel:has(#projector-hotspots) {
+  padding-top: 28px;
+  padding-bottom: 28px;
+  overflow: visible !important;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto !important;
+}
+
+/* FOUC listingowy (pointer-events:none na .product.--add-to-basket-plugin) nie dotyczy tej sekcji */
+#projector-hotspots .product,
+#projector-hotspots .product.--add-to-basket-plugin {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  min-height: 0 !important;
+}
+
+/* Strefa 2/4 = stare „Polecane” — tylko CSS, bez JS remove() */
+#products_associated_zone2,
+#products_associated_zone4,
+.rnew-projector__panel:has(> #products_associated_zone2):not(:has(#projector-hotspots)),
+.rnew-projector__panel:has(> #products_associated_zone4):not(:has(#projector-hotspots)) {
+  display: none !important;
+}
+
+/*
+ * Strefy 1 i 3 — biały boks + label do lewej.
+ * Bez przenoszenia w JS (to psuło AJAX Pulsara).
+ */
+#products_associated_zone1,
+#products_associated_zone3 {
+  display: block !important;
+  visibility: visible !important;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 24px !important;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 6px;
+  padding: 28px 30px 38px;
+  position: relative;
+  overflow: visible !important;
+  /* Min. wysokość — IntersectionObserver Pulsara musi „złapać” strefę przy scrollu */
+  min-height: 160px;
+}
+
+#products_associated_zone1.d-none,
+#products_associated_zone3.d-none,
+#products_associated_zone1[hidden],
+#products_associated_zone3[hidden] {
+  display: block !important;
+}
+
+/* Jeśli Pulse owinął w panel — panel bez drugiej ramki */
+.rnew-projector__panel:has(> #products_associated_zone1),
+.rnew-projector__panel:has(> #products_associated_zone3),
+#content.rnew-projector > .rnew-projector__panel.rnew-associated-full {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 24px;
+  padding: 0 !important;
+  background: transparent !important;
+  display: block !important;
+  grid-column: 1 / -1;
+  overflow: visible !important;
+}
+
+#products_associated_zone1 .hotspot,
+#products_associated_zone3 .hotspot {
+  position: relative;
+  overflow: visible !important;
+}
+
+#products_associated_zone1 .products__wrapper.swiper,
+#products_associated_zone3 .products__wrapper.swiper {
+  overflow: hidden;
+  /* Zapas pod slide-up „Do koszyka” — autoheight Swipera bywa ~10px za krótki */
+  padding-bottom: 10px;
+}
+
+#products_associated_zone1 .product,
+#products_associated_zone3 .product {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* Labele do lewej, bez uppercase */
+#products_associated_zone1 .hotspot__name,
+#products_associated_zone3 .hotspot__name,
+#products_associated_zone1 .hotspot__name .headline__wrapper,
+#products_associated_zone3 .hotspot__name .headline__wrapper {
+  display: block !important;
+  text-align: left !important;
+  margin: 0 0 20px !important;
+  padding: 0 !important;
+}
+
+#products_associated_zone1 .hotspot__name .headline,
+#products_associated_zone3 .hotspot__name .headline {
+  display: -webkit-box !important;
+  display: -ms-flexbox !important;
+  display: flex !important;
+  -webkit-box-pack: start !important;
+  -ms-flex-pack: start !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  text-decoration: none !important;
+}
+
+#products_associated_zone1 .headline__name,
+#products_associated_zone3 .headline__name {
+  display: block !important;
+  text-align: left !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+/* „Zobacz wszystko” + drugie serce Pulsara */
+#products_associated_zone1 .headline__after,
+#products_associated_zone3 .headline__after,
+#products_associated_zone1 .product__buttons_wrapper,
+#products_associated_zone3 .product__buttons_wrapper,
+#products_associated_zone1 .product__favorite,
+#products_associated_zone3 .product__favorite,
+#products_associated_zone1 .product__actions,
+#products_associated_zone3 .product__actions,
+#products_associated_zone1 .product__wishlist-text,
+#products_associated_zone3 .product__wishlist-text {
+  display: none !important;
+}
+
+/* Strzałki: domyślnie ukryte; widać tylko przy overflow (bez lock) */
+#products_associated_zone1 .swiper-button-prev,
+#products_associated_zone1 .swiper-button-next,
+#products_associated_zone3 .swiper-button-prev,
+#products_associated_zone3 .swiper-button-next {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Tylko gdy Swiper zainicjalizowany i jest co scrollować w daną stronę */
+#products_associated_zone1 .swiper-initialized ~ .swiper-button-prev:not(.swiper-button-lock),
+#products_associated_zone1 .swiper-initialized ~ .swiper-button-next:not(.swiper-button-lock),
+#products_associated_zone3 .swiper-initialized ~ .swiper-button-prev:not(.swiper-button-lock),
+#products_associated_zone3 .swiper-initialized ~ .swiper-button-next:not(.swiper-button-lock) {
+  display: -webkit-box !important;
+  display: -ms-flexbox !important;
+  display: flex !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  z-index: 6;
+}
+
+#products_associated_zone1 .swiper-button-prev.swiper-button-lock,
+#products_associated_zone1 .swiper-button-next.swiper-button-lock,
+#products_associated_zone1 .swiper-button-prev.swiper-button-disabled,
+#products_associated_zone1 .swiper-button-next.swiper-button-disabled,
+#products_associated_zone3 .swiper-button-prev.swiper-button-lock,
+#products_associated_zone3 .swiper-button-next.swiper-button-lock,
+#products_associated_zone3 .swiper-button-prev.swiper-button-disabled,
+#products_associated_zone3 .swiper-button-next.swiper-button-disabled {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+#projector-hotspots.rnew-accessories {
+  position: relative;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  width: 100%;
+  max-width: 100%;
+  overflow: visible !important;
+  display: block !important;
+  z-index: 1;
+}
+
+#projector-hotspots .hotspot__name,
+#projector-hotspots .big_label,
+#projector-hotspots > h2 {
+  margin: 0 0 20px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  text-align: left !important;
+  position: relative;
+  z-index: 3;
+}
+
+#projector-hotspots .hotspot__name .headline,
+#projector-hotspots .hotspot__name .headline__name,
+#projector-hotspots .headline__name {
+  display: block;
+  text-align: left !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+/* Zakładki: linia na pełną szerokość boksu (wbrew paddingowi panelu) */
+#projector-hotspots .projector-hotspot-item {
+  --acc-pad-x: 30px;
+  display: flex !important;
+  flex-wrap: nowrap;
+  gap: 0;
+  align-items: flex-end;
+  box-sizing: border-box;
+  width: calc(100% + (2 * var(--acc-pad-x)));
+  max-width: none;
+  margin: 0 calc(-1 * var(--acc-pad-x)) 24px !important;
+  padding: 0 var(--acc-pad-x) !important;
+  overflow-x: auto;
+  overflow-y: hidden !important;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  border: 0 !important;
+  background: transparent;
+  position: relative;
+  z-index: 4;
+  pointer-events: auto;
+}
+
+#projector-hotspots .projector-hotspot-item:before {
+	content: "";
+	display: block;
+	width: 100%;
+	height: 1px;
+	background: #F6F7F8;
+	left: 0;
+	bottom: 0;
+	position: absolute;
+}
+
+#projector-hotspots .projector-hotspot-item .nav-item,
+#projector-hotspots .projector-hotspot-item [data-link] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 -1px !important;
+  padding: 10px 16px;
+  border-top: 1px solid transparent;
+  border-right: 1px solid transparent;
+  border-left: 1px solid transparent;
+  border-bottom: none !important;
+  border-radius: 0;
+  background: transparent;
+  color: #767676;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.3;
+  white-space: nowrap;
+  cursor: pointer;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+  max-height: none;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+}
+
+#projector-hotspots .projector-hotspot-item .nav-item:hover,
+#projector-hotspots .projector-hotspot-item [data-link]:hover {
+  color: #F65D2D;
+}
+
+#projector-hotspots .projector-hotspot-item .nav-item.active,
+#projector-hotspots .projector-hotspot-item [data-link].active {
+  color: #F65D2D;
+  font-weight: 500;
+  border-top-color: #F6F7F8;
+  border-left-color: #F6F7F8;
+  border-right-color: #F6F7F8;
+  border-bottom: none !important;
+  background: #fff;
+  /* przykrywa linię pod zakładką — „wyrwa” bez bordera od dołu */
+  box-shadow: 0 1px 0 #fff;
+}
+
+#projector-hotspots .projector-hotspot-item .slick-arrow,
+#projector-hotspots .projector-hotspot-item .slick-prev,
+#projector-hotspots .projector-hotspot-item .slick-next {
+  display: none !important;
+}
+
+#projector-hotspots .rnew-acc-slider {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow: visible;
+}
+
+#projector-hotspots .products__wrapper.swiper {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+#projector-hotspots .swiper-slide .product {
+  height: 100%;
+  width: 100%;
+}
+
+/* Strzałki = ten sam markup/CSS co inne hotspoty (.hotspot > .swiper-button-*) */
+#projector-hotspots.hotspot > .swiper-button-prev,
+#projector-hotspots.hotspot > .swiper-button-next {
+  display: flex !important;
+  pointer-events: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 6;
+}
+
+/* Ukryj, gdy nie da się scrollować w daną stronę */
+#projector-hotspots.hotspot > .swiper-button-prev.swiper-button-disabled,
+#projector-hotspots.hotspot > .swiper-button-next.swiper-button-disabled,
+#projector-hotspots.hotspot > .swiper-button-prev.swiper-button-lock,
+#projector-hotspots.hotspot > .swiper-button-next.swiper-button-lock {
+  display: none !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Spinner przy zmianie zakładki — to samo kółko co przy filtrowaniu */
+#projector-hotspots .rnew-acc-slider.rnew-acc-slider--loading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  background: rgba(255, 255, 255, 0.45);
+  pointer-events: none;
+}
+
+#projector-hotspots .rnew-acc-spinner {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  z-index: 9;
+  border: 3px solid rgba(246, 93, 45, 0.2);
+  border-top-color: #F65D2D;
+  border-radius: 50%;
+  animation: rnew-native-spin 0.7s linear infinite;
+  pointer-events: none;
+}
+
+#projector-hotspots .rnew-acc-slider.rnew-acc-slider--loading .rnew-acc-spinner {
+  display: block;
+}
+
+#projector-hotspots .rnew-acc-loading__msg,
+#projector-hotspots .rnew-acc-empty {
+  width: 100%;
+  padding: 24px 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+  #projector-hotspots .projector-hotspot-item {
+    --acc-pad-x: 20px;
+  }
+}
+
+@media (max-width: 978px) {
+  #projector-hotspots .projector-hotspot-item {
+    --acc-pad-x: 16px;
+  }
+}
+
+/* ——— Boks pytań o produkt ——— */
+.rnew-projector__panel.rnew-questions {
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+.rnew-questions #product_questions_list,
+.rnew-questions .questions,
+.rnew-questions .questions__wrapper {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+.rnew-questions .questions__wrapper.row {
+  display: block;
+}
+
+.rnew-questions .questions__block.--banner[hidden],
+.rnew-questions .questions__banner_item[hidden] {
+  display: none !important;
+}
+
+.rnew-questions__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(250px, 380px);
+  gap: 28px 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.rnew-questions__col.--copy {
+  min-width: 0;
+}
+
+.rnew-questions__title {
+  margin: 0 0 12px;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.rnew-questions__text {
+  margin: 0 0 20px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #333333;
+}
+
+.rnew-questions__perks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+}
+
+.rnew-questions__perk {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #161515;
+}
+
+.rnew-questions__perk svg {
+  flex-shrink: 0;
+  display: block;
+}
+
+.rnew-questions__col.--cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: center;
+  min-width: 0;
+}
+
+.rnew-questions__btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 22px !important;
+  box-sizing: border-box;
+  border: 1px solid #F65D2D !important;
+  border-radius: 4px !important;
+  background: transparent !important;
+  color: #F65D2D !important;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.2;
+  text-decoration: none !important;
+  cursor: pointer;
+  margin-bottom: 0;
+  box-shadow: none !important;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.rnew-questions__btn:hover,
+.rnew-questions__btn:focus-visible {
+  background: transparent !important;
+  border-color: #252474 !important;
+  color: #252474 !important;
+}
+
+.rnew-questions__btn svg {
+  flex-shrink: 0;
+  display: block;
+}
+
+.rnew-questions__or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 100%;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: #767676;
+  text-transform: uppercase;
+}
+
+.rnew-questions__or::before,
+.rnew-questions__or::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 0;
+  border-top: 1px solid #CECECE;
+}
+
+.rnew-questions__phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  background: #F6F7F8;
+  border-radius: 4px;
+}
+
+.rnew-questions__phone-inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  color: #333333;
+  text-decoration: none;
+  line-height: 1.3;
+}
+
+.rnew-questions__phone-inner svg {
+  flex-shrink: 0;
+  display: block;
+  color: #333333;
+}
+
+.rnew-questions__phone-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.rnew-questions__phone-num {
+  font-size: 14px;
+  font-weight: 600;
+  color: #161515;
+}
+
+.rnew-questions__phone-inner:hover,
+.rnew-questions__phone-inner:hover .rnew-questions__phone-label,
+.rnew-questions__phone-inner:hover .rnew-questions__phone-num,
+.rnew-questions__phone-inner:hover svg {
+  color: #252474;
+}
+
+/* ≤1399 jedna kolumna — przy węższym main kolumna z tekstem spadała do 70–190px */
+@media (max-width: 1399px) {
+  .rnew-questions__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .rnew-questions__col.--cta {
+    align-items: stretch;
+  }
+
+  .rnew-questions__btn,
+  .rnew-questions__or,
+  .rnew-questions__phone {
+    max-width: none;
+  }
+}
+
+/* ——— Specyfikacja techniczna (słownik) ——— */
+.rnew-spec #projector_dictionary,
+.rnew-spec section.dictionary,
+.rnew-spec .dictionary {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.rnew-spec .dictionary__group {
+  margin: 0 0 28px;
+  padding: 0;
+  border: 0;
+}
+
+.rnew-spec .dictionary__group:last-child {
+  margin-bottom: 0;
+}
+
+.rnew-spec .dictionary__label,
+.rnew-spec .dictionary__group > .dictionary__label {
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-spec .dictionary__label_txt {
+  display: block;
+  margin: 0;
+  font-family: var(--font-family-headline, "Montserrat", sans-serif);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.rnew-spec .dictionary__param {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px 20px;
+  margin: 0 !important;
+  padding: 18px 20px !important;
+  border: 0 !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.rnew-spec .dictionary__param.--zebra {
+  background: #F6F7F8;
+}
+
+.rnew-spec .dictionary__name,
+.rnew-spec .dictionary__name_txt,
+.rnew-spec .dictionary__param .dictionary__label_txt {
+  flex: 0 1 42%;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #161515;
+  padding-left: 0;
+}
+
+.rnew-spec .dictionary__value,
+.rnew-spec .dictionary__value_txt {
+  flex: 1 1 0;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #333333;
+}
+
+.rnew-spec .dictionary__name,
+.rnew-spec .dictionary__value,
+.rnew-spec .dictionary__param > * {
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-spec .dictionary__value_img {
+  max-height: 28px;
+  width: auto;
+  vertical-align: middle;
+}
+
+/* Stan wizualny w specyfikacji: badge + tip zamiast SVG */
+.rnew-spec .dictionary__value.rnew-dict-badge-host,
+.rnew-spec .rnew-dict-badge-host {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: relative;
+  overflow: visible !important;
+}
+
+.rnew-spec .rnew-dict-badge-host .dictionary__picture,
+.rnew-spec .rnew-dict-badge-host picture.dictionary__picture,
+.rnew-spec .rnew-dict-badge-host img.dictionary__img,
+.rnew-spec .rnew-dict-badge-host .dictionary__description.--value,
+.rnew-spec .rnew-dict-badge-host .dictionary__value_txt[hidden] {
+  display: none !important;
+}
+
+.rnew-spec .rnew-dict-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #EFF1F3;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  white-space: nowrap;
+  cursor: default;
+  overflow: visible !important;
+  z-index: 2;
+}
+
+.rnew-spec .rnew-dict-badge.--nowy { background: #C9DEF6; }
+.rnew-spec .rnew-dict-badge.--jak-nowy { background: #B3E8F2; }
+.rnew-spec .rnew-dict-badge.--doskonaly { background: #9BEFD2; }
+.rnew-spec .rnew-dict-badge.--bardzo-dobry { background: #A8F0A8; }
+.rnew-spec .rnew-dict-badge.--dobry { background: #FFEFAB; }
+.rnew-spec .rnew-dict-badge.--zadowalajacy { background: #FFDCA6; }
+.rnew-spec .rnew-dict-badge.--realne-zdjecie { background: #EFF1F3; }
+
+.rnew-spec .rnew-dict-badge.--has-tip {
+  z-index: 3;
+}
+
+.rnew-spec .rnew-dict-badge.--has-tip .rnew-trait-tip {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  z-index: 60;
+  display: block;
+  width: max-content;
+  max-width: min(320px, 70vw);
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #EFF1F3;
+  background: #fff;
+  color: #333;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  white-space: normal;
+  text-align: left;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+}
+
+.rnew-spec .rnew-dict-badge.--has-tip.--nowy .rnew-trait-tip { border-color: #C9DEF6; }
+.rnew-spec .rnew-dict-badge.--has-tip.--jak-nowy .rnew-trait-tip { border-color: #B3E8F2; }
+.rnew-spec .rnew-dict-badge.--has-tip.--doskonaly .rnew-trait-tip { border-color: #9BEFD2; }
+.rnew-spec .rnew-dict-badge.--has-tip.--bardzo-dobry .rnew-trait-tip { border-color: #A8F0A8; }
+.rnew-spec .rnew-dict-badge.--has-tip.--dobry .rnew-trait-tip { border-color: #FFEFAB; }
+.rnew-spec .rnew-dict-badge.--has-tip.--zadowalajacy .rnew-trait-tip { border-color: #FFDCA6; }
+
+.rnew-spec .rnew-dict-badge.--has-tip:hover .rnew-trait-tip,
+.rnew-spec .rnew-dict-badge.--has-tip:focus-visible .rnew-trait-tip,
+.rnew-spec .dictionary__param:hover .rnew-dict-badge.--has-tip .rnew-trait-tip {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.rnew-spec .dictionary__param:has(.rnew-dict-badge-host) {
+  overflow: visible !important;
+  z-index: 2;
+}
+
+.rnew-spec .dictionary__param:has(.rnew-dict-badge-host):hover {
+  z-index: 20;
+}
+
+@media (max-width: 767px) {
+  .rnew-spec .dictionary__param {
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 14px !important;
+  }
+
+  .rnew-spec .dictionary__name,
+  .rnew-spec .dictionary__name_txt {
+    flex: none;
+    width: 100%;
+  }
+}
+
+/* Pionowy separator między kolumnami — pełna wysokość boksu (przez padding) */
+.rnew-projector__main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #F6F7F8;
+  /* Od prawej: padding + kolumna specs (min 270px) + połowa gapu (−1px na wyśrodkowanie linii 2px) */
+  left: calc(100% - var(--rnew-main-pad) - max(var(--rnew-specs-min), (100% - 2 * var(--rnew-main-pad) - var(--rnew-main-gap)) * 2.2 / 7) - var(--rnew-main-gap) / 2 - 1px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.rnew-projector__media {
+  --rnew-photo-h: 520px;
+  --rnew-thumb: 90px;
+  --rnew-thumb-gap: 20px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Desktop 979–~1600: zdjęcie główne i miniatury skalują się z oknem (520px / 90px od ~1600) */
+@media (min-width: 979px) {
+  .rnew-projector__media {
+    --rnew-photo-h: clamp(340px, calc(34vw - 20px), 520px);
+    --rnew-thumb: clamp(64px, calc(5vw + 6px), 90px);
+    --rnew-thumb-gap: clamp(12px, calc(1.6vw - 6px), 20px);
+  }
+}
+
+.rnew-projector__specs {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-self: stretch;
+}
+
+.rnew-projector__aside {
+  min-width: 0;
+  position: sticky;
+  /* --rnew-aside-top: theme.js (productCard__asideSticky__init), gdy panel wyższy niż ekran — przyklejony dołem */
+  top: var(--rnew-aside-top, 20px);
+  align-self: start;
+  z-index: 5;
+}
+
+/* Lewa: tagi+logo → tytuł → ocena → banery → foto → thumbs */
+.rnew-projector__top {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  width: 100%;
+  height: 35px;
+  min-height: 35px;
+  max-height: 35px;
+  overflow: hidden;
+}
+
+.rnew-projector__labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.rnew-projector__labels .label_icons,
+.rnew-projector__labels .product_name__sub.--label,
+.rnew-projector__media .label_icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.rnew-projector__firm {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+}
+
+.product_name__sub.--firm {
+	max-height: 35px;
+}
+
+.rnew-projector__firm .firm_logo,
+.rnew-projector__firm img {
+  display: block;
+  height: auto;
+  max-height: 35px !important;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+}
+
+.rnew-projector__media #projector_productname,
+.rnew-projector__media .product_name {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-projector__media #projector_productname .product_name__block,
+.rnew-projector__media .product_name .product_name__block {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  gap: 0 !important;
+}
+
+.rnew-projector__media #projector_productname .product_name__block.--info,
+.rnew-projector__media .product_name .product_name__block.--info,
+.rnew-projector__media .rnew-projector__name-info {
+  display: none !important;
+}
+
+.rnew-projector__media #projector_productname .product_name__sub,
+.rnew-projector__media .product_name .mr-3,
+.rnew-projector__media .product_name .ml-auto,
+.rnew-projector__media .product_name .pl-1 {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.rnew-projector__media .product_name__name,
+.rnew-projector__media #projector_productname h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 30px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #161515;
+}
+
+.rnew-projector__media .product_name__opinions,
+.rnew-projector__media .product_name__rating,
+.rnew-projector__media .product-rating,
+.rnew-projector__media .opinions_stars {
+  margin: 0;
+  padding: 0;
+}
+
+.rnew-projector__banners {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.rnew-projector__banners img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* column-reverse: w DOM miniatury przed sliderem → wizualnie miniatury na dole. NIE zmieniać na column. */
+.rnew-projector__media #projector_photos,
+.rnew-projector__media #projector_photos .rnew-projector__photos-wrap,
+.rnew-projector__media #projector_photos .photos,
+.rnew-projector__media #projector_photos .projector_photos,
+.rnew-projector__media #projector_photos .photos__wrapper {
+  display: flex !important;
+  flex-direction: column-reverse !important;
+  flex-wrap: nowrap !important;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/*
+  100% szerokości kontenera, wysokość --rnew-photo-h (520px, na desktopie 979–1600 skalowana).
+  Zdjęcia: contain + 50% 50%.
+  Bez order — przy column-reverse order psuje układ.
+*/
+.rnew-projector__media #photos_slider,
+.rnew-projector__media .photos_slider,
+.rnew-projector__media .projector_photos__slider,
+.rnew-projector__media .photos__big {
+  position: relative;
+  width: 100% !important;
+  max-width: 100%;
+  height: var(--rnew-photo-h) !important;
+  max-height: var(--rnew-photo-h);
+  margin: 0 !important;
+  aspect-ratio: auto;
+}
+
+.rnew-projector__media .projector-watch-video-button {
+  top: 12px;
+  right: 12px;
+}
+
+.rnew-projector__media #photos_slider .photos___slider_wrapper,
+.rnew-projector__media #photos_slider .swiper-wrapper,
+.rnew-projector__media .photos_slider .swiper-wrapper {
+  width: 100% !important;
+  height: var(--rnew-photo-h) !important;
+  max-height: var(--rnew-photo-h) !important;
+}
+
+.rnew-projector__media #photos_slider .photos__figure,
+.rnew-projector__media #photos_slider .swiper-slide,
+.rnew-projector__media .photos_slider .swiper-slide {
+  width: 100% !important;
+  height: var(--rnew-photo-h) !important;
+  max-height: var(--rnew-photo-h);
+}
+
+.rnew-projector__media .photos__photo,
+.rnew-projector__media #photos_slider img {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: var(--rnew-photo-h);
+  object-fit: contain !important;
+  object-position: 50% 50% !important;
+}
+
+.rnew-projector__thumbs,
+.rnew-projector__media #photos_small,
+.rnew-projector__media .photos_small,
+.rnew-projector__media .photos__thumbs,
+.rnew-projector__media .projector_photos__thumbs,
+.rnew-projector__media .photos_thumbs,
+.rnew-projector__media .tiny_slider,
+.rnew-projector__media #photos_nav,
+.rnew-projector__media .photos__nav {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible;
+  float: none !important;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  box-sizing: border-box;
+}
+
+.rnew-projector__media #photos_nav,
+.rnew-projector__media .photos__nav {
+  position: relative !important;
+}
+
+/* Strzałki: domyślny wygląd Pulse (tło/cień), nad fade na skraju */
+.rnew-projector__media #photos_nav > .swiper-button-prev,
+.rnew-projector__media #photos_nav > .swiper-button-next,
+.rnew-projector__media .photos__nav > .swiper-button-prev,
+.rnew-projector__media .photos__nav > .swiper-button-next {
+  position: absolute !important;
+  top: 50% !important;
+  bottom: auto !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  z-index: 4;
+}
+
+.rnew-projector__media #photos_nav > .swiper-button-prev,
+.rnew-projector__media .photos__nav > .swiper-button-prev {
+  left: 0 !important;
+  right: auto !important;
+}
+
+.rnew-projector__media #photos_nav > .swiper-button-next,
+.rnew-projector__media .photos__nav > .swiper-button-next {
+  right: 0 !important;
+  left: auto !important;
+}
+
+/* Ukryj strzałkę, gdy nie da się przewijać w daną stronę */
+.rnew-projector__media #photos_nav > .swiper-button-prev.swiper-button-disabled,
+.rnew-projector__media #photos_nav > .swiper-button-next.swiper-button-disabled,
+.rnew-projector__media .photos__nav > .swiper-button-prev.swiper-button-disabled,
+.rnew-projector__media .photos__nav > .swiper-button-next.swiper-button-disabled {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+.rnew-projector__media #photos_nav .photos__nav_next,
+.rnew-projector__media .photos__nav .photos__nav_next {
+  display: none !important;
+}
+
+.rnew-projector__media #photos_nav_list,
+.rnew-projector__media .photos__nav_wrapper {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100% !important;
+  max-width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Fade w białe na skraju (pod miniaturą i pod strzałką) gdy da się scrollować */
+.rnew-projector__media #photos_nav_list::before,
+.rnew-projector__media #photos_nav_list::after,
+.rnew-projector__media .photos__nav_wrapper::before,
+.rnew-projector__media .photos__nav_wrapper::after {
+  content: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 72px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rnew-projector__media #photos_nav:has(> .swiper-button-prev:not(.swiper-button-disabled)) #photos_nav_list::before,
+.rnew-projector__media .photos__nav:has(> .swiper-button-prev:not(.swiper-button-disabled)) .photos__nav_wrapper::before {
+  content: "";
+  left: 0;
+  background: linear-gradient(to right, #fff 15%, rgba(255, 255, 255, 0) 100%);
+}
+
+.rnew-projector__media #photos_nav:has(> .swiper-button-next:not(.swiper-button-disabled)) #photos_nav_list::after,
+.rnew-projector__media .photos__nav:has(> .swiper-button-next:not(.swiper-button-disabled)) .photos__nav_wrapper::after {
+  content: "";
+  right: 0;
+  background: linear-gradient(to left, #fff 15%, rgba(255, 255, 255, 0) 100%);
+}
+
+.rnew-projector__media #photos_nav_list .swiper-wrapper,
+.rnew-projector__media .photos__nav_wrapper .swiper-wrapper {
+  align-items: stretch;
+}
+
+/* Miniatury 90×90, odstęp 20px; na desktopie 979–1600 mniejsze (--rnew-thumb). Margin — pewniejszy niż spaceBetween przy override width */
+.rnew-projector__media #photos_nav .photos__figure.--nav,
+.rnew-projector__media .photos__nav .photos__figure.--nav,
+.rnew-projector__media #photos_nav .swiper-slide,
+.rnew-projector__media .photos__nav .swiper-slide {
+  box-sizing: border-box;
+  width: var(--rnew-thumb) !important;
+  min-width: var(--rnew-thumb) !important;
+  max-width: var(--rnew-thumb) !important;
+  height: var(--rnew-thumb) !important;
+  aspect-ratio: 1 / 1 !important;
+  margin: 0 var(--rnew-thumb-gap) 0 0 !important;
+  padding: 0 !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.rnew-projector__media #photos_nav .photos__figure.--nav:last-child,
+.rnew-projector__media .photos__nav .swiper-slide:last-child {
+  margin-right: 0 !important;
+}
+
+/* Tylko thumb-active = wybrana miniatura.
+   swiper-slide-active na thumbs = pierwszy widoczny slide karuzeli miniatur, nie wybór zdjęcia. */
+.rnew-projector__media #photos_nav .photos__figure.--nav.swiper-slide-thumb-active,
+.rnew-projector__media .photos__nav .photos__figure.--nav.swiper-slide-thumb-active,
+.rnew-projector__media #photos_nav .swiper-slide-thumb-active,
+.rnew-projector__media .photos__nav .swiper-slide-thumb-active {
+  border-color: #f65d2d !important;
+  background: transparent !important;
+}
+
+.rnew-projector__media #photos_nav .photos__photo.--nav,
+.rnew-projector__media .photos__nav .photos__photo.--nav,
+.rnew-projector__thumbs img,
+.rnew-projector__media #photos_small img,
+.rnew-projector__media .photos_small img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Prawa: parametry — bez borderów/paddingów, wartości płaskie, selecty bez labeli */
+.rnew-projector__specs .projector_details__wrapper,
+.rnew-projector__specs .projector_details__wrapper.--oneclick,
+.rnew-projector #projector_form .projector_details__wrapper,
+.rnew-projector #projector_form .projector_details__wrapper.--oneclick {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.rnew-projector__specs #projector_form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 !important;
+  width: 100%;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-full-spec-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #333333;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.rnew-full-spec-link:hover,
+.rnew-full-spec-link:focus-visible {
+  color: #F65D2D;
+  text-decoration: none;
+  outline: none;
+}
+
+.rnew-full-spec-link svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.rnew-full-spec-link:hover svg path,
+.rnew-full-spec-link:focus-visible svg path {
+  stroke: currentColor;
+}
+
+/* Traits: wszystkie widoczne, bez „Pokaż wszystkie” */
+.rnew-projector__specs .traits__all,
+.rnew-projector__specs a[href="#showAllTraits"],
+.rnew-projector .traits__all,
+.rnew-projector a[href="#showAllTraits"] {
+  display: none !important;
+}
+
+.rnew-projector__specs .traits__item[data-hide="true"],
+.rnew-projector__specs #projector_producttraits .traits__item[data-hide="true"] {
+  display: grid !important;
+}
+
+.rnew-projector__specs .traits__wrapper,
+.rnew-projector__specs #projector_producttraits,
+.rnew-projector__specs .traits {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* Tip ::after wystaje poza wiersz — rodzice nie mogą clipować */
+.rnew-projector__specs,
+.rnew-projector__specs #projector_form,
+.rnew-projector__specs .traits__wrapper,
+.rnew-projector__specs #projector_producttraits,
+.rnew-projector__specs .traits,
+.rnew-projector__specs .traits__item,
+.rnew-projector__specs .traits__values {
+  overflow: visible !important;
+}
+
+.rnew-projector__specs .traits__item {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 6px 12px;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-projector__specs .traits__label {
+  width: 110px;
+  max-width: 110px;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400 !important;
+  color: #767676;
+}
+
+.rnew-projector__specs .traits__values {
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative;
+  z-index: 2;
+}
+
+.rnew-projector__specs .traits__value {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+  color: #161515;
+  border: 0 !important;
+}
+
+/* Ukryj natywne grafiki / zacięty b-lazy loader — JS zamienia na tekst */
+.rnew-projector__specs .traits__value.--gfx img,
+.rnew-projector__specs .traits__gfx,
+.rnew-projector__specs .traits__value.loading img,
+.rnew-projector__specs img.traits__gfx[src*="loader.gif"] {
+  display: none !important;
+}
+
+.rnew-projector__specs a.traits__value.--text {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px !important;
+  border-radius: 4px;
+  background: #EFF1F3;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.rnew-projector__specs a.traits__value.--text.--nowy {
+  background: #C9DEF6;
+}
+.rnew-projector__specs a.traits__value.--text.--jak-nowy {
+  background: #B3E8F2;
+}
+.rnew-projector__specs a.traits__value.--text.--doskonaly {
+  background: #9BEFD2;
+}
+.rnew-projector__specs a.traits__value.--text.--bardzo-dobry {
+  background: #A8F0A8;
+}
+.rnew-projector__specs a.traits__value.--text.--dobry {
+  background: #FFEFAB;
+}
+.rnew-projector__specs a.traits__value.--text.--zadowalajacy {
+  background: #FFDCA6;
+}
+.rnew-projector__specs a.traits__value.--text.--realne-zdjecie {
+  background: #EFF1F3;
+}
+
+.rnew-projector__specs .traits__item:hover,
+.rnew-projector__specs .traits__item:focus-within {
+  z-index: 30;
+  position: relative;
+}
+
+.rnew-projector__specs a.traits__value.--text.--has-tip {
+  position: relative;
+  overflow: visible !important;
+  z-index: 3;
+}
+
+/* Wyłącz ::after — na karcie używamy .rnew-trait-tip (Pulse bywa agresywny na ::after) */
+.rnew-projector__specs a.traits__value.--text.--has-tip::after,
+.rnew-projector__specs a.traits__value.--text.--has-tip::before {
+  content: none !important;
+  display: none !important;
+}
+
+.rnew-projector__specs a.traits__value.--text.--has-tip .rnew-trait-tip-label {
+  display: inline;
+}
+
+.rnew-projector__specs a.traits__value.--text.--has-tip .rnew-trait-tip {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  top: auto;
+  z-index: 60;
+  display: block;
+  width: max-content;
+  max-width: min(320px, 70vw);
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #EFF1F3;
+  background: #ffffff;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  white-space: normal;
+  text-align: left;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+}
+
+.rnew-projector__specs a.traits__value.--text.--has-tip.--nowy .rnew-trait-tip {
+  border-color: #C9DEF6;
+}
+.rnew-projector__specs a.traits__value.--text.--has-tip.--jak-nowy .rnew-trait-tip {
+  border-color: #B3E8F2;
+}
+.rnew-projector__specs a.traits__value.--text.--has-tip.--doskonaly .rnew-trait-tip {
+  border-color: #9BEFD2;
+}
+.rnew-projector__specs a.traits__value.--text.--has-tip.--bardzo-dobry .rnew-trait-tip {
+  border-color: #A8F0A8;
+}
+.rnew-projector__specs a.traits__value.--text.--has-tip.--dobry .rnew-trait-tip {
+  border-color: #FFEFAB;
+}
+.rnew-projector__specs a.traits__value.--text.--has-tip.--zadowalajacy .rnew-trait-tip {
+  border-color: #FFDCA6;
+}
+
+.rnew-projector__specs a.traits__value.--text.--has-tip:hover .rnew-trait-tip,
+.rnew-projector__specs a.traits__value.--text.--has-tip:focus-visible .rnew-trait-tip,
+.rnew-projector__specs .traits__item:hover a.traits__value.--text.--has-tip .rnew-trait-tip {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Configurator: selecty bez labeli, pełna szerokość */
+.rnew-projector__specs .configurator,
+.rnew-projector__specs #projector_configurator {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-projector__specs .configurator__item,
+.rnew-projector__specs .configurator__item.rnew-projector__param--select {
+  display: flex !important;
+  flex-direction: column;
+  gap: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-projector__specs .configurator__item[data-type="select"] > .configurator__label__wrapper,
+.rnew-projector__specs .configurator__item.rnew-projector__param--select > .configurator__label__wrapper,
+.rnew-projector__specs .configurator__item[data-type="select"] > .configurator__label,
+.rnew-projector__specs .configurator__item.rnew-projector__param--select > .configurator__label {
+  display: none !important;
+}
+
+.rnew-projector__specs .configurator__sub,
+.rnew-projector__specs .configurator__sub[data-type="select"] {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+.rnew-projector__specs .configurator__sub .f-dropdown,
+.rnew-projector__specs .configurator__sub .f-select,
+.rnew-projector__specs .configurator__sub select {
+  width: 100% !important;
+}
+
+.rnew-projector__specs .configurator__sub .f-dropdown-toggle {
+	border: 1px solid #CECECE;
+	border-radius: 4px;
+	margin-top: 5px;
+}
+
+.rnew-projector__specs #projector_sizes_section,
+.rnew-projector__specs .projector_sizes {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+.rnew-projector__specs #projector_sizes_section[data-onesize="true"] {
+  display: none !important;
+}
+
+/* Duplikat ceny / oneclick / CDT w prawej kolumnie — ukryty (jest w buyboxie) */
+.rnew-projector__specs #projector_oneclick_section,
+.rnew-projector__specs .projector_oneclick_section,
+.rnew-projector__specs #projector_price_maxprice_wrapper,
+.rnew-projector__specs .instalment_yousave,
+.rnew-projector__specs #CDT,
+.rnew-projector__specs .CDT-uniw,
+.rnew-projector__specs .product_section.CDT-uniw,
+/* Opinie / gwarancja — nie w kolumnie parametrów (JS też je wyciąga spod grida) */
+.rnew-projector__specs #projector_warranty,
+.rnew-projector__specs .projector_warranty,
+.rnew-projector__specs #opinions_section,
+.rnew-projector__specs .opinions_section,
+.rnew-projector__specs #projector_opinions_section,
+.rnew-projector__specs #projector_opinions:not(.product_name__opinions) {
+  display: none !important;
+}
+
+/* Pusty flex wokół ukrytej „Ceny nowego” / % w specs */
+.rnew-projector__specs div:has(> #projector_price_maxprice_wrapper),
+.rnew-projector__specs div:has(> .instalment_yousave) {
+  display: none !important;
+}
+
+.rnew-projector__specs .projector_sizes__wrapper,
+.rnew-projector__specs .projector_versions__wrapper,
+.rnew-projector__specs .product_sizes,
+.rnew-projector__specs .projector_sizes,
+.rnew-projector__specs .versions,
+.rnew-projector__specs .traits,
+.rnew-projector__specs .projector_traits,
+.rnew-projector__specs .f-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.rnew-projector__specs .projector_sizes__item,
+.rnew-projector__specs .projector_versions__item,
+.rnew-projector__specs .product_sizes__item,
+.rnew-projector__specs .size,
+.rnew-projector__specs .version,
+.rnew-projector__specs .trait,
+.rnew-projector__specs .f-group {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 6px 12px;
+  align-items: center;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.rnew-projector__specs .projector_sizes__name,
+.rnew-projector__specs .projector_versions__name,
+.rnew-projector__specs .product_sizes__name,
+.rnew-projector__specs .size__name,
+.rnew-projector__specs .trait__name,
+.rnew-projector__specs .f-label,
+.rnew-projector__specs label {
+  width: 110px;
+  max-width: 110px;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400 !important;
+  color: #767676;
+  border: 0 !important;
+}
+
+.rnew-projector__specs .trait__value,
+.rnew-projector__specs .size__value,
+.rnew-projector__specs .projector_sizes__value,
+.rnew-projector__specs a,
+.rnew-projector__specs strong,
+.rnew-projector__specs b,
+.rnew-projector__specs .param_trait {
+  font-weight: 400 !important;
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+  color: #161515;
+}
+
+.rnew-projector__specs .f-dropdown,
+.rnew-projector__specs .f-select,
+.rnew-projector__specs select,
+.rnew-projector__specs .projector_sizes__select,
+.rnew-projector__specs .product_sizes__select {
+  width: 100% !important;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+/* Selecty: bez labela, pełna szerokość */
+.rnew-projector__specs .rnew-projector__param--select,
+.rnew-projector__specs .f-group:has(select, .f-dropdown, .f-select),
+.rnew-projector__specs .projector_sizes__item:has(select, .f-dropdown, .f-select),
+.rnew-projector__specs .projector_versions__item:has(select, .f-dropdown, .f-select),
+.rnew-projector__specs .product_sizes__item:has(select, .f-dropdown, .f-select) {
+  grid-template-columns: 1fr !important;
+}
+
+.rnew-projector__specs .rnew-projector__param--select > label,
+.rnew-projector__specs .rnew-projector__param--select > .f-label,
+.rnew-projector__specs .rnew-projector__param--select > .projector_sizes__name,
+.rnew-projector__specs .rnew-projector__param--select > .projector_versions__name,
+.rnew-projector__specs .rnew-projector__param--select > .product_sizes__name,
+.rnew-projector__specs .rnew-projector__param--select > .size__name,
+.rnew-projector__specs .rnew-projector__param--select > .trait__name,
+.rnew-projector__specs .f-group:has(select, .f-dropdown, .f-select) > label,
+.rnew-projector__specs .f-group:has(select, .f-dropdown, .f-select) > .f-label,
+.rnew-projector__specs .projector_sizes__item:has(select, .f-dropdown, .f-select) > .projector_sizes__name,
+.rnew-projector__specs .projector_versions__item:has(select, .f-dropdown, .f-select) > .projector_versions__name {
+  display: none !important;
+}
+
+/* Footer prawej kolumny: punkty + „Zakup na firmę?” zawsze na dole */
+.rnew-projector__specs-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  width: 100%;
+  flex-shrink: 0;
+  order: 999; /* zawsze ostatni w .rnew-projector__specs */
+}
+
+/* Punkty — zawsze nad boksem (Pulse czasem ustawia order) */
+.rnew-projector__specs .rnew-projector__points,
+.rnew-projector__specs #projector_points_wrapper,
+.rnew-projector__specs-footer .rnew-projector__points,
+.rnew-projector__specs-footer #projector_points_wrapper {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding: 12px 0 0;
+  background: transparent;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  order: 1 !important;
+  position: static !important;
+}
+
+.rnew-projector__specs-footer .rnew-business-discount {
+  order: 2 !important;
+  position: static !important;
+}
+
+.rnew-projector__specs .projector_prices__points_price,
+.rnew-projector__specs #projector_price_points,
+.rnew-projector__specs .projector_points_recive__value,
+.rnew-projector__specs .projector_prices__points_price .projector_currency {
+  font-size: inherit !important;
+  font-weight: 400 !important;
+  line-height: inherit !important;
+  color: inherit !important;
+}
+
+.rnew-projector__specs .projector_prices__points_price_text,
+.rnew-projector__specs .projector_points_recive__text {
+  font-size: inherit;
+  font-weight: 400;
+  color: #767676;
+}
+
+.rnew-projector__specs .projector_prices__points::before,
+.rnew-projector__specs .projector_prices__points::after,
+.rnew-projector__specs #projector_points_wrapper::before,
+.rnew-projector__specs #projector_points_wrapper::after {
+  content: none !important;
+  display: none !important;
+}
+
+.rnew-projector__specs .show_tip,
+.rnew-projector__specs .css_tip,
+.rnew-projector__specs .css_tip_small,
+.rnew-projector__specs .icon-question {
+  display: none !important;
+}
+
+.rnew-projector__specs .projector_prices__points_wrapper,
+.rnew-projector__specs .projector_points_recive__info,
+.rnew-projector__specs #projector_points_recive {
+  display: inline-flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  vertical-align: middle;
+}
+
+.rnew-projector__specs .rnew-projector__points .tooltip,
+.rnew-projector__specs #projector_points_wrapper .tooltip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  margin: 0 0 0 5px;
+  padding: 0;
+  vertical-align: middle;
+  position: relative;
+  top: 0;
+}
+
+.rnew-projector__specs .rnew-projector__points .tooltip svg,
+.rnew-projector__specs #projector_points_wrapper .tooltip svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+}
+
+/* Boks „Zakup na firmę?” — pod punktami w prawej kolumnie */
+.rnew-business-discount {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 20px 0 0;
+  padding: 15px;
+  box-sizing: border-box;
+  border: 1px solid #cecece;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color 0.15s ease;
+}
+
+.rnew-business-discount:hover,
+.rnew-business-discount:focus-visible {
+  border-color: #F65D2D;
+  outline: none;
+}
+
+.rnew-business-discount__icon {
+  flex: 0 0 65px;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F6F7F8;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.rnew-business-discount__icon svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.rnew-business-discount__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rnew-business-discount__title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #161515;
+}
+
+.rnew-business-discount__desc {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #767676;
+}
+
+.rnew-business-discount__arrow {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+}
+
+.rnew-business-discount__arrow svg {
+  display: block;
+}
+
+.rnew-business-discount__arrow path {
+  transition: stroke 0.15s ease;
+}
+
+.rnew-business-discount:hover .rnew-business-discount__arrow path,
+.rnew-business-discount:focus-visible .rnew-business-discount__arrow path {
+  stroke: #F65D2D;
+}
+
+/* Modal polityki rabatowej — wzór jak opinie */
+html:has(.rnew-business-discount-modal),
+html.--modal:has(.rnew-business-discount-modal),
+body:has(.rnew-business-discount-modal),
+body.rnew-modal-lock {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+.rnew-business-discount-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  background: rgba(22, 21, 21, 0.45);
+  overscroll-behavior: contain;
+  touch-action: none;
+}
+
+.rnew-business-discount-modal .modal__wrapper.rnew-business-discount-modal__dialog,
+.rnew-business-discount-modal .rnew-business-discount-modal__dialog {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  max-width: 1200px;
+  width: 100%;
+  max-height: min(90vh, 900px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(22, 21, 21, 0.18);
+}
+
+/* X jak w modalu „Napisz swoją opinię” */
+.rnew-business-discount-modal .modal__close {
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: #F6F7F8;
+  color: #555;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.rnew-business-discount-modal .modal__close:hover,
+.rnew-business-discount-modal .modal__close:focus-visible {
+  background: #252474;
+  color: #fff;
+}
+
+.rnew-business-discount-modal .modal__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 16px 0 0 20px;
+  box-sizing: border-box;
+}
+
+.rnew-business-discount-modal__title {
+  flex: 0 0 auto;
+  margin: 0 0 10px;
+  padding: 0 34px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #161515;
+}
+
+.rnew-business-discount-modal__scroll {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.rnew-business-discount-modal__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding-right: 26px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #161515;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.rnew-business-discount-modal__body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.rnew-business-discount-modal__scrollbar {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  bottom: 0;
+  width: 6px;
+  z-index: 2;
+}
+
+.rnew-business-discount-modal__scrollbar.is-hidden {
+  display: none;
+}
+
+.rnew-business-discount-modal__scrollbar-track {
+  position: relative;
+  width: 6px;
+  height: 100%;
+  background: #EFF1F3;
+  border-radius: 4px;
+}
+
+.rnew-business-discount-modal__scrollbar-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  background: #CECECE;
+  border-radius: 4px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.rnew-business-discount-modal__scrollbar-thumb:active {
+  cursor: grabbing;
+}
+
+.rnew-business-discount-modal__body hr {
+	margin: 10px auto 20px auto;
+	border-bottom: 2px solid #F6F7F8;
+	border-top: 0;
+}
+
+.rnew-business-discount-modal__body p {
+  margin: 0 0 8px;
+}
+
+.rnew-business-discount-modal__body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.rnew-business-discount-modal__body th,
+.rnew-business-discount-modal__body td {
+  padding: 10px 10px;
+  border: 1px solid #cecece;
+  text-align: left;
+  vertical-align: top;
+}
+
+.rnew-business-discount-modal__body table tr:first-child td,
+.rnew-business-discount-modal__body table tr td[colspan="4"] {
+	background: #F6F7F8 !important;
+	padding: 15px 14px;
+}
+
+.rnew-business-discount-modal__placeholder,
+.rnew-business-discount-modal__loading {
+  margin: 0;
+  color: #767676;
+}
+
+.rnew-buybox {
+  position: static;
+  top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 30px 20px 30px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.rnew-buybox__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  position: relative;
+}
+
+.rnew-buybox__actions::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: calc(100% + 60px);
+  /* 14px + gap 16px buyboxa = 30px pod separatorem */
+  margin: 8px -30px 14px;
+  background: #F6F7F8;
+}
+
+.rnew-buybox__actions .product_name__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  width: 100%;
+  margin: 0;
+  justify-content: flex-start;
+}
+
+.rnew-buybox__actions .product_name__action,
+.rnew-buybox__actions .rnew-buybox__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #767676 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+/* Ukryj natywne ikony Pulse (::before / fontello) */
+.rnew-buybox__actions .product_name__action::before,
+.rnew-buybox__actions .product_name__action::after,
+.rnew-buybox__actions .rnew-buybox__link::before,
+.rnew-buybox__actions .rnew-buybox__link::after,
+.rnew-buybox__actions [class*="icon-"]::before {
+  content: none !important;
+  display: none !important;
+}
+
+.rnew-buybox__actions .product_name__action:hover,
+.rnew-buybox__actions .product_name__action:focus-visible,
+.rnew-buybox__actions .rnew-buybox__link:hover,
+.rnew-buybox__actions .rnew-buybox__link:focus-visible {
+  color: #333333 !important;
+  text-decoration: none !important;
+  outline: none;
+}
+
+.rnew-buybox__actions .product_name__action.--compare.--active,
+.rnew-buybox__actions .product_name__action.--compare.--remove,
+.rnew-buybox__actions .rnew-buybox__link.--compare.--active,
+.rnew-buybox__actions .rnew-buybox__link.--compare.--remove {
+  color: #2f9e44 !important;
+}
+
+.rnew-buybox__actions .product_name__action.--compare.--active:hover,
+.rnew-buybox__actions .product_name__action.--compare.--remove:hover,
+.rnew-buybox__actions .rnew-buybox__link.--compare.--active:hover,
+.rnew-buybox__actions .rnew-buybox__link.--compare.--remove:hover {
+  color: #247a35 !important;
+}
+
+.rnew-buybox__actions .product_name__action.--wishlist.--active,
+.rnew-buybox__actions .rnew-buybox__link.--wishlist.--active {
+  color: #d14512 !important;
+}
+
+.rnew-buybox__actions .rnew-buybox__link-text,
+.rnew-buybox__actions .product__compare-text {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.rnew-buybox__actions .product__compare-icon,
+.rnew-buybox__actions .product__wishlist-heart {
+  display: block;
+  flex-shrink: 0;
+  pointer-events: none;
+  color: inherit;
+}
+
+.rnew-buybox__actions .product__compare-icon path,
+.rnew-buybox__actions .product__wishlist-heart path {
+  stroke: currentColor !important;
+}
+
+.rnew-buybox__actions .product_name__action.--wishlist.--active .product__wishlist-heart path,
+.rnew-buybox__actions .rnew-buybox__link.--wishlist.--active .product__wishlist-heart path {
+  fill: currentColor;
+}
+
+.rnew-buybox__prices {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ——— Timer „Do końca promocji” ——— */
+.rnew-buybox #CDT,
+.rnew-buybox .CDT-uniw,
+.rnew-buybox .rnew-buybox__cdt {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 14px 0 4px 0 !important;
+  border: 0 !important;
+  border-top: 2px solid #F6F7F8 !important;
+  background: transparent !important;
+  box-sizing: border-box;
+}
+
+.rnew-buybox #CDT .projector_label,
+.rnew-buybox .rnew-buybox__cdt .projector_label,
+.rnew-buybox #CDT > label,
+.rnew-buybox .rnew-buybox__cdt > label {
+  display: block;
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #767676;
+}
+
+.rnew-buybox #CDT > div,
+.rnew-buybox .rnew-buybox__cdt > div {
+  display: flex !important;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.rnew-buybox #CDT .number-wrapper,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper {
+  position: relative !important;
+  display: flex !important;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0;
+  min-height: 0 !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.rnew-buybox #CDT .number-wrapper .line,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper .line {
+  display: none !important;
+}
+
+/* Liczba nad podpisem (DOM: caption → number) */
+.rnew-buybox #CDT .number-wrapper .number,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper .number {
+  order: 1;
+}
+.rnew-buybox #CDT .number-wrapper .caption,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper .caption {
+  order: 2;
+}
+
+.rnew-buybox #CDT .number,
+.rnew-buybox .rnew-buybox__cdt .number {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px !important;
+  min-height: 40px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid #E4E6E9 !important;
+  border-radius: 6px;
+  background: #fff !important;
+  color: #161515 !important;
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-align: center;
+  box-shadow: none !important;
+  box-sizing: border-box;
+  transform: none !important;
+}
+
+.rnew-buybox #CDT .caption,
+.rnew-buybox .rnew-buybox__cdt .caption {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  display: block !important;
+  width: 100%;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 14px;
+  color: #767676;
+  text-align: center;
+  text-transform: none;
+  white-space: nowrap;
+  transform: none !important;
+}
+
+.rnew-buybox__prices .projector_prices__maxprice_wrapper,
+.rnew-buybox__prices #projector_price_maxprice_wrapper,
+.rnew-buybox__prices .rnew-buybox__maxprice {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 20px;
+  color: #767676;
+}
+
+.rnew-buybox__prices .projector_prices__maxprice_wrapper[hidden],
+.rnew-buybox__prices #projector_price_maxprice_wrapper[hidden],
+.rnew-buybox__prices .rnew-buybox__maxprice[hidden],
+.rnew-buybox__prices .projector_prices__maxprice_wrapper:has([data-price=""]),
+.rnew-buybox__prices .projector_prices__maxprice_wrapper:has([data-price="0"]),
+.rnew-buybox__prices #projector_price_maxprice_wrapper[style*="display: none"],
+.rnew-buybox__prices #projector_price_maxprice_wrapper[style*="display:none"] {
+  display: none !important;
+}
+
+.rnew-buybox__prices .tooltip {
+  flex: 0 0 auto;
+  vertical-align: middle;
+}
+
+.rnew-buybox__prices .omnibus_label.with-tooltip {
+  margin: 0;
+}
+
+.rnew-buybox__price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: relative;
+}
+
+.rnew-buybox__price-row .projector_prices__price_wrapper {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.rnew-buybox__price-row .projector_prices__price {
+  margin: 0;
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 700;
+  color: #161515;
+}
+
+.rnew-buybox__discount {
+  flex: 0 0 auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 700;
+  color: #008c3a;
+  position: relative;
+  z-index: 1;
+}
+
+.rnew-buybox__discount[hidden] {
+  display: none !important;
+}
+
+.rnew-buybox__discount::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #008c3a 0 calc(var(--percent, 0) * 1%), #d3d3d3 calc(var(--percent, 0) * 1%) 100%);
+  z-index: -2;
+}
+
+.rnew-buybox__discount::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: #fff;
+  z-index: -1;
+}
+
+.rnew-buybox__prices .projector_prices__lowest_price,
+.rnew-buybox__prices .omnibus_price {
+  font-size: 13px;
+  line-height: 20px;
+  color: #767676;
+}
+
+.rnew-buybox__prices .projector_prices__srp_wrapper:has([data-price=""]),
+.rnew-buybox__prices .projector_prices__percent,
+.rnew-buybox__prices #projector_maxprice_percent {
+  display: none !important;
+}
+
+/* Info: pomarańczowe ikony */
+.rnew-buybox__info.projector_info,
+.rnew-buybox .projector_info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+.rnew-buybox .projector_info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: #333;
+}
+
+.rnew-buybox .projector_info__icon,
+.rnew-buybox .projector_status__gfx_wrapper {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  filter: brightness(0) saturate(100%) invert(48%) sepia(79%) saturate(2476%) hue-rotate(346deg) brightness(101%) contrast(94%);
+}
+
+.rnew-buybox .projector_status__gfx {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.rnew-buybox .projector_info__link,
+.rnew-buybox .projector_info__link a {
+  color: #333;
+  text-decoration: none;
+}
+
+.rnew-buybox .projector_info__link a:hover,
+.rnew-buybox .projector_info__link.--link:hover {
+  color: #f65d2d;
+}
+
+.rnew-buybox .projector_instalments__items,
+.rnew-buybox .paypo_info,
+.rnew-buybox .product_stocks {
+  display: none;
+}
+
+/* Korzyści (theme.js: productCard__benefits__init) zamiast natywnych wierszy Pulse.
+   Natywne wiersze zostają w DOM (JS Pulse), tylko ukryte; punkty zostają widoczne. */
+.rnew-buybox__info > .projector_info__item:not(.--points):not(#projector_points_recive) {
+  display: none !important;
+}
+
+.rnew-buybox__info:not(:has(> .--points, > #projector_points_recive)) {
+  display: none !important;
+}
+
+.rnew-buybox > .rnew-benefits {
+  -webkit-box-ordinal-group: 4;
+  -ms-flex-order: 3;
+  order: 3;
+}
+
+.rnew-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* 20 px od linii nad listą i 20 px do linii koszyka (gap 16 + margin koszyka 14 − 10) */
+  margin: 4px 0 -10px;
+  padding: 20px 0 0;
+  border-top: 1px solid #f0f0f0;
+  list-style: none;
+}
+
+.rnew-benefits__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: #333;
+}
+
+.rnew-benefits__item::before {
+  content: none;
+}
+
+.rnew-benefits__icon {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.rnew-benefits__link {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.rnew-benefits__link:hover,
+.rnew-benefits__link:focus-visible {
+  color: #f65d2d;
+}
+
+.rnew-benefits strong {
+  font-weight: 600;
+}
+
+
+/* Modal wysyłki (.rnew-benefit-modal.--wide, .rnew-shipping): przeniesione do common.css 30.11.2026, używa go też listing (L-04 pkt 35) */
+
+
+/* Ilość (− input +) + koszyk */
+.rnew-buybox__buy.projector_buy,
+.rnew-buybox .projector_buy {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 10px;
+  /* 14px + gap 16px = 30px nad separatorem; 30px pod linią */
+  margin: 14px 0 0;
+  padding-top: 30px;
+  border-top: 0;
+  position: relative;
+}
+
+.rnew-buybox__buy.projector_buy::before,
+.rnew-buybox .projector_buy::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -30px;
+  right: -30px;
+  height: 2px;
+  background: #F6F7F8;
+}
+
+.rnew-buybox .projector_buy__number_wrapper {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rnew-buybox .projector_buy__number,
+.rnew-buybox .f-dropdown.projector_buy__number,
+.rnew-buybox .projector_buy__number_inputs,
+.rnew-buybox .projector_buy__number_amounts,
+.rnew-buybox .projector_buy__more_label,
+.rnew-buybox .projector_buy__shopping_list {
+  display: none !important;
+}
+
+.rnew-buybox__qty {
+  display: inline-flex;
+  align-items: center;
+  height: 48px;
+  border: 1px solid #d3d3d3;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.rnew-buybox__qty-btn {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #333;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.rnew-buybox__qty-btn:hover {
+  color: #f65d2d;
+}
+
+.rnew-buybox__qty-input,
+.rnew-buybox .rnew-buybox__qty-input.projector_buy__more_input,
+.rnew-buybox #projector_number.rnew-buybox__qty-input {
+  flex: 0 0 44px;
+  width: 44px !important;
+  min-width: 0;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #161515;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.rnew-buybox__qty-input::-webkit-outer-spin-button,
+.rnew-buybox__qty-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.rnew-buybox .projector_buy__button,
+.rnew-buybox .rnew-buybox__cart,
+.rnew-buybox #projector_button_basket,
+.rnew-mbar .rnew-mbar__cart {
+  flex: 1 1 auto;
+  width: auto !important;
+  min-width: 0;
+  height: 48px !important;
+  margin: 0 !important;
+  padding: 0 16px !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  /* [K-12] pkt 53: kolor jak w makiecie i jak pozostałe „Do koszyka” (było #D14512) */
+  background: #F65D2D !important;
+  border: 1px solid #F65D2D !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  color: #161515 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 18px !important;
+  text-transform: none !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.rnew-buybox .projector_buy__button span,
+.rnew-buybox .rnew-buybox__cart span,
+.rnew-buybox #projector_button_basket span,
+.rnew-mbar .rnew-mbar__cart span {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: inherit !important;
+}
+
+/* Ikona koszyka przez mask — kolor animuje się (background-image się nie da) */
+.rnew-buybox .projector_buy__button span::before,
+.rnew-buybox .rnew-buybox__cart span::before,
+.rnew-buybox #projector_button_basket span::before,
+.rnew-mbar .rnew-mbar__cart span::before {
+  content: "" !important;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  background-color: #161515;
+  background-image: none !important;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.64999 3.68701H5.31666L6.20904 7.85389M6.20904 7.85389L7.53333 14.0375C7.61464 14.4166 7.82555 14.7555 8.12975 14.9958C8.43395 15.2361 8.81242 15.3629 9.19999 15.3543H17.35C17.7293 15.3537 18.0971 15.2237 18.3925 14.9858C18.688 14.7479 18.8934 14.4163 18.975 14.0459L20.35 7.85389H6.20904ZM9.44182 19.4796C9.44182 19.9399 9.06873 20.313 8.60849 20.313C8.14825 20.313 7.77516 19.9399 7.77516 19.4796C7.77516 19.0194 8.14825 18.6463 8.60849 18.6463C9.06873 18.6463 9.44182 19.0194 9.44182 19.4796ZM18.6085 19.4796C18.6085 19.9399 18.2354 20.313 17.7752 20.313C17.3149 20.313 16.9418 19.9399 16.9418 19.4796C16.9418 19.0194 17.3149 18.6463 17.7752 18.6463C18.2354 18.6463 18.6085 19.4796Z' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.64999 3.68701H5.31666L6.20904 7.85389M6.20904 7.85389L7.53333 14.0375C7.61464 14.4166 7.82555 14.7555 8.12975 14.9958C8.43395 15.2361 8.81242 15.3629 9.19999 15.3543H17.35C17.7293 15.3537 18.0971 15.2237 18.3925 14.9858C18.688 14.7479 18.8934 14.4163 18.975 14.0459L20.35 7.85389H6.20904ZM9.44182 19.4796C9.44182 19.9399 9.06873 20.313 8.60849 20.313C8.14825 20.313 7.77516 19.9399 7.77516 19.4796C7.77516 19.0194 8.14825 18.6463 8.60849 18.6463C9.06873 18.6463 9.44182 19.0194 9.44182 19.4796ZM18.6085 19.4796C18.6085 19.9399 18.2354 20.313 17.7752 20.313C17.3149 20.313 16.9418 19.9399 16.9418 19.4796C16.9418 19.0194 17.3149 18.6463 17.7752 18.6463C18.2354 18.6463 18.6085 19.4796Z' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  transition: background-color 0.2s ease;
+}
+
+.rnew-buybox .projector_buy__button:hover,
+.rnew-buybox .rnew-buybox__cart:hover,
+.rnew-buybox #projector_button_basket:hover,
+.rnew-mbar .rnew-mbar__cart:hover {
+  background: #252474 !important;
+  border-color: #252474 !important;
+  color: #fff !important;
+}
+
+.rnew-buybox .projector_buy__button:hover span::before,
+.rnew-buybox .rnew-buybox__cart:hover span::before,
+.rnew-buybox #projector_button_basket:hover span::before,
+.rnew-mbar .rnew-mbar__cart:hover span::before {
+  background-color: #fff;
+  background-image: none !important;
+}
+
+.rnew-buybox__stock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 18px;
+  color: #333;
+  min-height: 18px;
+}
+
+.rnew-buybox__stock-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: #767676;
+}
+
+.rnew-buybox__stock.--ok .rnew-buybox__stock-dot {
+  background: #008c3a;
+}
+
+.rnew-buybox__stock.--mid .rnew-buybox__stock-dot {
+  background: #f65d2d;
+}
+
+.rnew-buybox__stock.--no .rnew-buybox__stock-dot {
+  background: #c62828;
+}
+
+/* W buyboxie: status dostępności ukryty (jest w stock), zostają shipping/returns/... */
+.rnew-buybox #projector_status {
+  display: none !important;
+}
+
+/* Express checkout (PayPal / Apple Pay / Google Pay) — ukryty na karcie */
+.rnew-projector #projector_oneclick_section,
+.rnew-buybox #projector_oneclick_section,
+#content.rnew-projector #projector_oneclick_section {
+  display: none !important;
+}
+
+/* „Powiadom o dostępności” — tylko gdy brak towaru (JS ustawia [hidden]) */
+.rnew-buybox #projector_tell_availability_section[hidden],
+.rnew-projector #projector_tell_availability_section[hidden] {
+  display: none !important;
+}
+
+.rnew-buybox #projector_tell_availability_section {
+  margin: 0;
+  padding: 0;
+}
+
+.rnew-buybox #projector_tell_availability_section .projector_buy__shopping_list {
+  display: none !important;
+}
+
+.rnew-buybox #projector_tell_availability_section .projector_tell_availability__link {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Punkty lojalnościowe */
+.rnew-buybox #projector_points_wrapper,
+.rnew-buybox .rnew-buybox__points,
+.rnew-buybox .projector_prices__points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0 0;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #F6F7F8;
+}
+
+.rnew-buybox .projector_prices__points::before,
+.rnew-buybox .projector_prices__points::after,
+.rnew-buybox #projector_points_wrapper::before,
+.rnew-buybox #projector_points_wrapper::after,
+.rnew-buybox .rnew-buybox__points::before,
+.rnew-buybox .rnew-buybox__points::after {
+  content: none !important;
+  display: none !important;
+}
+
+.rnew-buybox .projector_prices__points_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 21px;
+  color: #333;
+}
+
+.rnew-buybox .projector_prices__points_buy {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 6px;
+  color: inherit;
+  cursor: default;
+  text-decoration: none;
+}
+
+.rnew-buybox .projector_prices__points_price_text {
+  color: #767676;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.rnew-buybox .projector_prices__points_price,
+.rnew-buybox #projector_price_points {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #111;
+}
+
+.rnew-buybox .projector_prices__points_price .projector_currency {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+.rnew-buybox .projector_info__item.--points,
+.rnew-buybox #projector_points_recive {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0;
+  padding: 8px 0 0;
+  border: 0;
+  border-top: 1px solid #e6e8ea;
+  background: transparent;
+  font-size: 13px;
+  line-height: 18px;
+  color: #333;
+}
+
+.rnew-buybox .projector_points_recive__info,
+.rnew-buybox .projector_points_recive__info.projector_info__link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.rnew-buybox .projector_points_recive__text {
+  color: #767676;
+  font-weight: 400;
+}
+
+.rnew-buybox .projector_points_recive__value {
+  font-weight: 700;
+  color: #161515;
+}
+
+.rnew-buybox .tooltip {
+  flex: 0 0 auto;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+.rnew-buybox .projector_prices__points_wrapper .tooltip,
+.rnew-buybox .projector_points_recive__info .tooltip {
+  display: inline-block;
+  position: relative;
+  top: 2px;
+}
+
+/* Stare ikony „?” Pulse — zawsze ukryte w buyboxie (zastąpione .tooltip) */
+.rnew-buybox .show_tip,
+.rnew-buybox .css_tip,
+.rnew-buybox .css_tip_small,
+.rnew-buybox .icon-question {
+  display: none !important;
+}
+
+.rnew-projector #projector_productname .product_name__block.--links {
+  display: none !important;
+}
+
+/* Uwagi 26.11.2026: ocena pod tytułem (theme.js productCard__rating__init), jak na listingu: gwiazdki, wynik, liczba opinii. */
+.rnew-projector__rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #333333;
+}
+.rnew-projector__rate {
+  font-weight: 600;
+}
+.rnew-projector__reviews {
+  color: #333333;
+  text-decoration: none;
+}
+.rnew-projector__reviews:hover,
+.rnew-projector__reviews:focus-visible {
+  color: #d14512;
+  text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+  .rnew-projector__grid {
+    grid-template-columns: minmax(0, 1fr) clamp(280px, 26vw, 340px);
+    gap: 24px;
+  }
+
+  .rnew-projector__main,
+  .rnew-projector__panel {
+    padding: 20px;
+  }
+
+  .rnew-projector__main {
+    --rnew-main-pad: 20px;
+    --rnew-main-gap: 24px;
+    row-gap: 20px;
+  }
+}
+
+/*
+ * Węższy desktop (979–1399): main w jednej kolumnie (zdjęcie nad parametrami),
+ * aside szerszy o ok. 13% (26vw → 30vw), żeby buybox mieścił akcje i koszyk w jednym rzędzie.
+ */
+@media (min-width: 979px) and (max-width: 1399px) {
+  .rnew-projector__grid {
+    grid-template-columns: minmax(0, 1fr) clamp(340px, 30vw, 420px);
+  }
+
+  .rnew-projector__main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rnew-projector__main::before {
+    display: none;
+  }
+
+  /* Zdjęcie i miniatury mają całą szerokość main, więc mogą być większe niż w układzie dwukolumnowym */
+  .rnew-projector__media {
+    --rnew-photo-h: clamp(380px, calc(40vw - 20px), 520px);
+    --rnew-thumb: 80px;
+    --rnew-thumb-gap: 16px;
+  }
+}
+
+@media (max-width: 978px) {
+  .rnew-projector__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .rnew-projector__aside {
+    position: static;
+    top: auto;
+  }
+
+  .rnew-projector__main,
+  .rnew-projector__panel {
+    padding: 16px;
+  }
+
+  .rnew-projector__main {
+    grid-template-columns: 1fr;
+  }
+
+  .rnew-projector__main::before {
+    display: none;
+  }
+
+  .rnew-buybox {
+    position: static;
+    box-shadow: none;
+  }
+}
+
+
+/*
+ * Karta produktu ≤978 — układ mobilny:
+ * okruszki w osobnej linii → boks produktu: Porównaj | Do ulubionych (JS przenosi je z buyboxa),
+ * separator 2px → etykiety → tytuł → ocena → mini banery → galeria (miniatury 60px) →
+ * separator 1px → parametry. Na dole przypięty pasek z ceną i „Do koszyka” (.rnew-mbar, JS).
+ */
+@media (max-width: 978px) {
+  /* #layout ma globalnie nowrap — okruszki nad treścią, treść na całą szerokość */
+  #layout:has(> #content.rnew-projector) {
+    flex-wrap: wrap !important;
+  }
+
+  #layout:has(> #content.rnew-projector) > #breadcrumbs,
+  #layout > #content.rnew-projector {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .rnew-projector__media {
+    --rnew-photo-h: clamp(240px, calc((100vw - 32px) * 0.8), 440px);
+    --rnew-thumb: 60px;
+    --rnew-thumb-gap: 8px;
+    gap: 12px;
+  }
+
+  .rnew-projector__media > .rnew-buybox__actions { order: 1; }
+  .rnew-projector__media > .rnew-projector__top { order: 2; }
+  .rnew-projector__media > #projector_productname { order: 3; }
+  .rnew-projector__media > .rnew-projector__banners { order: 4; }
+  .rnew-projector__media > #projector_photos { order: 5; }
+
+  /* Strzałki dużego zdjęcia przy samych krawędziach */
+  .rnew-projector__media #photos_slider .swiper-button-prev {
+    left: 0;
+  }
+
+  .rnew-projector__media #photos_slider .swiper-button-next {
+    right: 0;
+  }
+
+  /* Miniatury 60×60 — Pulse trzyma min-height: var(--thumbnails-height) (90px) */
+  .rnew-projector__media #photos_nav .photos__figure.--nav,
+  .rnew-projector__media #photos_nav .swiper-slide {
+    min-height: var(--rnew-thumb) !important;
+  }
+
+  .rnew-projector__media #photos_nav_list,
+  .rnew-projector__media #photos_nav {
+    min-height: 0 !important;
+  }
+
+  /* Porównaj po lewej, Do ulubionych po prawej */
+  .rnew-projector__media > .rnew-buybox__actions .product_name__actions {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .rnew-projector__media > .rnew-buybox__actions .product_name__action,
+  .rnew-projector__media > .rnew-buybox__actions .rnew-buybox__link {
+    flex: 0 0 auto;
+    width: auto !important;
+  }
+
+  /* Separator 2px jak w buyboxie, na całą szerokość boksu (padding main = 16px) — border zamiast ::after, bez dodatkowego wiersza flex */
+  .rnew-projector__media > .rnew-buybox__actions {
+    margin: 0 -16px;
+    padding: 0 16px 12px;
+    border-bottom: 2px solid #F6F7F8;
+  }
+
+  .rnew-projector__media > .rnew-buybox__actions::after {
+    content: none;
+    display: none;
+  }
+
+  .rnew-projector__media .product_name__name,
+  .rnew-projector__media #projector_productname h1 {
+    font-size: 18px;
+    line-height: 1.35;
+    font-weight: 600;
+  }
+
+  /* Biały boks produktu odsunięty od krawędzi jak okruszki (15px), z zaokrągleniem */
+  .rnew-projector__main {
+    width: auto;
+    max-width: calc(100% - 30px);
+    margin-left: 15px;
+    margin-right: 15px;
+    border-radius: 6px;
+  }
+
+  /* Separator 1px nad parametrami */
+  .rnew-projector__specs {
+    border-top: 1px solid #f5f5f5;
+    margin: 0 -16px;
+    padding: 16px 16px 0;
+  }
+
+  /* Pasek sekcji: 15px odstępu przed pierwszą i po ostatniej zakładce (w obszarze przewijania), przy scrollu treść dochodzi do krawędzi */
+  .rnew-secnav__list::before,
+  .rnew-secnav__list::after {
+    content: "";
+    flex: 0 0 15px;
+  }
+
+  /* Proces odnawiania: bez zaokrągleń, kafelki przewijane w poziomie od krawędzi do krawędzi */
+  .product-renewal-process {
+    border-radius: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .product-renewal-process .section-header {
+    padding: 0 25px;
+  }
+
+  .product-renewal-process .section-body {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .product-renewal-process .section-body::-webkit-scrollbar {
+    display: none;
+  }
+
+  .product-renewal-process .section-body .process-item {
+    flex: 0 0 auto;
+    width: 60vw;
+    min-width: 150px;
+    max-width: 270px;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0 25px;
+    text-align: center;
+    scroll-snap-align: start;
+  }
+
+  .product-renewal-process .section-body .process-item + .process-item {
+    border-left: 1px solid rgba(206, 206, 206, 0.15);
+  }
+
+  .product-renewal-process .section-body .process-item img {
+    flex: 0 0 auto;
+    /* 100px do ok. 450px szerokości ekranu, potem rośnie do 180px przy 978px */
+    width: clamp(100px, calc(15.15vw + 31.8px), 180px);
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .product-renewal-process .section-body .process-item .process-item__content {
+    align-items: center;
+  }
+
+  .product-renewal-process .section-body .process-item .item-title {
+    text-align: center;
+  }
+
+  .product-renewal-process .section-body .process-item .step {
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+    font-weight: 600;
+  }
+
+  /* Sekcje pod buyboxem (panele, hotspoty, baner) — 15px od krawędzi jak boks produktu; pasek sekcji i proces odnawiania zostają na całą szerokość */
+  .rnew-projector__primary > .rnew-projector__panel,
+  #content.rnew-projector > .rnew-projector__panel,
+  #content.rnew-projector > .hotspot__wrapper {
+    width: auto;
+    max-width: calc(100% - 30px);
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  /* Hotspoty mają globalnie margin: 0 0 24px !important */
+  #products_associated_zone1,
+  #products_associated_zone3 {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+  }
+
+  /* Panele z nagłówkiem (Opis, Specyfikacja, Opinie): mniejszy tytuł, 20px nad i pod nagłówkiem */
+  .rnew-projector__panel .rnew-desc__title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .rnew-projector__panel:has(> .rnew-desc__head),
+  #rnew-sec-opinie.rnew-projector__panel {
+    padding-top: 20px;
+  }
+
+  .rnew-projector__panel > .rnew-desc__head,
+  .rnew-projector__panel > .rnew-desc__head.rnew-opinions__head {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+
+  /* Opis: śródtytuły w treści CMS */
+  .rnew-desc .projector_cms__text-headline {
+    font-size: 16px;
+  }
+
+  /* Specyfikacja: nagłówki grup 16px, parametr i wartość w jednym wierszu po 50% */
+  .rnew-spec .dictionary__label_txt {
+    font-size: 16px;
+  }
+
+  .rnew-spec .dictionary__param {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .rnew-spec .dictionary__param > .dictionary__name,
+  .rnew-spec .dictionary__param > .dictionary__values {
+    flex: 0 0 calc(50% - 6px);
+    width: auto;
+    max-width: calc(50% - 6px);
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Akcesoria: nagłówek 18px, mniejsze odstępy nad i pod nim */
+  #rnew-sec-akcesoria.rnew-projector__panel {
+    padding-top: 20px;
+  }
+
+  #projector-hotspots .hotspot__name .headline,
+  #projector-hotspots .hotspot__name .headline__name,
+  #projector-hotspots .headline__name {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  #projector-hotspots .hotspot__name {
+    margin-bottom: 16px !important;
+  }
+
+  /* Slidery produktów (akcesoria, ostatnio oglądane, strefa 3): nazwy 14px, nadal 2 linie */
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__name {
+    font-size: 14px;
+    line-height: 21px;
+    height: 42px;
+    min-height: 42px;
+    max-height: 42px;
+  }
+
+  /* Ceny w sliderach produktów */
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--main .price__sub {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  /* Cena nowego, najniższa cena, kaucja: 12px; kółko rabatu 34px z pierścieniem 1.6px */
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--max,
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--max.--hidden,
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--omnibus,
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--deposit {
+    font-size: 12px;
+    line-height: 18px;
+    min-height: 18px;
+    height: 18px;
+    padding-right: 40px !important;
+  }
+
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--max .tooltip svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--max .price_percent {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+    line-height: 1;
+  }
+
+  :is(#projector-hotspots, #products_associated_zone1, #products_associated_zone3) .product .product__prices .price.--max .price_percent::after {
+    inset: 1.6px;
+  }
+
+  /* Nagłówki stref (ostatnio oglądane, strefa 3) */
+  #products_associated_zone1 .headline__name,
+  #products_associated_zone3 .headline__name {
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  /* Opinie (brak opinii): gwiazdki na środku */
+  .rnew-opinions-empty-cta__stars {
+    align-self: center;
+    justify-content: center;
+  }
+
+  /* Pytania: obie zalety w jednym wierszu, tekst się zawija */
+  .rnew-questions__perks {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 12px 16px;
+  }
+
+  .rnew-questions__perk {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /*
+   * Slidery produktów (akcesoria, ostatnio oglądane, strefa 3): ucięte slajdy dochodzą do krawędzi boksu.
+   * Swiper rozciągnięty ujemnym marginesem na padding boksu, ten sam padding oddany w środku —
+   * Swiper liczy szerokość bez paddingu, więc pierwszy slajd zostaje w linii z treścią.
+   */
+  #projector-hotspots .products__wrapper.swiper {
+    width: auto;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+
+  /* Ostatnio oglądane / inne produkty marki: boczne paddingi boksu 16px (globalnie 30px) */
+  #products_associated_zone1,
+  #products_associated_zone3 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #products_associated_zone1 .products__wrapper.swiper,
+  #products_associated_zone3 .products__wrapper.swiper {
+    width: auto;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+
+  /* „Zobacz pełną specyfikację” na środku */
+  #projector_form .rnew-full-spec-link {
+    align-self: center;
+  }
+
+  /*
+   * Buybox (aside) zaraz pod boksem produktu, przed nawigacją sekcji i panelami.
+   * primary znika z układu (display: contents), więc jego dzieci i aside są elementami jednej siatki
+   * i kolejność ustawia order. DOM bez zmian — JS projektora dalej widzi swoją strukturę.
+   */
+  .rnew-projector__grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 24px;
+  }
+
+  .rnew-projector__primary {
+    display: contents;
+  }
+
+  .rnew-projector__grid > *,
+  .rnew-projector__primary > * {
+    min-width: 0;
+  }
+
+  .rnew-projector__primary > .rnew-projector__main { order: 1; }
+  .rnew-projector__grid > .rnew-projector__aside { order: 2; }
+  .rnew-projector__primary > :not(.rnew-projector__main) { order: 3; }
+
+  /* Buybox wyrównany z boksem produktu: 15px od krawędzi */
+  .rnew-projector__grid > .rnew-projector__aside {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  /* Parametry: etykieta 30% szerokości, min. 110px */
+  .rnew-projector__specs .traits__item {
+    grid-template-columns: max(110px, 30%) minmax(0, 1fr);
+  }
+
+  .rnew-projector__specs .traits__label {
+    width: auto;
+    max-width: none;
+  }
+
+  /* Pasek z ceną i koszykiem — zawsze przypięty do dołu ekranu */
+  .rnew-mbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: #fff;
+    border-top: 1px solid #e0e0e0;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+  }
+
+  .rnew-mbar.--off {
+    display: none;
+  }
+
+  .rnew-mbar__prices {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .rnew-mbar__price {
+    font-size: 26px;
+    line-height: 1.15;
+    font-weight: 600;
+    color: #161515;
+    white-space: nowrap;
+  }
+
+  /* Najniższa cena z 30 dni (omnibus) */
+  .rnew-mbar__lowest {
+    font-size: 12px;
+    line-height: 1.3;
+    font-weight: 400;
+    color: #767676;
+  }
+
+  .rnew-mbar__lowest[hidden] {
+    display: none;
+  }
+
+  .rnew-mbar__lowest-value {
+    white-space: nowrap;
+  }
+
+  .rnew-mbar .rnew-mbar__cart {
+    flex: 0 0 auto;
+    min-width: 0;
+    padding: 0 18px !important;
+  }
+
+  html.rnew-mbar-on body {
+    padding-bottom: var(--rnew-mbar-h, 90px);
+  }
+}
+
+/* Bardzo wąskie ekrany: przycisk paska bez ikony, żeby cena 26px się zmieściła */
+@media (max-width: 359px) {
+  .rnew-mbar .rnew-mbar__cart {
+    padding: 0 14px !important;
+  }
+
+  .rnew-mbar .rnew-mbar__cart span::before {
+    display: none;
+  }
+}
+
+/* Pasek mobilny poza ≤978 niewidoczny */
+@media (min-width: 979px) {
+  .rnew-mbar {
+    display: none !important;
+  }
+}
+
+/* =====================================================================
+   Poprawki Composer: uwagi klienta, docs/poprawki-composer/README.md
+   ===================================================================== */
+
+/* [K-04] Box ceny bez dopisków „/ szt.” (Cena nowego, Najniższa cena) i „brutto / 1szt.” pod ceną */
+.rnew-buybox__prices .rnew-buybox__maxprice .projector_prices__unit_sep,
+.rnew-buybox__prices .rnew-buybox__maxprice .projector_prices__unit,
+.rnew-buybox__prices .omnibus_price .projector_prices__unit_sep,
+.rnew-buybox__prices .omnibus_price .projector_prices__unit,
+.rnew-buybox__prices .projector_prices__info {
+  display: none !important;
+}
+
+/* [K-01] pkt 42: plakietki nad tytułem na karcie produktu jak na kafelkach (W-07):
+   zaokrąglone rogi, zwykłe litery, jasnoszare tło (było: różowe / ciemnoszare, WIELKIE LITERY, ostre rogi). */
+.rnew-projector__labels .label_icons .label {
+  background: #eff1f3 !important;
+  color: #333333 !important;
+  text-transform: none;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* [K-02] pkt 43: bez logo marki nad tytułem (w makiecie go nie ma) */
+.rnew-projector .product_name__sub.--firm,
+#projector_form .product_name__sub.--firm,
+.product_name__sub.--firm {
+  display: none !important;
+}
+
+/* [K-10] pkt 51: parametry obok zdjęcia, nazwa zawsze w 1 linii.
+   Kolumna nazw dopasowuje się do najdłuższej nazwy (subgrid), wcześniej sztywne 110 px łamało np. „Model procesora”.
+   Tylko PC/tablet; na mobile zostaje układ 30% / reszta. */
+@media (min-width: 979px) {
+  .rnew-projector__specs .traits__wrapper {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    -webkit-column-gap: 12px;
+    column-gap: 12px;
+    row-gap: 10px;
+  }
+  .rnew-projector__specs .traits__wrapper > * {
+    grid-column: 1 / -1;
+  }
+  .rnew-projector__specs .traits__wrapper > .traits__item {
+    grid-template-columns: subgrid;
+  }
+  .rnew-projector__specs .traits__wrapper .traits__label {
+    width: auto;
+    max-width: none;
+    white-space: nowrap;
+  }
+}
+
+/* [KM-04] pkt 75: powiększenie zdjęcia (okno galerii) mieści się w ekranie.
+   Siatka .gallery_modal__sliders miała kolumnę „auto”, którą slider rozpychał do 800 px (na telefonie 390 px),
+   więc prawa część zdjęcia była ucięta. Kolumna ograniczona do szerokości okna. */
+#galleryModal .gallery_modal__sliders {
+  grid-template-columns: minmax(0, 1fr);
+}
+#galleryModal .gallery_modal__sliders > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* [K-16] pkt 59: okno galerii (powiększenie zdjęcia na karcie produktu) jak w makiecie.
+   Bez licznika „1 / 8”, cienki pomarańczowy krzyżyk. Na PC: okno na szerokość strony, miniatury w kolumnie
+   po lewej w całości (aktualna z pomarańczową ramką), pod nimi strzałka w dół, strzałki zdjęć obok miniatur.
+   Okno to kopia sekcji zdjęć z karty, więc dostaje też klasę .rnew-projector__thumbs (poziomy pasek z karty). */
+.gallery_modal__counter {
+  display: none;
+}
+.gallery_modal__header {
+  grid-template-columns: minmax(0, 1fr);
+  padding-right: 30px;
+}
+.gallery_modal .modal__close::before,
+.gallery_modal .modal__close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 22px;
+  height: 1.5px;
+  background: #f65d2d;
+  font-family: inherit;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.gallery_modal .modal__close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.gallery_modal .modal__close:hover::before,
+.gallery_modal .modal__close:hover::after,
+.gallery_modal .modal__close:focus-visible::before,
+.gallery_modal .modal__close:focus-visible::after {
+  background: #d94a1d;
+}
+
+.gallery_modal #photos_nav .photos__figure.--nav {
+  box-sizing: border-box;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+.gallery_modal #photos_nav .photos__figure.--nav:hover {
+  border-color: #f9a88f;
+}
+.gallery_modal #photos_nav .photos__figure.--nav.swiper-slide-thumb-active {
+  border-color: #f65d2d;
+}
+.gallery_modal #photos_nav .photos__photo.--nav {
+  object-fit: contain !important;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 979px) {
+  .gallery_modal {
+    --rnew-gm-thumb: 90px;
+    --rnew-gm-gap: 40px;
+    --rnew-gm-pad: 40px;
+  }
+  .gallery_modal .modal__wrapper {
+    max-width: 1400px;
+    height: clamp(30vh, 90%, 800px);
+    padding: var(--rnew-gm-pad);
+  }
+  .gallery_modal .modal__close {
+    top: 22px;
+    right: 22px;
+  }
+  .gallery_modal__header {
+    padding-left: calc(var(--rnew-gm-thumb) + var(--rnew-gm-gap));
+    margin-bottom: 20px;
+    transform: none;
+  }
+  .gallery_modal__name {
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.6rem;
+  }
+  /* KM-04 zostawiał jedną kolumnę, przez co miniatury na PC miały 0 px szerokości */
+  #galleryModal .gallery_modal__sliders {
+    grid-template-columns: var(--rnew-gm-thumb) minmax(0, 1fr);
+    gap: 0 var(--rnew-gm-gap);
+    margin-left: 0;
+    min-height: 0;
+  }
+  #galleryModal .gallery_modal__sliders > #photos_nav {
+    min-width: var(--rnew-gm-thumb);
+  }
+  .gallery_modal #photos_nav.rnew-projector__thumbs {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px;
+    width: var(--rnew-gm-thumb) !important;
+    height: 100% !important;
+    max-height: 100%;
+    padding: 0 0 6px !important;
+    overflow: visible;
+  }
+  .gallery_modal #photos_nav_list {
+    flex: 0 1 auto;
+    width: 100% !important;
+    min-height: 0;
+    max-height: 100%;
+    padding: 1px 0;
+  }
+  /* Strzałki listy miniatur: w górę nad listą, w dół pod listą, tylko gdy da się przewinąć */
+  .gallery_modal #photos_nav > .swiper-button-prev,
+  .gallery_modal #photos_nav > .swiper-button-next {
+    position: static;
+    flex: 0 0 auto;
+    width: 100%;
+    height: 32px;
+    margin: 0;
+    border: 0;
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12);
+    color: #f65d2d;
+    transform: none;
+  }
+  .gallery_modal #photos_nav > .swiper-button-prev {
+    order: -1;
+  }
+  .gallery_modal #photos_nav > .swiper-button-prev::after,
+  .gallery_modal #photos_nav > .swiper-button-next::after {
+    content: none;
+  }
+  .gallery_modal #photos_nav > .swiper-button-prev i,
+  .gallery_modal #photos_nav > .swiper-button-next i {
+    display: inline-block;
+    transform: rotate(90deg);
+    font-size: 1.4rem;
+  }
+  .gallery_modal #photos_nav > .swiper-button-disabled,
+  .gallery_modal #photos_nav > .swiper-button-lock {
+    display: none !important;
+  }
+  .gallery_modal #photos_slider {
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .gallery_modal #photos_slider .swiper-wrapper,
+  .gallery_modal #photos_slider .photos__figure {
+    height: 100% !important;
+  }
+  /* Strzałki zdjęć przy krawędziach zdjęcia, nie na miniaturach */
+  .gallery_modal__wrapper > .galleryNavigation .swiper-button-prev {
+    left: calc(var(--rnew-gm-pad) + var(--rnew-gm-thumb) + var(--rnew-gm-gap));
+  }
+  .gallery_modal__wrapper > .galleryNavigation .swiper-button-next {
+    right: var(--rnew-gm-pad);
+  }
+}
+
+/* [K-17] pkt 60: okno z propozycją przedłużenia gwarancji po „Do koszyka” (karta produktu).
+   Treść i działanie w theme.js (productCard__extWarranty__*). Wygląd jak okna korzyści (.rnew-benefit-modal). */
+.rnew-ewarranty {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  background: rgba(22, 21, 21, 0.45);
+  overscroll-behavior: contain;
+}
+.rnew-ewarranty__dialog {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  max-height: min(90vh, 800px);
+  overflow: auto;
+  padding: 28px 32px 32px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(22, 21, 21, 0.18);
+  color: #161515;
+}
+.rnew-ewarranty__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #f6f7f8;
+  color: #555;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.rnew-ewarranty__close:hover,
+.rnew-ewarranty__close:focus-visible {
+  background: #252474;
+  color: #fff;
+}
+.rnew-ewarranty__title {
+  margin: 0 48px 20px 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #161515;
+}
+.rnew-ewarranty__box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 24px;
+  padding: 20px 24px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+.rnew-ewarranty__choices {
+  min-width: 0;
+  margin: 0;
+  padding: 0 24px 0 0;
+  border: 0;
+  border-right: 1px solid #e0e0e0;
+}
+.rnew-ewarranty__legend {
+  margin: 0 0 14px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.rnew-ewarranty__choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 10px;
+  padding: 12px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.rnew-ewarranty__choice:last-child {
+  margin-bottom: 0;
+}
+.rnew-ewarranty__choice:hover {
+  border-color: #f9a88f;
+}
+.rnew-ewarranty__choice:has(input:checked) {
+  border-color: #f65d2d;
+}
+.rnew-ewarranty__choice input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+.rnew-ewarranty__mark {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border: 1px solid #b5b5b5;
+  border-radius: 50%;
+  background: #fff;
+}
+.rnew-ewarranty__choice input:checked + .rnew-ewarranty__mark {
+  border: 6px solid #f65d2d;
+}
+.rnew-ewarranty__choice input:focus-visible + .rnew-ewarranty__mark {
+  outline: 2px solid #252474;
+  outline-offset: 2px;
+}
+.rnew-ewarranty__name {
+  flex: 1 1 auto;
+  font-weight: 600;
+}
+.rnew-ewarranty__price {
+  flex: 0 0 auto;
+  color: #555;
+  white-space: nowrap;
+}
+.rnew-ewarranty__benefits {
+  align-self: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rnew-ewarranty__benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.rnew-ewarranty__benefits li:last-child {
+  margin-bottom: 0;
+}
+.rnew-ewarranty__benefits svg {
+  flex: 0 0 18px;
+  margin-top: 2px;
+  color: #218c21;
+}
+.rnew-ewarranty__foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.rnew-ewarranty__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  height: 48px;
+  margin: 0;
+  padding: 0 32px;
+  border: 1px solid #f65d2d;
+  border-radius: 6px;
+  background: #f65d2d;
+  color: #161515;
+  font-family: var(--font-family, "Montserrat", sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.rnew-ewarranty__btn:hover,
+.rnew-ewarranty__btn:focus-visible {
+  border-color: #252474;
+  background: #252474;
+  color: #fff;
+}
+.rnew-ewarranty__btn.--no-thanks {
+  border-color: #d0d0d0;
+  background: #fff;
+  color: #161515;
+  font-weight: 500;
+}
+.rnew-ewarranty__btn.--no-thanks:hover,
+.rnew-ewarranty__btn.--no-thanks:focus-visible {
+  border-color: #252474;
+  background: #fff;
+  color: #252474;
+}
+@media (max-width: 756px) {
+  .rnew-ewarranty {
+    padding: 16px;
+  }
+  .rnew-ewarranty__dialog {
+    padding: 22px 18px 20px;
+  }
+  .rnew-ewarranty__title {
+    font-size: 19px;
+    margin-bottom: 16px;
+  }
+  .rnew-ewarranty__box {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 16px;
+  }
+  .rnew-ewarranty__choices {
+    padding: 0 0 18px;
+    border-right: 0;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  .rnew-ewarranty__foot {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .rnew-ewarranty__btn {
+    width: 100%;
+  }
+}
+
+/* [KM-03] pkt 74 (część CSS): zakładki Rekomendowanych akcesoriów przewijane palcem, bez szarego paska przewijania.
+   Przycisk „Wybieram” to osobna uwaga K-08 (pkt 49). */
+#rnew-sec-akcesoria .projector-hotspot-item {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+#rnew-sec-akcesoria .projector-hotspot-item::-webkit-scrollbar {
+  display: none;
+}
+/* [K-08] pkt 49 / [KM-03] pkt 74: Rekomendowane akcesoria, stały przycisk „Wybieram” z polem wyboru
+   (theme.js: productCard__accPick__*). Zaznaczone akcesoria dodają się do koszyka razem z produktem. */
+#projector-hotspots .product .rnew-acc-pick {
+  margin-top: auto;
+  padding-top: 15px;
+  width: 100%;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+
+.rnew-acc-pick__label {
+  position: relative;
+  display: block;
+  margin: 0;
+  cursor: pointer;
+}
+
+.rnew-acc-pick__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+}
+
+.rnew-acc-pick__ui {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid #F65D2D;
+  border-radius: 6px;
+  background: #F65D2D;
+  color: #161515;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  text-decoration: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.rnew-acc-pick__box {
+  position: relative;
+  -webkit-box-flex: 0;
+  -ms-flex: 0 0 20px;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #161515;
+  border-radius: 4px;
+  background: #fff;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease;
+}
+
+.rnew-acc-pick__box::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  width: 5px;
+  height: 10px;
+  border: solid #252474;
+  border-width: 0 2px 2px 0;
+  -webkit-transform: rotate(45deg);
+  transform: rotate(45deg);
+  opacity: 0;
+}
+
+.rnew-acc-pick__label:hover .rnew-acc-pick__ui,
+.rnew-acc-pick__ui.--link:hover,
+.rnew-acc-pick__input:checked + .rnew-acc-pick__ui {
+  border-color: #252474;
+  background: #252474;
+  color: #fff;
+}
+
+.rnew-acc-pick__label:hover .rnew-acc-pick__box,
+.rnew-acc-pick__input:checked + .rnew-acc-pick__ui .rnew-acc-pick__box {
+  border-color: #fff;
+}
+
+.rnew-acc-pick__input:checked + .rnew-acc-pick__ui .rnew-acc-pick__box::after {
+  opacity: 1;
+}
+
+.rnew-acc-pick__input:focus-visible + .rnew-acc-pick__ui {
+  outline: 2px solid #252474;
+  outline-offset: 2px;
+}
+
+/* Podsumowanie w buyboxie nad „Do koszyka” */
+.rnew-buybox > .rnew-buybox__acc {
+  -webkit-box-ordinal-group: 6;
+  -ms-flex-order: 5;
+  order: 5;
+}
+
+.rnew-buybox__acc {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: #F6F7F8;
+  font-size: 13px;
+  line-height: 18px;
+  color: #333;
+}
+
+.rnew-buybox__acc[hidden] {
+  display: none !important;
+}
+
+.rnew-buybox__acc-head {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #161515;
+}
+
+.rnew-buybox__acc-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rnew-buybox__acc-list li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.rnew-buybox__acc-list li::before {
+  content: none;
+}
+
+.rnew-buybox__acc-name {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.rnew-buybox__acc-price {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rnew-buybox__acc-remove {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #767676;
+  cursor: pointer;
+}
+
+.rnew-buybox__acc-remove:hover,
+.rnew-buybox__acc-remove:focus-visible {
+  background: #e6e8ea;
+  color: #161515;
+}
+
+.rnew-buybox__acc-sum {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #e6e8ea;
+  text-align: right;
+}
+
+.rnew-buybox__acc-sum strong {
+  color: #161515;
+}
+
+.rnew-buybox__acc-msg {
+  margin-top: 6px;
+  color: #c62828;
+  font-weight: 600;
+}
+
+#projector_button_basket.--rnew-loading,
+.rnew-mbar__cart.--rnew-loading {
+  opacity: 0.7;
+  pointer-events: none;
+  cursor: progress;
+}
+/* [K-11] pkt 52: listy wyboru na karcie produktu (theme.js: productCard__variantSelects__*).
+   Własne pole i lista nad natywnym selectem; f-dropdown Pulse ukryty, ale zostaje (klikamy jego pozycje).
+   Wersje produktu ukryte, gdy konfigurator ma parametr o tej samej nazwie (np. dwa razy „Dysk”). */
+#projector_variants_section.--rnew-dup {
+  display: none !important;
+}
+
+/* [pkt 142] grupa z kilkoma parametrami: ukryty pojedynczy parametr zdublowany z konfiguratorem (theme.js) */
+#projector_variants_section .projector_multiversions__item.--rnew-dup {
+  display: none !important;
+}
+
+.rnew-sel-host > .f-dropdown-toggle,
+.rnew-sel-host > .f-dropdown-menu,
+/* na mobile Pulse rozciąga przezroczysty select nad polem (systemowy wybór) — u nas lista własna */
+.rnew-sel-host > select {
+  display: none !important;
+}
+
+.rnew-sel {
+  position: relative;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.rnew-sel__field {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 50px;
+  padding: 0 14px;
+  border: 1px solid #CECECE;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rnew-sel__field:hover {
+  border-color: #F65D2D;
+}
+
+.rnew-sel.--open .rnew-sel__field {
+  border-color: #b8b8b8;
+  -webkit-box-shadow: 0 0 0 3px rgba(22, 21, 21, 0.05);
+  box-shadow: 0 0 0 3px rgba(22, 21, 21, 0.05);
+}
+
+.rnew-sel__toggle {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 5px;
+  -webkit-box-flex: 0;
+  -ms-flex: 0 1 auto;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 12px 0;
+  border: 0;
+  background: none;
+  color: #333;
+  font: inherit;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rnew-sel__toggle:focus {
+  outline: none;
+}
+
+.rnew-sel__field:has(.rnew-sel__toggle:focus-visible) {
+  outline: 2px solid #252474;
+  outline-offset: 2px;
+}
+
+.rnew-sel__label {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  color: #333;
+}
+
+.rnew-sel__value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 400;
+  color: #161515;
+}
+
+.rnew-sel__tipslot {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+
+.rnew-sel__tipslot:empty {
+  display: none;
+}
+
+.rnew-sel__chev {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  margin-left: auto;
+  padding-left: 8px;
+}
+
+/* Obracamy samą ikonę (bez odstępu kontenera), więc obrót jest wokół jej środka */
+.rnew-sel__chev svg {
+  display: block;
+  -webkit-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+  -webkit-transition: -webkit-transform 0.15s ease;
+  transition: transform 0.15s ease;
+}
+
+.rnew-sel.--open .rnew-sel__chev svg {
+  -webkit-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+
+.rnew-sel__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 40;
+  max-height: 320px;
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  border: 1px solid #e6e8ea;
+  border-radius: 4px;
+  background: #fff;
+  -webkit-box-shadow: 0 8px 24px rgba(22, 21, 21, 0.1);
+  box-shadow: 0 8px 24px rgba(22, 21, 21, 0.1);
+  list-style: none;
+}
+
+.rnew-sel__menu[hidden] {
+  display: none !important;
+}
+
+/* Bez separatorów między opcjami (także odziedziczonych ze stylów listy szablonu) */
+.rnew-sel__menu li,
+.rnew-sel__menu li + li,
+.rnew-sel__item {
+  margin: 0;
+  border: 0 !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+}
+
+.rnew-sel__menu li {
+  padding: 0;
+}
+
+.rnew-sel__menu li::before {
+  content: none;
+}
+
+.rnew-sel__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+  padding: 12px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #333;
+  font: inherit;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rnew-sel__item:hover,
+.rnew-sel__item:focus-visible {
+  outline: none;
+  background: #F6F7F8;
+}
+
+.rnew-sel__item[disabled] {
+  color: #b8b8b8;
+  cursor: not-allowed;
+}
+
+.rnew-sel__name {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.rnew-sel__price {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  color: #767676;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.rnew-sel__item.--selected {
+  background: #F6F7F8;
+  color: #F65D2D;
+  font-weight: 400;
+}
+
+.rnew-sel__check {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  color: #F65D2D;
+}
+
+/* [K-03] pkt 44: podpis pod zdjęciem głównym „Przykładowe zdjęcie sztuki” z ikoną aparatu (wstawia theme.js, productCard__photoInfo__init).
+   Wiersz parametru „Realne zdjęcie” w specyfikacji obok zdjęcia ukryty. */
+.rnew-photo-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 6px;
+  margin: -6px 0 -4px; /* galeria ma gap 16px */
+  font-size: 14px;
+  line-height: 20px;
+  color: #767676;
+  cursor: default;
+}
+.rnew-photo-info svg {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+.rnew-projector__specs .traits__item.--rnew-moved-to-photo {
+  display: none !important;
+}
+/* Kolejność w galerii niezależna od DOM (skrypt galerii przestawia miniatury): zdjęcie, podpis, miniatury.
+   #projector_photos ma flex column-reverse (wymuszone), więc najwyższy order jest na górze. */
+#projector_photos:has(> .rnew-photo-info) > #photos_slider { -webkit-box-ordinal-group: 4; -ms-flex-order: 3; order: 3; }
+#projector_photos:has(> .rnew-photo-info) > .rnew-photo-info { -webkit-box-ordinal-group: 3; -ms-flex-order: 2; order: 2; }
+#projector_photos:has(> .rnew-photo-info) > #photos_nav { -webkit-box-ordinal-group: 2; -ms-flex-order: 1; order: 1; }
+
+/* [K-05] pkt 46: boks ceny, „Najniższa cena z ostatnich 30 dni przed obniżką: x zł (-x%)”.
+   Etykietę zmienia theme.js (productCard__omnibusLabel__init), procent liczy Pulse; tu pokazujemy go w nawiasie (0% ukryte). */
+.rnew-buybox__prices .omnibus_price .projector_prices__percent {
+  display: inline !important;
+  margin-left: 4px;
+  color: inherit;
+  font: inherit;
+}
+.rnew-buybox__prices .omnibus_price .projector_prices__percent::before {
+  content: "(";
+}
+.rnew-buybox__prices .omnibus_price .projector_prices__percent::after {
+  content: ")";
+}
+.rnew-buybox__prices .omnibus_price .projector_prices__percent.--zero {
+  display: none !important;
+}
+/* [K-05] pkt 46 (uzupełnienie): linia z najniższą ceną tej samej szerokości co kolumna z ceną (.projector_prices__price_wrapper),
+   czyli bez miejsca na kółko z rabatem (54 px + odstęp 12 px). Gdy kółka nie ma (hidden), linia ma pełną szerokość. */
+.rnew-buybox__prices:has(.rnew-buybox__discount:not([hidden])) .omnibus_price {
+  max-width: calc(100% - 66px);
+}
+
+/* [K-09] pkt 50: licznik „Do końca promocji” jak licznik „Kolejna gorąca sztuka” z makiety mobile:
+   jedno szare pole, tytuł na środku, duże cyfry, podpis pod spodem, pionowe kreski między grupami.
+   Pozycja: nad sekcją z ilością i „Do koszyka” (buybox to kolumna flex, kolejność przez order). */
+.rnew-buybox > .rnew-buybox__actions { -webkit-box-ordinal-group: 2; -ms-flex-order: 1; order: 1; }
+.rnew-buybox > .rnew-buybox__prices { -webkit-box-ordinal-group: 3; -ms-flex-order: 2; order: 2; }
+.rnew-buybox > .rnew-buybox__info { -webkit-box-ordinal-group: 4; -ms-flex-order: 3; order: 3; }
+.rnew-buybox > .rnew-buybox__cdt,
+.rnew-buybox > #CDT { -webkit-box-ordinal-group: 5; -ms-flex-order: 4; order: 4; }
+.rnew-buybox > .rnew-buybox__buy { -webkit-box-ordinal-group: 6; -ms-flex-order: 5; order: 5; }
+.rnew-buybox > .rnew-buybox__stock { -webkit-box-ordinal-group: 7; -ms-flex-order: 6; order: 6; }
+.rnew-buybox > #projector_tell_availability_section { -webkit-box-ordinal-group: 8; -ms-flex-order: 7; order: 7; }
+
+.rnew-buybox #CDT,
+.rnew-buybox .CDT-uniw,
+.rnew-buybox .rnew-buybox__cdt {
+  gap: 6px;
+  margin: 20px 0 0 !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-radius: 6px;
+  background: #f5f5f5 !important;
+}
+.rnew-buybox:has(> .rnew-buybox__cdt:has(*)) > .rnew-buybox__buy {
+  padding-top: 16px !important;
+}
+/* Uwagi 26.11.2026: licznik „Do końca promocji” Pulse wypełnia tylko przy promocji z datą końca. Bez niej #CDT jest pusty,
+   a nasze tło i odstępy robiły z niego pusty szary pasek. Pusty chowamy; gdy Pulse go wypełni, :has(*) pokaże go sam. */
+.rnew-buybox #CDT:not(:has(*)),
+.rnew-buybox .CDT-uniw:not(:has(*)),
+.rnew-buybox .rnew-buybox__cdt:not(:has(*)) {
+  display: none !important;
+}
+.rnew-buybox #CDT .projector_label,
+.rnew-buybox .rnew-buybox__cdt .projector_label,
+.rnew-buybox #CDT > label,
+.rnew-buybox .rnew-buybox__cdt > label {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #333333;
+  text-align: center;
+}
+.rnew-buybox #CDT > div,
+.rnew-buybox .rnew-buybox__cdt > div {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  gap: 0;
+}
+.rnew-buybox #CDT .number-wrapper,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper {
+  -webkit-box-flex: 0;
+  -ms-flex: 0 0 auto;
+  flex: 0 0 auto;
+  gap: 0;
+  min-width: 56px;
+  padding: 0 12px !important;
+}
+.rnew-buybox #CDT .number-wrapper + .number-wrapper,
+.rnew-buybox .rnew-buybox__cdt .number-wrapper + .number-wrapper {
+  border-left: 1px solid #d6d6d6 !important;
+}
+.rnew-buybox #CDT .number,
+.rnew-buybox .rnew-buybox__cdt .number {
+  height: auto !important;
+  min-height: 0 !important;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 33px;
+  letter-spacing: 0;
+}
+.rnew-buybox #CDT .caption,
+.rnew-buybox .rnew-buybox__cdt .caption {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #767676;
+}
+
+/* [K-13] pkt 54: „Po zakupie otrzymasz x pkt.” (dwukropek usuwa theme.js), odstęp przed liczbą */
+#projector_points_recive .projector_points_recive__text {
+  margin-right: 0.3em;
+}
+
+/* [KM-01] pkt 72: dolny pasek z ceną chowa się, gdy na ekranie jest sekcja „Do koszyka” z boksu ceny (klasę --inview nadaje theme.js) */
+.rnew-mbar {
+  -webkit-transition: -webkit-transform 0.2s ease;
+  transition: transform 0.2s ease;
+}
+.rnew-mbar.--inview {
+  -webkit-transform: translateY(110%);
+  transform: translateY(110%);
+  pointer-events: none;
+}
