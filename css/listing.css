@@ -2295,7 +2295,8 @@ html .search_description .rnew-desc.rnew-desc > ol {
    ===================================================================== */
 /* Po zbudowaniu kart listingu (theme.js: rnewSearchListAsListing) widok szablonu jest zbędny.
    Reguły niżej zostają jako zapas, gdyby konwersja się nie wykonała. */
-form.search_list.rnew-search-list--converted {
+form.search_list.rnew-search-list--converted,
+html.rnew-search-pending form.search_list {
   display: none !important;
 }
 
