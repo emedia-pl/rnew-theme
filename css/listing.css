@@ -510,6 +510,10 @@
   padding: 0;
   list-style: none;
 }
+/* Pulse daje #search .product__traits.--gfx .trait { max-width: 50% } — cecha zajmuje tyle miejsca, ile potrzebuje */
+#search .product .product__traits.--gfx .trait {
+  max-width: none;
+}
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__col.--media > .product__traits.--gfx a.trait__gfx.--text {
   display: inline-flex;
   align-items: center;
