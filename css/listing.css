@@ -639,12 +639,17 @@
   color: #767676;
 }
 .product.--add-to-basket-plugin[data-list-layout="true"] .rnew-product-code__value {
-  color: #333333;
+  color: #767676;
   font-weight: 500;
   -webkit-user-select: all;
   user-select: all;
   cursor: text;
   pointer-events: auto;
+}
+/* 03.12.2026: wartość symbolu szara rgb(118, 118, 118), bez zmiany koloru po najechaniu (wygrywa z .trait__value--accent i :hover) */
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait.--rnew-code .trait__value,
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait.--rnew-code .trait__value:hover {
+  color: #767676 !important;
 }
 @media (max-width: 991px) {
   .product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code {
