@@ -297,6 +297,36 @@
 .rnew-projector__specs .traits__item.rnew-hide-promo-emblem-param {
   display: none !important;
 }
+/* Emblematy promocji na karcie produktu: pod tytułem i oceną, grafiki obok siebie (jak na listingu) */
+#projector_productname .product__promo-emblems {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  max-width: 100%;
+}
+#projector_productname .product__promo-emblem {
+  display: block;
+  line-height: 0;
+  max-width: 195px;
+  border-radius: 4px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: opacity .15s ease;
+}
+#projector_productname .product__promo-emblem:hover,
+#projector_productname .product__promo-emblem:focus-visible {
+  opacity: .88;
+  outline: none;
+}
+#projector_productname .product__promo-emblem img {
+  display: block;
+  width: auto;
+  max-width: 195px;
+  max-height: 48px;
+  height: auto;
+}
 
 /* --- Dialogi (zarządzaj / udostępnij / przenieś) --- */
 .sl_dialog .sl_dialog__wrapper,
