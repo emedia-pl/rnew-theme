@@ -663,14 +663,21 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) {
   margin: 10px 0 40px 0 !important;
 }
+/* pkt 156: cechy w dwóch niezależnych kolumnach (najpierw w dół lewej, potem prawej), a nie w siatce:
+   wartość na 2 linie nie zostawia dziury w sąsiedniej kolumnie. Dwie kolumny od ok. 500px szerokości listy, węższa: jedna. */
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: block;
+  column-count: 2;
+  column-width: 240px; /* węższa lista (karta 992–1100px): jedna kolumna, żeby wartości się nie łamały */
   column-gap: 24px;
-  row-gap: 0;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul > li {
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
 }
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait {
   display: grid !important;
@@ -1118,6 +1125,8 @@
     padding-right: 12px;
   }
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul {
+    display: grid;
+    column-count: auto;
     grid-template-columns: max-content minmax(0, 1fr);
     column-gap: 8px;
     row-gap: 2px;
@@ -1230,7 +1239,7 @@
 /* Cechy w jednej kolumnie, gdy środkowa kolumna jest wąska */
 @container rnew-card-info (max-width: 519px) {
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul {
-    grid-template-columns: 1fr;
+    column-count: 1;
   }
 }
 @media (min-width: 992px) {
@@ -1306,7 +1315,7 @@
       padding-right: 16px;
     }
     .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul {
-      grid-template-columns: 1fr 1fr;
+      column-count: 2;
     }
     /* Blok dostępność | cena oddzielony linią od cech */
     .product.--add-to-basket-plugin[data-list-layout="true"] .product__stock,
