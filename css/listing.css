@@ -449,6 +449,26 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__promo-emblem {
   pointer-events: auto;
 }
+/* pkt 154 + 155: na komputerze (mysz) bez nakładki-linku na cały kafel: tekst da się zaznaczyć i skopiować,
+   miniatura ma zwykłe menu obrazka (Kopiuj obraz). Do produktu prowadzą nazwa i zdjęcie.
+   Telefony i tablety dotykowe: cały kafel klikalny jak dotąd. */
+@media (hover: hover) and (pointer: fine) {
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__card-link {
+    display: none;
+  }
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__col {
+    pointer-events: auto;
+  }
+  .product.--add-to-basket-plugin[data-list-layout="true"][data-rnew-card-link="true"] {
+    cursor: auto;
+  }
+  /* Nazwa i wartości cech to linki: bez przeciągania linku, żeby przeciągnięcie myszą zaznaczało tekst
+     (Firefox: draggable="false" z theme.js productTile__listingCardLink__init) */
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__name,
+  .product.--add-to-basket-plugin[data-list-layout="true"] a.trait__value {
+    -webkit-user-drag: none;
+  }
+}
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__col.--media {
   position: relative;
   width: 235px;
