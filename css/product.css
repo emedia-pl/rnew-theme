@@ -293,7 +293,8 @@
   border-radius: 6px;
 }
 /* Emblemat promocji ukryty na karcie produktu (natywny sownik/parametr) */
-.rnew-hide-promo-emblem-param {
+.rnew-hide-promo-emblem-param,
+.rnew-projector__specs .traits__item.rnew-hide-promo-emblem-param {
   display: none !important;
 }
 
