@@ -628,7 +628,7 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] h3 {
   margin: 0;
 }
-/* Listing: „Symbol” (kod towaru) pod nazwą, z GraphQL (theme.js listing__productCode__init).
+/* Listing: „Symbol” (kod towaru) jako ostatni wiersz cech, z GraphQL (theme.js listing__productCode__init).
    Klik zaznacza cały symbol (do Ctrl+C) i nie otwiera produktu. */
 .product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code {
   display: block;
@@ -638,7 +638,7 @@
   line-height: 21px;
   color: #767676;
 }
-.product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code__value {
+.product.--add-to-basket-plugin[data-list-layout="true"] .rnew-product-code__value {
   color: #333333;
   font-weight: 500;
   -webkit-user-select: all;
@@ -1125,7 +1125,7 @@
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait {
     display: contents !important;
   }
-  .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) li:nth-child(n+7) {
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) li:nth-child(n+7):not(.--rnew-code) {
     display: none !important;
   }
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait__name,
