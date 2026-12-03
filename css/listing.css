@@ -608,6 +608,30 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] h3 {
   margin: 0;
 }
+/* Listing: „Symbol” (kod towaru) pod nazwą, z GraphQL (theme.js listing__productCode__init).
+   Klik zaznacza cały symbol (do Ctrl+C) i nie otwiera produktu. */
+.product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #767676;
+}
+.product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code__value {
+  color: #333333;
+  font-weight: 500;
+  -webkit-user-select: all;
+  user-select: all;
+  cursor: text;
+  pointer-events: auto;
+}
+@media (max-width: 991px) {
+  .product.--add-to-basket-plugin[data-list-layout="true"] h3 .rnew-product-code {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__notes {
   display: flex;
   align-items: center;
