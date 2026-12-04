@@ -2674,7 +2674,10 @@ footer #footer_links {
     background-color: #cecece;
 }
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item:has(.navbar-subsubnav) > *:first-child,
-#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item > span.nav-link {
+#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item > span.nav-link,
+/* [W-16] pkt 162: węzeł 2. poziomu bez podkategorii (li.nav-item.empty > a, np. „Workstation / Stacje robocze”)
+   nie łapał się na nagłówek i miał styl Pulse: 14 px / 400 i padding 10px z boków */
+#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item.empty > a.nav-link.--l2 {
     padding: 0 0 5px;
     text-transform: none; /* [W-15] pkt 159: nazwy jak w panelu (było lowercase + wielka pierwsza litera) */
     display: block;
@@ -2682,6 +2685,10 @@ footer #footer_links {
     font-size: 16px;
     line-height: 24px;
     color: #161515;
+}
+/* [W-16] pkt 162: odstęp pod grupą daje lista podkategorii (padding-bottom 10px); węzeł bez listy dostaje go sam */
+#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item.empty:has(> a.nav-link.--l2) {
+    padding-bottom: 10px;
 }
 /* [W-15] pkt 159: Pulse (header .navbar-subnav .nav-link) daje uppercase, np. linkom 2. poziomu bez podmenu */
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-link {
