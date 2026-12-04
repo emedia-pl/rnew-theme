@@ -1901,6 +1901,45 @@ aside .filters__toggler .btn span {
 #Filters .filters__content.--gfx-name .f-label[aria-label="Zadowalający"] .--name > span {
   background: #FFDCA6;
 }
+/* [L-21] pkt 167: dymek z opisem klasy w filtrze „Stan produktu”, jak na kaflu (treść z theme.js, data-rnew-tip). */
+#Filters .filters__content.--gfx-name .--name > span.rnew-filter-tip {
+  position: relative;
+  overflow: visible;
+}
+#Filters .filters__content.--gfx-name .--name > span.rnew-filter-tip::after {
+  content: attr(data-rnew-tip);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  z-index: 30;
+  width: max-content;
+  max-width: min(320px, 70vw);
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #EFF1F3;
+  background: #ffffff;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  white-space: normal;
+  text-align: left;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+}
+#Filters .filters__content.--gfx-name .f-label[aria-label="Nowy"] .--name > span.rnew-filter-tip::after { border-color: #C9DEF6; }
+#Filters .filters__content.--gfx-name .f-label[aria-label="Jak nowy"] .--name > span.rnew-filter-tip::after { border-color: #B3E8F2; }
+#Filters .filters__content.--gfx-name .f-label[aria-label="Doskonały"] .--name > span.rnew-filter-tip::after { border-color: #9BEFD2; }
+#Filters .filters__content.--gfx-name .f-label[aria-label="Bardzo dobry"] .--name > span.rnew-filter-tip::after { border-color: #A8F0A8; }
+#Filters .filters__content.--gfx-name .f-label[aria-label="Dobry"] .--name > span.rnew-filter-tip::after { border-color: #FFEFAB; }
+#Filters .filters__content.--gfx-name .f-label[aria-label="Zadowalający"] .--name > span.rnew-filter-tip::after { border-color: #FFDCA6; }
+#Filters .filters__content.--gfx-name .--name > span.rnew-filter-tip:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
 
 .search_page .cms-benefits__wrapper {
 	gap: 2px;
