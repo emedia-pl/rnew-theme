@@ -1074,6 +1074,13 @@ body.projector_page #content.col-12,
   display: none !important;
 }
 
+/* [K-22] pkt 160: pusta belka pod zdjęciami. Nasz JS opakowuje widżet porównania Pulse (#menu_compare_product)
+   w biały panel, a sam widżet to pasek przyklejony do dołu ekranu (position: fixed) albo jest ukryty (pusta lista),
+   więc panel był zawsze pusty (48 px). display: contents usuwa panel z układu, a pasek porównania działa dalej. */
+.rnew-projector__panel:has(> #menu_compare_product):not(:has(> :not(#menu_compare_product, script, style, template))) {
+  display: contents !important;
+}
+
 /* Panele z ostatnio oglądanymi / marką — zawsze widoczne (inaczej Pulsar nie odpala lazy AJAX) */
 .rnew-projector__panel:has(> #products_associated_zone1),
 .rnew-projector__panel:has(> #products_associated_zone3),
