@@ -1345,6 +1345,38 @@ body.projector_page #content.col-12,
   line-height: 1.75 !important;
 }
 
+/* Nagłówki w treści opisu: platforma (.cm h1–h6 w em, np. h4 = 2.17em ≈ 35 px) i styl z CMS
+   (div.CECHY-PRODUKTU h1–h3: 24 px !important) psuły hierarchię. Jedna skala: h1 największy,
+   każdy kolejny mniejszy, h1 opisu nie większy niż tytuł panelu „Opis” (24 px). */
+.rnew-desc #projector_longdescription h1,
+.rnew-desc #projector_longdescription h2,
+.rnew-desc #projector_longdescription h3,
+.rnew-desc #projector_longdescription h4,
+.rnew-desc #projector_longdescription h5,
+.rnew-desc #projector_longdescription h6 {
+  line-height: 1.3 !important;
+}
+
+.rnew-desc #projector_longdescription h1 { font-size: 24px !important; }
+.rnew-desc #projector_longdescription h2 { font-size: 22px !important; }
+.rnew-desc #projector_longdescription h3 { font-size: 20px !important; }
+.rnew-desc #projector_longdescription h4 { font-size: 18px !important; }
+.rnew-desc #projector_longdescription h5 { font-size: 16px !important; }
+.rnew-desc #projector_longdescription h6 { font-size: 15px !important; }
+
+@media (max-width: 767px) {
+  .rnew-desc #projector_longdescription h1 { font-size: 21px !important; }
+  .rnew-desc #projector_longdescription h2 { font-size: 20px !important; }
+  .rnew-desc #projector_longdescription h3 { font-size: 18px !important; }
+  .rnew-desc #projector_longdescription h4 { font-size: 17px !important; }
+}
+
+/* Podpis pod zdjęciem w bloku CMS (h5) zostaje mały */
+.rnew-desc #projector_longdescription .projector_cms__image h5 {
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+}
+
 .rnew-desc .CECHY-PRODUKTU > p:has(.lite-youtube-wrapper),
 .rnew-desc .CECHY-PRODUKTU > .lite-youtube-wrapper {
   margin-bottom: 28px;
