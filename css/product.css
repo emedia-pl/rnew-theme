@@ -1336,6 +1336,15 @@ body.projector_page #content.col-12,
   margin: 0;
 }
 
+/* [K-24] pkt 164: większy tekst opisu. Styl z panelu (div.CECHY-PRODUKTU p, ul: 13px !important, interlinia 2)
+   zastępujemy płynnym 15 px (telefon) → 16 px (od ok. 1000 px), interlinia 1.75. Nagłówki bloków bez zmian. */
+.rnew-desc #projector_longdescription,
+.rnew-desc div.CECHY-PRODUKTU p,
+.rnew-desc div.CECHY-PRODUKTU ul {
+  font-size: clamp(15px, 14px + 0.2vw, 16px) !important;
+  line-height: 1.75 !important;
+}
+
 .rnew-desc .CECHY-PRODUKTU > p:has(.lite-youtube-wrapper),
 .rnew-desc .CECHY-PRODUKTU > .lite-youtube-wrapper {
   margin-bottom: 28px;

@@ -14,9 +14,8 @@
     max-width: 75%;
 }
 
-.product .label_icons .label.--new {
-	color: var(--color-label-new, #ffffff) !important;
-}
+/* [L-20] pkt 163: usunięta reguła .label.--new { color: var(--color-label-new, #fff) !important }.
+   Ładowała się po W-07 (common.css) i dawała biały tekst na szarym tle. */
 /* ===== Listing: ukad listy (1 produkt w rzdzie) ===== */
 /* Ukryj surowy kafelek Pulse, zanim JS przebuduje DOM (zapobiega FOUC / wielkim zdjciom) */
 #search {
