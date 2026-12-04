@@ -2709,8 +2709,9 @@ footer #footer_links {
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item a:hover {
     color: #f65d2d !important;
 }
-/* [W-17] pkt 169: układ „murowany” grup w podmenu (theme.js: helpers__menuMegaHeight__init → masonry).
-   Pomiar przy align-items:start (naturalna wysokość grupy), potem wiersze po 1 px i grid-row-end: span <wysokość> w JS. */
+/* [W-17] pkt 169: układ kolumnowy grup w podmenu (theme.js: helpers__menuMegaHeight__init → masonry).
+   Grupy z góry na dół, kolumny o możliwie równej wysokości. Pomiar przy align-items:start, potem wiersze po 1 px;
+   kolumnę i wiersz każdej grupy ustawia JS. */
 @media (min-width: 979px) {
     #menu_categories #menu_navbar > ul > li .navbar-subnav.rnew-masonry-measure,
     #menu_categories #menu_navbar > ul > li .navbar-subnav.rnew-masonry {
