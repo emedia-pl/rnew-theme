@@ -6482,3 +6482,14 @@ body.rnew-modal-lock {
   transform: translateY(110%);
   pointer-events: none;
 }
+/* [KM-05] pkt 170: pasek „Dodane do porównania” (#menu_compare_product, fixed bottom:0, z-index 99) był przykryty
+   przez dolny pasek z ceną (z-index 1000). Gdy pasek z ceną jest widoczny, porównanie stoi tuż nad nim. */
+@media (max-width: 978px) {
+  #menu_compare_product.compare {
+    -webkit-transition: bottom 0.2s ease;
+    transition: bottom 0.2s ease;
+  }
+  html.rnew-mbar-on body:has(> .rnew-mbar:not(.--inview):not(.--off)) #menu_compare_product.compare {
+    bottom: var(--rnew-mbar-h, 90px);
+  }
+}

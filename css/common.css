@@ -2709,6 +2709,19 @@ footer #footer_links {
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item a:hover {
     color: #f65d2d !important;
 }
+/* [W-17] pkt 169: układ „murowany” grup w podmenu (theme.js: helpers__menuMegaHeight__init → masonry).
+   Pomiar przy align-items:start (naturalna wysokość grupy), potem wiersze po 1 px i grid-row-end: span <wysokość> w JS. */
+@media (min-width: 979px) {
+    #menu_categories #menu_navbar > ul > li .navbar-subnav.rnew-masonry-measure,
+    #menu_categories #menu_navbar > ul > li .navbar-subnav.rnew-masonry {
+        align-items: start;
+    }
+    #menu_categories #menu_navbar > ul > li .navbar-subnav.rnew-masonry {
+        grid-auto-rows: 1px;
+        grid-template-rows: none;
+        row-gap: 0;
+    }
+}
 /* Kafelki graficzne (np. % Promocje): wszystkie L2 siedzą w jednym .nav-merge — rozkładamy je w siatkę na całą szerokość */
 @media (min-width: 979px) {
     #menu_categories #menu_navbar > ul > li .navbar-subnav > .nav-merge:has(.nav-gfx) {
