@@ -2676,16 +2676,16 @@ footer #footer_links {
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item:has(.navbar-subsubnav) > *:first-child,
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item > span.nav-link {
     padding: 0 0 5px;
-    text-transform: lowercase;
+    text-transform: none; /* [W-15] pkt 159: nazwy jak w panelu (było lowercase + wielka pierwsza litera) */
     display: block;
     font-weight: 700;
     font-size: 16px;
     line-height: 24px;
     color: #161515;
 }
-#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item:has(.navbar-subsubnav) > *:first-child::first-letter,
-#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item > span.nav-link::first-letter {
-    text-transform: uppercase;
+/* [W-15] pkt 159: Pulse (header .navbar-subnav .nav-link) daje uppercase, np. linkom 2. poziomu bez podmenu */
+#menu_categories #menu_navbar > ul > li .navbar-subnav .nav-link {
+    text-transform: none;
 }
 #menu_categories #menu_navbar > ul > li .navbar-subnav .nav-item .navbar-subsubnav a.nav-link {
     font-weight: 500;
@@ -2790,15 +2790,12 @@ footer #footer_links {
 }
 #menu_categories #menu_navbar > ul > li > .products .custom-section-title {
     padding: 0 0 5px;
-    text-transform: lowercase;
+    text-transform: none; /* [W-15] pkt 159 */
     display: block;
     font-weight: 700;
     font-size: 16px;
     line-height: 24px;
     color: #161515;
-}
-#menu_categories #menu_navbar > ul > li > .products .custom-section-title::first-letter {
-    text-transform: uppercase;
 }
 #menu_categories #menu_navbar > ul > li > .products .product {
     min-width: 0;
