@@ -1046,6 +1046,11 @@
     position: relative;
     z-index: 2;
   }
+  /* Pulse: #search .product__compare_item { z-index: 1 } wygrywa selektorem z regułą wyżej,
+     przez co „Porównaj” leżało pod linkiem kafla i stuknięcie otwierało produkt */
+  #search .product.--add-to-basket-plugin[data-list-layout="true"] .product__compare-link {
+    z-index: 2;
+  }
   /* Etykiety (Promocja / Okazja) nad nazwą zamiast na zdjęciu */
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__icon .label_icons {
     display: none !important;
