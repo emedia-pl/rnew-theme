@@ -6527,10 +6527,11 @@ body.rnew-modal-lock {
 }
 
 /* [K-26] pkt 171: produkt bez ceny (0,00 zł) — bez „Do koszyka” (theme.js: productCard__zeroPrice__*).
-   JS wyłącza przycisk i dodaje html.rnew-zero-price; chowamy przycisk, ilość i pasek na mobile, w ich miejscu komunikat. */
-html.rnew-zero-price .rnew-buybox #projector_button_basket,
-html.rnew-zero-price .rnew-buybox .rnew-buybox__qty,
-html.rnew-zero-price .rnew-buybox .projector_buy__number_wrapper,
+   JS wyłącza przycisk i dodaje html.rnew-zero-price już w trakcie wczytywania strony (zanim powstanie .rnew-buybox,
+   dlatego selektory bez .rnew-buybox); chowamy przycisk, ilość i pasek na mobile, w ich miejscu komunikat. */
+html.rnew-zero-price #projector_button_basket,
+html.rnew-zero-price .rnew-buybox__qty,
+html.rnew-zero-price #projector_form .projector_buy__number_wrapper,
 html.rnew-zero-price .rnew-mbar {
   display: none !important;
 }
