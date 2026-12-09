@@ -6547,3 +6547,10 @@ html.rnew-zero-price .rnew-mbar {
   line-height: 20px;
   text-align: center;
 }
+
+/* [pkt 173] Konfigurator: pole pamięci / dysku zablokowane dodatkiem „Konfigurator sprzętu v2.0” (panel, ID 96).
+   Klasę --rnew-locked nadaje theme.js (productCard__configLock__init); wartość ustawiona na domyślną. */
+#projector_form .configurator__item.--rnew-locked,
+#projector_configurator .configurator__item.--rnew-locked {
+  display: none !important;
+}
