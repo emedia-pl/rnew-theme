@@ -810,6 +810,31 @@
     white-space: normal !important;
     text-align: center;
   }
+  /* Pulse: .item_width { min-width: 190px }, przez co treść wychodziła poza kolumnę 172–180 px */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr > td .item_width {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  /* Karta produktu w wąskiej kolumnie: mniejsze zdjęcie (ramka 200 → 120 px), nazwa 13 px, cena 18 px */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page a.product-icon {
+    height: 120px;
+    min-height: 0;
+    padding: 8px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page a.product-icon img {
+    max-height: 104px;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page a.product-name {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page .product_prices .price {
+    font-size: 18px;
+    line-height: 24px;
+  }
   /* Strzałki przewijania: na wysokości zdjęć */
   #product_compare_list_wrapper.rnew-compare-m .navigation {
     top: 120px;
