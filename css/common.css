@@ -3181,6 +3181,52 @@ header #menu_categories3 #menu_navbar3 > ul > li:first-child {
   border-color: #D14512 !important;
   color: #fff !important;
 }
+/* pkt 170 (cd.): pasek porównania na telefonie. Etykieta, miniatury i przyciski stały w jednym rzędzie:
+   miniatury zawijały się w kolumnę poza ekranem (pasek ok. 320 px wysokości), przyciski były ucięte.
+   Na telefonie: miniatury w jednym przewijanym rzędzie, pod nimi przyciski na całą szerokość.
+   Etykieta ukryta (jak w Pulse, liczba produktów jest w przycisku „Porównaj produkty (x)”). */
+@media (max-width: 767px) {
+  #menu_compare_product.compare {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 16px 12px !important;
+    border-radius: 12px 12px 0 0;
+  }
+  #menu_compare_product.compare .compare__label {
+    display: none !important;
+  }
+  #menu_compare_product.compare .compare__sub {
+    flex: 1 1 100%;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-box-ordinal-group: 1;
+    -ms-flex-order: 0;
+    order: 0; /* Pulse daje order: 1, przez co miniatury lądowały pod przyciskami */
+    padding: 6px 6px 0 0;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  #menu_compare_product.compare .compare__sub::-webkit-scrollbar {
+    display: none;
+  }
+  #menu_compare_product.compare .compare__item {
+    flex: 0 0 40px;
+  }
+  #menu_compare_product.compare .compare__buttons {
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  #menu_compare_product.compare .compare__button {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 4px; /* spacja przed „(x)” ginie między elementami flex */
+  }
+}
 
 @media (min-width: 979px) {
 
