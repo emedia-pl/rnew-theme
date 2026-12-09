@@ -695,6 +695,133 @@
   pointer-events: none;
 }
 
+/* pkt 170 (cd.): strona porównania na telefonie. Boczna kolumna z nazwami cech (nakładka 280 px) zajmowała
+   prawie cały ekran. Na telefonie (theme.js comparePage__stickyScroll__init → .rnew-compare-m i zmienne
+   --rnew-cmp-cols / --rnew-cmp-view): nakładka ukryta, każdy wiersz to siatka. Nazwa cechy jest szarym
+   paskiem na całą szerokość nad wartościami i stoi w miejscu przy przewijaniu w bok, produkty po 2 na ekran. */
+@media (max-width: 767px) {
+  #product_compare_list_wrapper.rnew-compare-m .rnew-compare-sticky-col {
+    display: none !important;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page {
+    padding-left: 0 !important;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tbody {
+    display: block;
+    width: -webkit-max-content;
+    width: max-content;
+    min-width: 100%;
+    overflow: visible !important; /* overflow: hidden na tabeli wyłącza sticky nazw cech */
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tr {
+    display: grid;
+    grid-template-columns: var(--rnew-cmp-cols);
+  }
+  /* Komórki produktów: szerokość daje kolumna siatki, nie reguły z komputera (240–280 px, zwinięta 84 px) */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tr > td,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > td.cmp_product,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > td.cmp_product.hideCol,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tbody tr:not(.cmp_product) > td.hideCol {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: auto !important; /* Pulse: td.cmp_product { height: 320px } w tabeli działa jak minimum, w siatce ucinał kartę */
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tbody tr:not(.cmp_product) > td {
+    padding: 10px 12px;
+    font-size: 13px;
+    line-height: 19px;
+    border-right: 1px solid #f5f5f5;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > td.cmp_product {
+    padding: 12px;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tbody tr:not(.cmp_product) > td.hideCol,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > td.cmp_product.hideCol {
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+  /* 1. komórka wiersza (zwinięta na komputerze pod nakładką): pasek na całą szerokość */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr > th:first-child,
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr.cmp_product > th.cmp_product.configure {
+    grid-column: 1 / -1;
+    display: block;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    color: #767676 !important;
+    font-size: 13px !important;
+    line-height: 18px !important;
+    font-weight: 600;
+    text-align: left;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tbody tr:not(.cmp_product) > th:first-child {
+    padding: 6px 0 !important;
+    background: #F6F7F8 !important;
+    border: 0 !important;
+    border-bottom: 1px solid #E4E7EC !important;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr > th:first-child .item_width {
+    display: block !important;
+    position: -webkit-sticky;
+    position: sticky;
+    left: 0;
+    width: var(--rnew-cmp-view, 100vw) !important;
+    max-width: none !important;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr.highlight > th:first-child {
+    background: #ffefe8 !important;
+    color: #333333 !important;
+    box-shadow: inset 3px 0 0 #F65D2D !important;
+  }
+  /* Zaznaczone różnice: pomarańczowy pasek tylko przy nazwie cechy, nie w każdej komórce */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr.highlight > td {
+    box-shadow: none !important;
+  }
+  /* Wiersz produktów: „Wróć do listy produktów” i „Zaznacz różnice” obok siebie nad kartami */
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page table tbody tr.cmp_product > th.cmp_product.configure {
+    padding: 0 0 12px !important;
+    background: #fff !important;
+    border: 0 !important;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > th.cmp_product.configure .item_width {
+    display: flex !important;
+    gap: 8px;
+    padding: 0;
+  }
+  #product_compare_list_wrapper.rnew-compare-m #product_compare_list.compare_page tr.cmp_product > th.cmp_product.configure .btn {
+    display: flex !important;
+    flex: 1 1 0;
+    min-width: 0;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    margin: 0 !important;
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    text-align: center;
+  }
+  /* Strzałki przewijania: na wysokości zdjęć */
+  #product_compare_list_wrapper.rnew-compare-m .navigation {
+    top: 120px;
+    padding: 0 4px;
+  }
+  #product_compare_list_wrapper.rnew-compare-m .navigation a.prev,
+  #product_compare_list_wrapper.rnew-compare-m .navigation a.next {
+    width: 36px;
+    height: 36px;
+  }
+}
+
 /* ===== Schowek / lista zakupowa (Pulse) ===== */
 /* Uwaga: NIE używać body:has(.shopping_list_menu) — menu jest w DOM na wielu stronach */
 .shoppinglist_page,
