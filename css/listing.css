@@ -918,6 +918,20 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__prices .price.--omnibus .price_sellby {
   display: none;
 }
+/* [pkt 172] Listing: procent obniżki przy „Najniższa cena” w nawiasie, np. „343,00 zł (-7%)”, jak w boksie ceny (K-05).
+   Klasę --rnew-discount nadaje theme.js (productTile__listingOmnibusPercent__init) tylko przy „-x%”; 0% i „+x%” zostają ukryte. */
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__prices .price.--omnibus .price_percent.--rnew-discount {
+  display: inline;
+  margin-left: 4px;
+  color: inherit;
+  font: inherit;
+}
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__prices .price.--omnibus .price_percent.--rnew-discount::before {
+  content: "(";
+}
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__prices .price.--omnibus .price_percent.--rnew-discount::after {
+  content: ")";
+}
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__stock,
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__ready,
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__delivery {
