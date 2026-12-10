@@ -6526,26 +6526,60 @@ body.rnew-modal-lock {
   }
 }
 
-/* [K-26] pkt 171: produkt bez ceny (0,00 zł) — bez „Do koszyka” (theme.js: productCard__zeroPrice__*).
-   JS wyłącza przycisk i dodaje html.rnew-zero-price już w trakcie wczytywania strony (zanim powstanie .rnew-buybox,
-   dlatego selektory bez .rnew-buybox); chowamy przycisk, ilość i pasek na mobile, w ich miejscu komunikat. */
+/* [K-26] pkt 171: produkt bez ceny (0,00 zł) — bez „Do koszyka” (theme.js: rnewZeroPrice, productCard__zeroPrice__*).
+   JS dodaje html.rnew-zero-price już w trakcie wczytywania strony (zanim powstanie .rnew-buybox, dlatego selektory
+   bez .rnew-buybox). Zamiast ceny napis „Produkt tymczasowo niedostępny” (.rnew-zero-price-label), zamiast
+   „Do koszyka” przycisk „Zapytaj o cenę” (.rnew-zero-price-ask, otwiera modal „Zapytaj o produkt”).
+   Chowamy: cenę (serwer wstawia tam „Zapytaj Sprzedawcę” z ikonką, potem Pulse „0,00 zł”), puste wiersze cen,
+   ilość, przycisk, pasek na mobile, dostępność („Dostępny / W magazynie: X szt.”) i „Darmowa wysyłka”. */
+html.rnew-zero-price #projector_price_value,
+html.rnew-zero-price #projector_price_maxprice_wrapper,
+html.rnew-zero-price #projector_prices_section .projector_prices__lowest_price,
+html.rnew-zero-price .rnew-buybox__prices .projector_prices__lowest_price,
+html.rnew-zero-price #projector_price_srp_wrapper,
+html.rnew-zero-price .rnew-buybox__discount,
 html.rnew-zero-price #projector_button_basket,
 html.rnew-zero-price .rnew-buybox__qty,
 html.rnew-zero-price #projector_form .projector_buy__number_wrapper,
-html.rnew-zero-price .rnew-mbar {
+html.rnew-zero-price .rnew-mbar,
+html.rnew-zero-price .rnew-buybox__stock,
+html.rnew-zero-price .rnew-benefits__item.--shipping,
+html.rnew-zero-price #projector_additional_section {
   display: none !important;
 }
-.rnew-zero-price-note {
-  flex: 1 1 auto;
+.rnew-zero-price-label {
   margin: 0;
-  padding: 14px 16px;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #161515;
+}
+button.rnew-zero-price-ask {
+  flex: 1 1 auto;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #F65D2D;
+  border: 1px solid #F65D2D;
   border-radius: 6px;
-  background: #F6F7F8;
+  box-shadow: none;
   color: #161515;
   font-size: 14px;
   font-weight: 700;
-  line-height: 20px;
-  text-align: center;
+  line-height: 18px;
+  text-transform: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+button.rnew-zero-price-ask:hover,
+button.rnew-zero-price-ask:focus-visible {
+  background: #252474;
+  border-color: #252474;
+  color: #fff;
 }
 
 /* [pkt 173] Konfigurator: pole pamięci / dysku zablokowane dodatkiem „Konfigurator sprzętu v2.0” (panel, ID 96).

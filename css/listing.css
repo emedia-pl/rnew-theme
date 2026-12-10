@@ -992,6 +992,11 @@
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__stock.--loading {
   visibility: hidden;
 }
+/* [K-26] pkt 171: produkt bez ceny („Cena na telefon”, a.price.--phone) — bez „Wysyłka już jutro!” i stanu magazynu. */
+.product:has(.product__prices .price.--phone) .product__delivery,
+.product:has(.product__prices .price.--phone) .product__stock {
+  display: none !important;
+}
 .product.--add-to-basket-plugin[data-list-layout="true"] .add_to_basket {
   margin-top: auto;
   overflow: visible;
