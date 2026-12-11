@@ -3036,7 +3036,9 @@ html.rnew-search-pending form.search_list {
   border-radius: 6px;
 }
 
+/* h1 = sama nazwa serii (SEO 2.1, 11.12.2026), komunikat „Chwilowo nie mamy…” to akapit __message pod nim */
 .series-unavailable__title,
+.series-unavailable__message,
 .series-unavailable__subtitle {
   margin: 0;
   color: #161515;
@@ -3046,6 +3048,13 @@ html.rnew-search-pending form.search_list {
 }
 
 .series-unavailable__title {
+  margin-bottom: 12px;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+}
+
+.series-unavailable__message {
   font-weight: 400;
 }
 
@@ -3360,10 +3369,16 @@ html:not(.rnew-series-js) .series-unavailable__products {
     padding: 24px;
   }
 
-  .series-unavailable__title,
+  .series-unavailable__message,
   .series-unavailable__subtitle {
     font-size: 20px;
     line-height: 28px;
+  }
+
+  .series-unavailable__title {
+    margin-bottom: 8px;
+    font-size: 24px;
+    line-height: 32px;
   }
 
   .series-unavailable__actions {
