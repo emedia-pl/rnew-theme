@@ -988,9 +988,27 @@
   height: 16px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M9.3335 11.8606V5.6106M9.3335 11.8606H10.0002M9.3335 11.8606H6.00016M9.3335 5.6106V4.3606C9.3335 4.02908 9.19302 3.71113 8.94297 3.47671C8.69292 3.24229 8.35378 3.1106 8.00016 3.1106H2.66683C2.31321 3.1106 1.97407 3.24229 1.72402 3.47671C1.47397 3.71113 1.3335 4.02908 1.3335 4.3606V11.2356C1.3335 11.4014 1.40373 11.5603 1.52876 11.6775C1.65378 11.7947 1.82335 11.8606 2.00016 11.8606H3.3335M9.3335 5.6106H11.6802C11.7801 5.61073 11.8787 5.63192 11.9687 5.67259C12.0587 5.71327 12.1378 5.7724 12.2002 5.8456L14.5202 8.56435C14.6148 8.67498 14.6666 8.81251 14.6668 8.95435V11.2356C14.6668 11.4014 14.5966 11.5603 14.4716 11.6775C14.3465 11.7947 14.177 11.8606 14.0002 11.8606H12.6668M3.3335 11.8606C3.3335 12.551 3.93045 13.1106 4.66683 13.1106C5.40321 13.1106 6.00016 12.551 6.00016 11.8606M3.3335 11.8606C3.3335 11.1702 3.93045 10.6106 4.66683 10.6106C5.40321 10.6106 6.00016 11.1702 6.00016 11.8606M10.0002 11.8606C10.0002 12.551 10.5971 13.1106 11.3335 13.1106C12.0699 13.1106 12.6668 12.551 12.6668 11.8606M10.0002 11.8606C10.0002 11.1702 10.5971 10.6106 11.3335 10.6106C12.0699 10.6106 12.6668 11.1702 12.6668 11.8606' stroke='%23F65D2D' stroke-linecap='round'/%3E%3C/svg%3E");
 }
-.product.--add-to-basket-plugin[data-list-layout="true"] .product__delivery.--loading,
 .product.--add-to-basket-plugin[data-list-layout="true"] .product__stock.--loading {
   visibility: hidden;
+}
+/* Wiersz wysyłki do odpowiedzi GraphQL (ok. 1,5 s): ikona i szary pasek w miejscu tekstu zamiast pustego miejsca. */
+.product.--add-to-basket-plugin[data-list-layout="true"] .product__delivery.--loading > span {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #EEEEEE 25%, #F7F7F7 50%, #EEEEEE 75%) 0 0 / 200% 100%;
+  animation: rnewTileSkeleton 1.2s ease-in-out infinite;
+}
+@keyframes rnewTileSkeleton {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__delivery.--loading > span {
+    animation: none;
+  }
 }
 /* [K-26] pkt 171: produkt bez ceny („Cena na telefon”, a.price.--phone) — bez „Wysyłka już jutro!” i stanu magazynu. */
 .product:has(.product__prices .price.--phone) .product__delivery,
