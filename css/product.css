@@ -6526,6 +6526,13 @@ body.rnew-modal-lock {
   }
 }
 
+/* FOUC karty produktu (14.12.2026): do zakończenia przebudowy przez theme.js (html.rnew-booting, zdejmowane po
+   new Theme(), awaryjnie po 8 s) treść karty jest niewidoczna, żeby klient nie widział niezmienionego układu Pulse.
+   visibility zostawia miejsce; nagłówek i okruszki są poza #content i rysują się od razu. */
+html.rnew-booting #content {
+    visibility: hidden;
+}
+
 /* [K-26] pkt 171: produkt bez ceny (0,00 zł) — bez „Do koszyka” (theme.js: rnewZeroPrice, productCard__zeroPrice__*).
    JS dodaje html.rnew-zero-price już w trakcie wczytywania strony (zanim powstanie .rnew-buybox, dlatego selektory
    bez .rnew-buybox). Zamiast ceny napis „Produkt tymczasowo niedostępny” (.rnew-zero-price-label), zamiast
