@@ -698,7 +698,9 @@
   font-weight: 400;
   line-height: 21px;
   color: #767676;
-  white-space: nowrap;
+  /* 15.12: długie nazwy (np. „Najwyższy obsługiwany standard:”) zawijają się w kolumnie zamiast nachodzić na wartość */
+  white-space: normal;
+  overflow-wrap: break-word;
   text-align: left !important;
   justify-self: start;
 }
@@ -1175,9 +1177,13 @@
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) ul {
     display: grid;
     column-count: auto;
-    grid-template-columns: max-content minmax(0, 1fr);
+    /* 15.12: kolumna nazw do 125 px (długa nazwa się zawija), wcześniej max-content wypychał wartości poza kartę */
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
     column-gap: 8px;
     row-gap: 2px;
+  }
+  .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait__name {
+    max-width: 125px;
   }
   .product.--add-to-basket-plugin[data-list-layout="true"] .product__traits:not(.--gfx) .trait {
     display: contents !important;
