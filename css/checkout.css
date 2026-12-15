@@ -1885,7 +1885,9 @@ body:has(#COP.cop.--oscop) #content.col-12 {
   gap: 8px;
 }
 
-#COP.cop.--oscop .cop_delivery[aria-hidden="true"] {
+/* Tylko po wyborze dostawy (blok .--selected): niewybrane formy znikają bez pustych odstępów. Bez .--selected nie,
+   bo po zmianie płatności (np. na pobranie) Pulse zostawia aria-hidden na wszystkich formach i lista byłaby pusta. */
+#COP.cop.--oscop .cop_deliveries__block.--selected .cop_delivery[aria-hidden="true"] {
   display: none !important;
 }
 
