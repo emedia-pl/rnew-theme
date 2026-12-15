@@ -6138,18 +6138,26 @@ body.rnew-modal-lock {
   display: none !important;
 }
 
-/* [pkt 142] parametr grupy z własnym polem (etykieta w polu, jak w konfiguratorze) */
-#projector_variants_section .projector_multiversions__item.--rnew-sel {
+/* [pkt 142] parametr grupy z własnym polem (etykieta w polu, jak w konfiguratorze).
+   margin-top 10px = gap między polami konfiguratora, więc odstępy są równe (10 + 5 z .rnew-sel) */
+#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) {
   display: block;
   width: 100%;
+  margin-top: 10px;
+  margin-bottom: 0;
 }
 
-#projector_variants_section .projector_multiversions__item.--rnew-sel > .projector_multiversions__label {
+/* odstęp pod ostatnim polem jak w konfiguratorze (bez marginesu sekcji Pulse), gdy sekcja ma tylko nasze pola */
+#projector_variants_section:has(.--rnew-sel .rnew-sel):not(:has(.projector_multiversions__item:not(.--rnew-dup):not(.--rnew-sel))) {
+  margin-bottom: 0;
+}
+
+#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) > .projector_multiversions__label {
   display: none;
 }
 
-#projector_variants_section .projector_multiversions__item.--rnew-sel .projector_multiversions__sub,
-#projector_variants_section .projector_multiversions__item.--rnew-sel .projector_multiversions__select {
+#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) .projector_multiversions__sub,
+#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) .projector_multiversions__select {
   width: 100%;
   max-width: none;
   margin: 0;
