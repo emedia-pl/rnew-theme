@@ -6138,6 +6138,23 @@ body.rnew-modal-lock {
   display: none !important;
 }
 
+/* [pkt 142] parametr grupy z własnym polem (etykieta w polu, jak w konfiguratorze) */
+#projector_variants_section .projector_multiversions__item.--rnew-sel {
+  display: block;
+  width: 100%;
+}
+
+#projector_variants_section .projector_multiversions__item.--rnew-sel > .projector_multiversions__label {
+  display: none;
+}
+
+#projector_variants_section .projector_multiversions__item.--rnew-sel .projector_multiversions__sub,
+#projector_variants_section .projector_multiversions__item.--rnew-sel .projector_multiversions__select {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
 .rnew-sel-host > .f-dropdown-toggle,
 .rnew-sel-host > .f-dropdown-menu,
 /* na mobile Pulse rozciąga przezroczysty select nad polem (systemowy wybór) — u nas lista własna */
