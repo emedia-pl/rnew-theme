@@ -6128,39 +6128,10 @@ body.rnew-modal-lock {
 }
 /* [K-11] pkt 52: listy wyboru na karcie produktu (theme.js: productCard__variantSelects__*).
    Własne pole i lista nad natywnym selectem; f-dropdown Pulse ukryty, ale zostaje (klikamy jego pozycje).
-   Wersje produktu ukryte, gdy konfigurator ma parametr o tej samej nazwie (np. dwa razy „Dysk”). */
-#projector_variants_section.--rnew-dup {
+   [pkt 142, decyzja 16.12.2026] Przełączniki grupy produktów (np. „Ilość pamięci” z grupowania) prowadzą
+   do innego produktu (inny URL), więc są ukryte zawsze. Zostaje konfigurator (dopłaty w tym samym produkcie). */
+#projector_variants_section {
   display: none !important;
-}
-
-/* [pkt 142] grupa z kilkoma parametrami: ukryty pojedynczy parametr zdublowany z konfiguratorem (theme.js) */
-#projector_variants_section .projector_multiversions__item.--rnew-dup {
-  display: none !important;
-}
-
-/* [pkt 142] parametr grupy z własnym polem (etykieta w polu, jak w konfiguratorze).
-   margin-top 10px = gap między polami konfiguratora, więc odstępy są równe (10 + 5 z .rnew-sel) */
-#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) {
-  display: block;
-  width: 100%;
-  margin-top: 10px;
-  margin-bottom: 0;
-}
-
-/* odstęp pod ostatnim polem jak w konfiguratorze (bez marginesu sekcji Pulse), gdy sekcja ma tylko nasze pola */
-#projector_variants_section:has(.--rnew-sel .rnew-sel):not(:has(.projector_multiversions__item:not(.--rnew-dup):not(.--rnew-sel))) {
-  margin-bottom: 0;
-}
-
-#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) > .projector_multiversions__label {
-  display: none;
-}
-
-#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) .projector_multiversions__sub,
-#projector_variants_section .projector_multiversions__item.--rnew-sel:has(.rnew-sel) .projector_multiversions__select {
-  width: 100%;
-  max-width: none;
-  margin: 0;
 }
 
 .rnew-sel-host > .f-dropdown-toggle,
